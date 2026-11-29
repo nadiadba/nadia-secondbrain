@@ -16,7 +16,7 @@ tags: [geometria-descrittiva, appunti, teoria]
 >
 > Bozze delle lezioni: [[03-proiezioni-ortogonali-punto-e-rette]]
 
-Capitolo 2 di 8 della teoria delle proiezioni ortogonali. Lezioni: 8 ottobre.
+Capitolo 2 di 11 della teoria delle proiezioni ortogonali. Lezioni: 8 ottobre.
 
 ## 2.1 Le proiezioni, l'aggetto e la quota (8 ottobre)
 

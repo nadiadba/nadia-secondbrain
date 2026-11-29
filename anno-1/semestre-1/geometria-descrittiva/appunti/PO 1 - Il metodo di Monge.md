@@ -16,7 +16,7 @@ tags: [geometria-descrittiva, appunti, teoria]
 >
 > Bozze delle lezioni: [[03-proiezioni-ortogonali-punto-e-rette]] · [[04-rette-e-piani-nelle-varie-posizioni]]
 
-Capitolo 1 di 8 della teoria delle proiezioni ortogonali. Lezioni: 8, 13, 15 e 22 ottobre.
+Capitolo 1 di 11 della teoria delle proiezioni ortogonali. Lezioni: 8, 13, 15 e 22 ottobre.
 
 Le otto pagine raccolgono in ordine logico tutta la teoria delle proiezioni ortogonali (il metodo di Monge) spiegata nelle lezioni dall'8 al 22 ottobre. Si parte dal metodo e dai piani di proiezione, si passa al punto, alla retta e al piano, poi alle relazioni tra questi elementi (appartenenza e perpendicolarità), e si arriva alle figure piane e al ribaltamento, che permette di vederle in vera grandezza.
 

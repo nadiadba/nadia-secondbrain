@@ -13,7 +13,7 @@ Corso del primo semestre, con lezioni teoriche e molto disegno a mano.
 ## Appunti (i tuoi PDF finiti)
 
 - [[teoria-omologia|Teoria: geometria proiettiva e omologia]]: tutta la teoria fino alla traslazione, con i disegni, senza esercizi
-- Teoria delle proiezioni ortogonali, in otto pagine:
+- Teoria delle proiezioni ortogonali, in undici pagine:
 	- [[PO 1 - Il metodo di Monge]]
 	- [[PO 1b - I prospetti, spiegati bene]]
 	- [[PO 2 - Il punto]]
@@ -23,7 +23,21 @@ Corso del primo semestre, con lezioni teoriche e molto disegno a mano.
 	- [[PO 6 - La perpendicolarità]]
 	- [[PO 7 - Figure piane e solidi]]
 	- [[PO 8 - Il ribaltamento]]
-- [[esercitazioni|Esercitazioni]]: tutti gli esercizi fatti finora, divisi per argomento, con data e provenienza
+	- [[PO 9 - Il ribaltamento del punto e del piano generico]]
+	- [[PO 10 - Intersezione retta-piano e distanze]]
+	- [[PO 11 - Le sezioni dei solidi]]
+- Teoria dell'assonometria:
+	- [[AX 1 - Principi e assonometria ortogonale]]
+	- [[AX 2 - La cavaliera militare]]
+	- [[AX 3 - La cavaliera frontale]]
+	- [[AX 4 - Piani e sezioni in assonometria]]
+- Teoria della prospettiva (per la Prova n. 3 del 17 dicembre):
+	- [[PR 1 - Gli elementi della prospettiva]]
+	- [[PR 2 - Traccia e fuga delle rette]]
+	- [[PR 3 - Il metodo della pianta]]
+	- [[PR 4 - Le altezze e il punto di misura]]
+	- [[PR 5 - La prospettiva a occhio di formica]]
+- [[esercitazioni|Esercitazioni]]: tutti gli esercizi fatti finora (fino al 26 novembre, anche assonometria e prospettiva), divisi per argomento, con data e provenienza
 
 ## Sbobine
 

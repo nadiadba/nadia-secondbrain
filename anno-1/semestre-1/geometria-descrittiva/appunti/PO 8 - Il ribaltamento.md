@@ -10,13 +10,13 @@ tags: [geometria-descrittiva, appunti, teoria]
 # PO 8 - Il ribaltamento
 
 > [!info] Note collegate
-> Precedente: [[PO 7 - Figure piane e solidi]] · Successiva: —
+> Precedente: [[PO 7 - Figure piane e solidi]] · Successiva: [[PO 9 - Il ribaltamento del punto e del piano generico]]
 >
 > Esercizi: [[esercitazioni|Esercitazioni]] · Teoria collegata: [[teoria-omologia]]
 >
 > Bozze delle lezioni: [[06-piani-ausiliari-e-perpendicolarita]] · [[07-il-ribaltamento]]
 
-Capitolo 8 di 8 della teoria delle proiezioni ortogonali. Lezioni: 20 e 22 ottobre.
+Capitolo 8 di 11 della teoria delle proiezioni ortogonali. Lezioni: 20 e 22 ottobre.
 
 ## 8.1 Perché si ribalta un piano (22 ottobre)
 
@@ -191,4 +191,4 @@ Il metodo di Monge nasce dalla geometria proiettiva: le proiezioni ortogonali so
 
 Il percorso lezione per lezione, con gli esercizi, si trova nelle bozze: il punto e le rette proiettanti in [[03-proiezioni-ortogonali-punto-e-rette]], le rette e i piani particolari in [[04-rette-e-piani-nelle-varie-posizioni]], l'appartenenza in [[05-appartenenza-e-rette-ausiliarie]], i piani ausiliari e la perpendicolarità in [[06-piani-ausiliari-e-perpendicolarita]], il ribaltamento dei piani proiettanti in [[07-il-ribaltamento]].
 
-Il prossimo passo è il ribaltamento del piano generico, che riprende le orizzontali, le frontali e il piano perpendicolare al piano dato. Il triangolo delle tracce tornerà nell'assonometria, le rette con le tracce dall'altra parte nelle ombre, e pianta, prospetti e scale sono gli stessi strumenti del laboratorio di Composizione architettonica.
+Il prossimo passo è il [[PO 9 - Il ribaltamento del punto e del piano generico|ribaltamento del piano generico]], che riprende le orizzontali, le frontali e il piano perpendicolare al piano dato. Il triangolo delle tracce tornerà nell'assonometria, le rette con le tracce dall'altra parte nelle ombre, e pianta, prospetti e scale sono gli stessi strumenti del laboratorio di Composizione architettonica.

@@ -16,7 +16,7 @@ tags: [geometria-descrittiva, appunti, teoria]
 >
 > Bozze delle lezioni: [[06-piani-ausiliari-e-perpendicolarita]]
 
-Capitolo 6 di 8 della teoria delle proiezioni ortogonali. Lezioni: 20 ottobre.
+Capitolo 6 di 11 della teoria delle proiezioni ortogonali. Lezioni: 20 ottobre.
 
 ## 6.1 La retta perpendicolare a un piano (20 ottobre)
 

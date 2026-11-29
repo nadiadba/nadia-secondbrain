@@ -16,7 +16,7 @@ tags: [geometria-descrittiva, appunti, teoria]
 >
 > Bozze delle lezioni: [[04-rette-e-piani-nelle-varie-posizioni]] · [[05-appartenenza-e-rette-ausiliarie]] · [[06-piani-ausiliari-e-perpendicolarita]]
 
-Capitolo 4 di 8 della teoria delle proiezioni ortogonali. Lezioni: 13-20 ottobre.
+Capitolo 4 di 11 della teoria delle proiezioni ortogonali. Lezioni: 13-20 ottobre.
 
 ## 4.1 Il piano non è una figura (13 ottobre)
 

@@ -10,13 +10,13 @@ tags: [geometria-descrittiva, appunti, esercizi]
 # Esercitazioni di geometria descrittiva
 
 > [!info] Note collegate
-> Teoria: [[teoria-omologia]] · [[PO 1 - Il metodo di Monge|Proiezioni ortogonali]] · Ripasso per la prova: [[00-ripasso-prova-1]]
+> Teoria: [[teoria-omologia]] · [[PO 1 - Il metodo di Monge|Proiezioni ortogonali]] · [[AX 1 - Principi e assonometria ortogonale|Assonometria]] · [[PR 1 - Gli elementi della prospettiva|Prospettiva]] · Ripasso per la prova: [[00-ripasso-prova-1]]
 >
-> Bozze delle lezioni: [[01-strumenti-materiali-e-regole]] · [[02-proiezioni-e-omologia-schema]] · [[03-proiezioni-ortogonali-punto-e-rette]] · [[04-rette-e-piani-nelle-varie-posizioni]] · [[05-appartenenza-e-rette-ausiliarie]] · [[06-piani-ausiliari-e-perpendicolarita]] · [[07-il-ribaltamento]]
+> Bozze delle lezioni: [[01-strumenti-materiali-e-regole]] · [[02-proiezioni-e-omologia-schema]] · [[03-proiezioni-ortogonali-punto-e-rette]] · [[04-rette-e-piani-nelle-varie-posizioni]] · [[05-appartenenza-e-rette-ausiliarie]] · [[06-piani-ausiliari-e-perpendicolarita]] · [[07-il-ribaltamento]] · [[08-il-ribaltamento-del-punto]] · [[09-ribaltamento-del-piano-generico]] · [[10-intersezione-retta-piano-e-segno-di-sezione]] · [[11-assonometria-cavaliera-e-sezioni-dei-solidi]] · [[12-errori-della-prova-1-e-quadro-verticale]] · [[13-la-prospettiva-e-il-metodo-della-pianta]] · [[14-altezze-e-punto-di-misura-in-prospettiva]] · [[15-sezioni-di-prisma-e-piramide-e-desargues]] · [[16-la-prospettiva-a-occhio-di-formica]]
 
-Questa pagina raccoglie tutti gli esercizi e le esercitazioni del corso dal 1 al 22 ottobre: quelli svolti in aula, quelli corretti a lezione, le soluzioni della docente dei fogli di esercizi e gli esercizi proposti dalle schede che a lezione non sono stati svolti.
+Questa pagina raccoglie tutti gli esercizi e le esercitazioni del corso dal 1 ottobre al 26 novembre: quelli svolti in aula, quelli corretti a lezione, le soluzioni della docente dei fogli di esercizi e gli esercizi proposti dalle schede che a lezione non sono stati svolti.
 
-La teoria che serve per risolverli sta nelle due pagine [[teoria-omologia]] e [[PO 1 - Il metodo di Monge|Proiezioni ortogonali]].
+La teoria che serve per risolverli sta nelle pagine [[teoria-omologia]], [[PO 1 - Il metodo di Monge|Proiezioni ortogonali]] (PO 1-11), [[AX 1 - Principi e assonometria ortogonale|Assonometria]] (AX 1-4) e [[PR 1 - Gli elementi della prospettiva|Prospettiva]] (PR 1-5).
 
 Gli esercizi sono divisi per argomento, nell'ordine del corso. Nel titolo di ogni esercizio, tra parentesi, ci sono la data e la provenienza:
 
@@ -622,6 +622,680 @@ Negli esercizi sul ribaltamento i segmenti uguali vanno segnati sempre con una, 
 
 ---
 
+### 3.7 Il ribaltamento del piano generico
+
+La teoria è in [[PO 9 - Il ribaltamento del punto e del piano generico]]. In tutti gli esercizi si ribalta il punto più lontano dall'asse, con il piano proiettante in prima perpendicolare all'asse e la quota ribaltata; gli altri punti si trovano con l'affinità ortogonale.
+
+#### 3.7.1 Il triangolo con un vertice su π₁: vera grandezza in forma canonica (29 ottobre, in aula)
+
+Dati: le due proiezioni di un triangolo ABC su un piano generico, con il vertice C appoggiato su π₁ (C₂ sulla LT). Richiesta: la vera grandezza e forma del triangolo, ribaltando il piano su π₁ intorno alla prima traccia.
+
+Risultato: il triangolo A\*B\*C\* ribaltato su π₁, con C\* ≡ C₁ (C sta sull'asse e non si muove), B\* sulla perpendicolare a t₁α condotta da B₁ e A\* trovato con l'affinità di asse t₁α.
+
+Il disegno va nella parte superiore del foglio, centrato, abbastanza grande ma non troppo: se è troppo grande le tracce finiscono fuori dal foglio. La seconda traccia del piano non serve.
+
+> [!example] Disegno 89 · Il triangolo con C su π₁, ribaltato intorno a t₁α
+> ![[09-triangolo-prima-traccia.svg|600]]
+>
+> 1. La retta r = BC buca π₁ proprio in C: prolungando r₂ si arriva già in C₂, quindi C₁ ≡ T₁ᵣ.
+> 2. Per la retta s = AB: s₂ prolungata fino alla LT dà (T₁ₛ)₂; scendendo su s₁ prolungata si trova T₁ₛ. t₁α passa per C₁ e T₁ₛ.
+>
+> ![[09-ribaltamento-piano-generico-tracce.svg|600]]
+>
+> 3. B è il punto più lontano da t₁α: t₁γ per B₁, perpendicolare a t₁α; H all'incontro.
+> 4. Da B₁, perpendicolare a t₁γ, si riporta la quota di B (distanza di B₂ dalla LT, due lineette): B̄. HB̄ è il raggio.
+> 5. Centro H, raggio HB̄, fino a t₁γ dalla parte opposta alla figura: B\*.
+> 6. A₁B₁ prolungata incontra l'asse in U; la retta UB\* incontra la perpendicolare all'asse da A₁ in A\*. C\* ≡ C₁. A\*B\*C\* è la vera grandezza e forma.
+
+#### 3.7.2 Lo stesso tipo di triangolo, intorno a un'orizzontale (29 ottobre, in aula)
+
+Dati: le due proiezioni di un triangolo ABC su un piano generico, che non tocca π₁; la linea di terra non c'è. Richiesta: la vera grandezza e forma, in forma tecnica, ribaltando intorno a un'orizzontale del piano.
+
+Risultato: il triangolo A\*B\*C\* ribaltato sul piano orizzontale che passa per C, con l'asse o₁ = C₁M₁, C\* ≡ C₁ e A\*, B\* trovati come nella forma canonica; l'unica misura diversa è la quota di B, presa da o₂ e non dalla LT.
+
+> [!example] Disegno 90 · Il ribaltamento intorno all'orizzontale per C
+> ![[09-ribaltamento-intorno-a-orizzontale.svg|600]]
+>
+> 1. Per C₂ si traccia o₂ orizzontale nel foglio. A₂B₂ prolungata (r₂) incontra o₂ in M₂.
+> 2. M sta su r e su o: M₁ è su r₁, sulla linea di richiamo da M₂. o₁ = C₁M₁ è l'asse.
+> 3. γ₁ per B₁ perpendicolare a o₁; H all'incontro.
+> 4. Da B₁, perpendicolare a γ₁, si riporta la distanza di B₂ da o₂ (due lineette): B̄. Perché o₂? Perché l'asse sta alla quota di C, e la quota che conta è quella sopra il piano dell'asse.
+> 5. Centro H, raggio HB̄: B\* su γ₁.
+> 6. r₁ incontra l'asse in M₁ (punto unito): la retta M₁B\* incontra la perpendicolare a o₁ da A₁ in A\*. C\* ≡ C₁.
+
+#### 3.7.3 La squadretta appoggiata con un lato su π₁ (29 ottobre, in aula)
+
+Dati: una squadretta da 60 (triangolo rettangolo ABC) appoggiata su π₁ con il lato AB e inclinata. Richiesta: la vera grandezza e forma.
+
+Risultato: A\* ≡ A₁ e B\* ≡ B₁ (il lato AB è l'asse e non si muove); si ribalta solo C. Il triangolo A\*B\*C\* ha l'angolo retto in A, 30° in B e 60° in C. Le misure dello schema sono scelte qui: dall'audio non si ricavano.
+
+> [!example] Disegno 91 · La squadretta con un lato su π₁
+> ![[09-squadretta-con-un-lato-su-pi1-v2.svg|600]]
+>
+> 1. A₂ e B₂ stanno sulla LT, quindi AB sta su π₁ e A₁B₁ sta sulla prima traccia del piano: è l'asse. Non serve cercare altre tracce.
+> 2. t₁γ per C₁ perpendicolare all'asse; qui H ≡ A₁, perché l'angolo in A è retto.
+> 3. Da C₁, perpendicolare a t₁γ, la quota di C (due lineette): C̄.
+> 4. Centro H, raggio HC̄: C\* su t₁γ. A\*B\*C\* è la squadretta in vera forma.
+
+#### 3.7.4 Lo sviluppo piano della piramide (29 ottobre, compito per casa; soluzione del libro, applicazione 11, pp. 82-85)
+
+Dati: una piramide con la base appoggiata su π₁ e il vertice V, di altezza nota. Richiesta: disegnare lo sviluppo piano (base e facce laterali in vera grandezza) e costruire la piramide in cartoncino. A lezione la consegna era di inventare la piramide; il libro la risolve per una piramide a base triangolare con altezza hV.
+
+Risultato: lo sviluppo è la base più le facce laterali ribaltate verso l'esterno, ognuna intorno al suo lato di base; ogni faccia è il triangolo che ha per base il lato e per terzo vertice V\*.
+
+> [!example] Disegno 92 · Lo sviluppo della piramide
+> ![[b09-sviluppo-piramide.svg|600]]
+>
+> 1. Si disegnano le due proiezioni: la base sta sulla LT in seconda proiezione, e l'altezza h si legge come distanza di V₂ dalla LT.
+> 2. Faccia DEV: da V₁ si traccia t₁γ perpendicolare al lato DE (che è la prima traccia del piano della faccia); H è il punto d'incontro.
+> 3. Da V₁, perpendicolare a t₁γ, si riporta l'altezza h (due lineette): V̄. HV̄ è l'altezza vera della faccia.
+> 4. Centro H, raggio HV̄: V\* su t₁γ, dalla parte esterna della base. DEV\* è la faccia in vera grandezza.
+> 5. Si ripete per le altre facce. Bastano due ribaltamenti: dopo due facce si conoscono le vere lunghezze degli spigoli laterali, e le altre si costruiscono con il compasso.
+>
+> ![[b09-libro-p85-sviluppo-piramide.png|520]]
+>
+> Nel libro (p. 85): le tre facce della piramide a base triangolare ribaltate intorno ai lati di base, con il piano ausiliario β e il piede M.
+
+#### 3.7.5 Il triangolo in forma tecnica e in forma canonica (soluzione del libro, applicazione 4, pp. 59-63)
+
+Dati: le due proiezioni di un triangolo ABC su un piano generico. Richiesta: la vera grandezza e forma, sopra in forma tecnica e sotto in forma canonica.
+
+Risultato: in tutti e due i casi si ottiene lo stesso triangolo A\*B\*C\*, congruente; in forma tecnica sta sul piano orizzontale ω dell'orizzontale per C (o₂ ≡ ω₂, asse o₁ ≡ u), in forma canonica su π₁ (asse t₁α ≡ u).
+
+Come si arriva:
+
+1. Forma tecnica: orizzontale o per C₂, o₁ per C₁ e per il punto richiamato sul lato opposto; piano proiettante γ per B, il punto più lontano, con γ₁ perpendicolare a o₁ (il libro: «costruire un piano proiettante ortogonale al piano e passante per il punto della figura più lontano dall'asse di rotazione»).
+2. La quota di B si misura da o₂; si trova B̄, poi B\* con centro nell'incontro tra γ₁ e o₁; gli altri vertici con l'affinità.
+3. Forma canonica: tracce del piano dalle rette dei lati; γ per B con t₁γ ⊥ t₁α; il libro disegna anche la retta di massimo pendio m (m₁ ≡ t₁γ) e la ribalta: H = T₁ₘ resta fermo, T₂ₘ va in T̄₂ₘ su t̄₂γ, e B̄ deve stare su m̄.
+4. Centro T₁ₘ, raggio T₁ₘB̄: B\* su t₁γ; affinità di asse t₁α per A\* e C\*.
+
+#### 3.7.6 Dalla sola seconda proiezione: prima proiezione e vera grandezza (soluzione del libro, applicazione 6, pp. 66-70)
+
+Dati: le tracce t₁α e t₂α di un piano generico e la seconda proiezione A₂B₂C₂ di un triangolo che gli appartiene. Richiesta: la prima proiezione del triangolo e la sua vera grandezza e forma.
+
+Risultato: A₁B₁C₁ trovata con le rette del piano per i vertici (per esempio la frontale per A e una retta generica per A e C); A\*B\*C\* ribaltato su π₁ intorno a t₁α, con il punto B ribaltato attraverso la retta di massimo pendio m e gli altri con l'omologia di ribaltamento.
+
+Come si arriva:
+
+1. Prima proiezione: per ogni vertice si usa una retta del piano che ci passa. Per A la frontale f: f₂ per A₂ parallela a t₂α, fino alla LT; si scende su t₁α e si trova T₁f; f₁ è parallela alla LT, e A₁ sta su f₁ sulla linea di richiamo da A₂.
+2. Per gli altri vertici una retta generica r del lato: T₂ᵣ su t₂α, T₁ᵣ su t₁α, r₁ per T₁ᵣ e (T₂ᵣ)₁; i vertici si richiamano su r₁. È l'esercizio 3.3.2 rovesciato.
+3. Vera grandezza: γ proiettante in prima per B, il punto più lontano, con t₁γ ⊥ t₁α (t₁γ ≡ m₁); si ribalta la quota di B e la retta m (T₂ₘ in T̄₂ₘ), si trova B̄ su m̄ e poi B\* con centro in T₁ₘ.
+4. Con l'affinità di asse t₁α (direzione perpendicolare all'asse) si trovano A\* e C\*.
+
+#### 3.7.7 L'angolo di un piano con π₁ (soluzione del libro, applicazione 10, pp. 79-81)
+
+Dati: un piano generico, dato con le tracce (forma canonica) o con un triangolo (forma tecnica). Richiesta: l'angolo che il piano forma con π₁.
+
+Risultato: l'angolo è quello in H (nel libro T₁ₘ) del triangolo di rotazione, tra la prima proiezione della retta di massimo pendio e la retta ribaltata m̄; nell'esempio del libro misura 49°.
+
+Come si arriva:
+
+1. Si costruisce la retta di massimo pendio m, perpendicolare a t₁α (o alle orizzontali, in forma tecnica).
+2. Si ribalta lateralmente m sul piano π₁ (o sul piano orizzontale dell'orizzontale, in forma tecnica), riportando la quota di un suo punto A sulla perpendicolare a m₁: si trova Ā.
+3. L'angolo tra m₁ e la retta che unisce H con Ā è l'angolo del piano con π₁. Basta ribaltare la quota di un solo punto.
+
+### 3.8 Intersezione retta-piano e distanze
+
+La teoria è in [[PO 10 - Intersezione retta-piano e distanze]].
+
+#### 3.8.1 Il punto in cui una retta incontra un triangolo (5 novembre, in aula)
+
+Dati: le due proiezioni di un triangolo ABC e di una retta r. Richiesta: il punto P in cui r incontra il piano del triangolo, e le parti di r nascoste dalla figura.
+
+Risultato: P₂ è il punto in cui r₂ incontra n₂ = L₂M₂; P₁ sta su r₁ sulla stessa linea di richiamo. Il disegno è il Disegno 75 di [[PO 10 - Intersezione retta-piano e distanze]].
+
+Come si arriva:
+
+1. Per r si fa passare il piano γ proiettante in prima: γ₁ ≡ r₁ ≡ n₁, dove n è la retta in cui γ taglia il piano del triangolo.
+2. n₁ incontra i lati in L₁ (su A₁B₁) e M₁ (su B₁C₁); con il richiamo si trovano L₂ su A₂B₂ e M₂ su B₂C₂.
+3. n₂ = L₂M₂ incontra r₂ in P₂: lì r e n, che stanno tutte e due su γ, si incontrano. Con il richiamo P₁ su r₁.
+4. Si tratteggia la parte di r coperta dal triangolo, in tutte e due le proiezioni.
+
+#### 3.8.2 Esercizio 1 per casa: la distanza di un punto dal triangolo (5 novembre, compito per casa; proposto, non fatto a lezione)
+
+Dati: il triangolo ABC dell'esercizio in aula e un punto P esterno alla figura. Richiesta: la distanza di P dal piano del triangolo, in vera grandezza.
+
+Risultato: il segmento P\*H\*, ottenuto ribaltando il piano γ che contiene la perpendicolare intorno all'orizzontale di γ per H: H\* ≡ H₁ e P\* dista da P₁ quanto la differenza di quota tra P e H.
+
+> [!example] Disegno 93 · La distanza di P dal triangolo
+> ![[b10-es1-perpendicolare-dalla-figura.svg|600]]
+>
+> 1. Orizzontale o del triangolo (per B) e frontale f (per A), costruite con i punti richiamati sui lati opposti.
+> 2. Da P₁ r₁ perpendicolare a o₁; da P₂ r₂ perpendicolare a f₂: senza tracce, la perpendicolare si costruisce sulle due rette ausiliarie.
+> 3. γ₁ ≡ r₁ taglia i lati in L₁ e M₁; L₂M₂ è n₂, e incontra r₂ in H₂; H₁ su r₁.
+>
+> ![[b10-es1-distanza-vera-grandezza.svg|600]]
+>
+> 4. Per H₂ la parallela alla LT: è l'orizzontale di γ alla quota di H, l'asse di rotazione.
+> 5. Da P₁, perpendicolare a γ₁, la distanza di P₂ da questa parallela (una lineetta): P\*. H\* ≡ H₁. P\*H\* è la distanza vera.
+
+#### 3.8.3 Esercizio 2 per casa: il segmento perpendicolare lungo 3 cm (5 novembre, compito per casa; proposto, non fatto a lezione)
+
+Dati: le due proiezioni di un triangolo e un punto Q della figura, che non sia un vertice né stia su un lato. Richiesta: il segmento QE perpendicolare alla figura, lungo 3 cm (o un'altra misura dichiarata).
+
+Risultato: Q₁E₁ sta su r₁ perpendicolare a o₁, Q₂E₂ su r₂ perpendicolare a f₂; nelle proiezioni il segmento è più corto di 3 cm, perché i 3 cm si misurano solo nel ribaltamento, su Q\*E\*.
+
+> [!example] Disegno 94 · Il segmento QE lungo 3 cm, a ritroso
+> ![[b10-es2-segmento-3-cm.svg|640]]
+>
+> 1. Orizzontale o del triangolo e Q su di essa, dentro la figura; frontale f per Q.
+> 2. r₁ da Q₁ perpendicolare a o₁, r₂ da Q₂ perpendicolare a f₂.
+> 3. Un punto qualunque S su r (S₂ su r₂, S₁ su r₁).
+> 4. Si ribalta γ (t₁γ ≡ r₁) su π₁: da Q₁ e S₁ le perpendicolari a r₁ con le quote di Q e di S (una e due lineette). Q\*S\* è r\*.
+> 5. Su r\*, da Q\* verso S\*, si misurano 3 cm: E\*.
+> 6. A ritroso: da E\* la perpendicolare a r₁ dà E₁; con il richiamo E₂ su r₂. Controllo: E\*E₁ è uguale alla quota di E.
+
+#### 3.8.4 Il segmento perpendicolare a un piano generico dato con le tracce (24 novembre, compito per casa; proposto, non fatto a lezione)
+
+Dati: un piano generico α con le tracce e un punto P che gli appartiene. Richiesta: il segmento PQ perpendicolare ad α, lungo 13 cm (la misura che si sente nella registrazione), verso l'alto.
+
+Risultato: P₁Q₁ sta sulla perpendicolare a t₁α condotta da P₁, P₂Q₂ sulla perpendicolare a t₂α condotta da P₂; i 13 cm si leggono solo nel ribaltamento, su P\*Q\*.
+
+Come si arriva:
+
+1. La perpendicolare n per P: n₁ ⊥ t₁α, n₂ ⊥ t₂α (teorema di Monge, [[PO 6 - La perpendicolarità]]).
+2. Un punto qualunque S su n, con S₁ e S₂ sulla stessa linea di richiamo.
+3. Si ribalta su π₁ il piano γ proiettante in prima che contiene n (t₁γ ≡ n₁): P\* e S\* sulle perpendicolari a n₁, alla distanza delle quote.
+4. Su P\*S\*, da P\* verso l'alto, si misurano 13 cm: Q\*.
+5. A ritroso: da Q\* la perpendicolare a n₁ dà Q₁; con il richiamo Q₂ su n₂. Controllo: Q\*Q₁ è uguale alla quota di Q.
+
+È lo stesso procedimento del Disegno 94, con le tracce al posto dell'orizzontale e della frontale.
+
+#### 3.8.5 Gli esercizi del libro su perpendicolari, intersezioni e distanze (soluzioni del libro)
+
+Il libro risolve gli stessi problemi in forma tecnica e in forma canonica:
+
+- applicazione 18, «Punto di intersezione retta-piano» (pp. 108-111). Risultato: il punto P in cui la retta m incontra il triangolo, con il tratto di m coperto dalla figura tratteggiato in tutte e due le proiezioni («viste virtuali»). Si risolve come l'esercizio 3.8.1, con il piano ausiliario α (o β) proiettante in prima e i punti L₁ e S₁ sui lati;
+- applicazione 19, «Perpendicolarità retta-piano» (pp. 112-113). Risultato: per i punti M e L di due falde, le rette perpendicolari con la prima proiezione perpendicolare a quella delle orizzontali e la seconda perpendicolare a quella delle frontali. Se la falda sta su un piano parallelo alla linea di terra, anche le orizzontali sono parallele alla LT, quindi la perpendicolare ha tutte e due le proiezioni perpendicolari alla LT: è una retta di profilo, e la si controlla in terza proiezione;
+- applicazione 20, «Distanza punto-piano» (pp. 114-117). Risultato: la distanza d = P̄M̄, con M il piede della perpendicolare; in forma tecnica le quote di P e di M si misurano da o₂. Controllo: P̄M̄ è perpendicolare alla retta di massimo pendio ribaltata;
+- applicazione 21, «Intersezione tra piani» (pp. 118-119). Dati il piano generico α e il piano frontale β, la retta di intersezione è una frontale. Risultato: in forma tecnica f₁ ≡ β₁, i punti K₁ e X₁ dove β₁ taglia i lati AB e BC si richiamano in K₂ e X₂, e f₂ = K₂X₂; in forma canonica T₁f = t₁α ∩ t₁β e f₂ è parallela a t₂α;
+- applicazione 7, «Costruzione di un solido su un piano generico» (pp. 71-74). Risultato: un prisma alzato perpendicolarmente al piano α, con gli spigoli che escono dal piano perpendicolari alle tracce omonime in tutte e due le proiezioni; l'altezza h si misura nel ribaltamento laterale, perpendicolare alla retta di massimo pendio ribaltata, e si riporta a ritroso (Disegno 77 di [[PO 10 - Intersezione retta-piano e distanze]]).
+
+### 3.9 Le sezioni dei solidi
+
+La teoria è in [[PO 11 - Le sezioni dei solidi]]. In ogni esercizio si considera una faccia (o uno spigolo) alla volta, si trova la retta di intersezione tra il suo piano e il piano secante, e si prendono solo i punti in cui questa retta incontra gli spigoli della faccia considerata. La sezione si ripassa e si campisce; la parte di solido oltre il piano si elimina.
+
+#### 3.9.1 Il parallelepipedo tagliato da un piano parallelo alla linea di terra (10 novembre, in aula)
+
+Dati: un parallelepipedo a base rettangolare con le facce parallele ai piani di proiezione e un piano α parallelo alla LT, con le tracce t₁α e t₂α. Richiesta: la sezione nelle proiezioni ortogonali.
+
+Risultato: la sezione 1-2-3-4 è un rettangolo inclinato, con 1 e 2 sugli spigoli verticali della faccia anteriore e 3 e 4 su quelli della faccia posteriore; in seconda è il rettangolo tra r₂ e m₂, in prima copre tutta la pianta, in terza è il segmento r₃m₃ su t₃α.
+
+> [!example] Disegno 95 · La sezione con il piano parallelo alla LT
+> ![[11-sezioni-po-parallelepipedo-piano-parallelo-lt.svg|600]]
+>
+> 1. α non si vede di taglio né in prima né in seconda: si costruisce la terza proiezione del solido e t₃α.
+> 2. La faccia anteriore sta nel piano frontale δ: r = α ∩ δ è parallela alla LT, r₃ = t₃α ∩ t₃δ, r₁ ≡ t₁δ, r₂ alla quota di r₃.
+> 3. r₂ taglia gli spigoli verticali della faccia anteriore in 1₂ e 2₂.
+> 4. Lo stesso con il piano frontale γ della faccia posteriore: m dà 3 e 4. I piani di profilo dei fianchi qui non servono.
+> 5. Si ripassa e si campisce la sezione; la parte sopra α si elimina.
+
+#### 3.9.2 La stessa sezione in cavaliera militare (10 novembre, in aula)
+
+Dati: un parallelepipedo 3 × 4 × 5, senza scala delle unità, e lo stesso piano parallelo alla LT. Richiesta: la sezione in cavaliera militare.
+
+Risultato: la stessa sezione 1-2-3-4, che qui si vede: r′ e m′ sono parallele a x′, 1 e 2 sugli spigoli verticali della faccia anteriore, 3 e 4 su quelli della posteriore, e sui fianchi la sezione va da 4 a 1 e da 2 a 3.
+
+> [!example] Disegno 96 · La sezione in cavaliera militare
+> ![[11-sezioni-cavaliera-parallelepipedo-piano-parallelo-lt.svg|600]]
+>
+> 1. Si disegna il solido in cavaliera militare (x′ e y′ ad angolo retto, z′ verticale) e le tracce di α: t₁′α e t₂′α parallele a x′, t₃′α su π₃.
+> 2. Piano β della faccia anteriore: t₁′β parallela a x′, t₃′β parallela a z′.
+> 3. r′ parte da t₃′α ∩ t₃′β ed è parallela a x′; incontra gli spigoli verticali della faccia anteriore in 1 e 2. Gli altri spigoli che r′ sfiora non contano.
+> 4. Lo stesso con il piano γ della faccia posteriore: m′ dà 3 e 4.
+> 5. Si ripassa la sezione con un segno forte e si campisce; la parte sopra il piano si elimina.
+
+#### 3.9.3 Il solido ruotato tagliato da un piano verticale (10 novembre, in aula)
+
+Dati: un parallelepipedo ruotato in pianta e un piano secante α verticale (t₂α perpendicolare alla LT). Richiesta: la sezione nelle proiezioni ortogonali.
+
+Risultato: la sezione 1-2-3-4 è un rettangolo verticale: in seconda proiezione è il rettangolo tra m₂ e r₂, che si campisce; in pianta è il segmento r₁m₁ su t₁α, che si rinforza.
+
+> [!example] Disegno 97 · La sezione con il piano verticale
+> ![[11-sezioni-po-parallelepipedo-piano-verticale.svg|600]]
+>
+> 1. Le facce laterali stanno su piani proiettanti in prima, β davanti e γ dietro: basta la prima traccia.
+> 2. Due piani verticali si incontrano in una retta verticale: r = α ∩ β ha r₁ ≡ T₁ᵣ = t₁α ∩ t₁β e r₂ perpendicolare alla LT.
+> 3. r₂ taglia gli spigoli orizzontali della faccia anteriore, in alto e a terra: 1₂ e 2₂.
+> 4. Lo stesso con γ: m₁ ≡ T₁ₘ, m₂ perpendicolare alla LT, punti 3₂ e 4₂.
+> 5. Si tiene la parte destra del solido, così la sezione si vede di fronte.
+
+#### 3.9.4 Il parallelepipedo tagliato da un piano proiettante in seconda (24 novembre, in aula)
+
+Dati: un parallelepipedo con le facce parallele ai piani di proiezione e un piano α proiettante in seconda che taglia il fianco destro e la faccia superiore. Richiesta: la sezione.
+
+Risultato: la sezione 1-2-3-4: in seconda proiezione è il segmento su t₂α (1₂ ≡ 2₂ e 3₂ ≡ 4₂), in prima è un rettangolo che si campisce. Il disegno è il Disegno 79 di [[PO 11 - Le sezioni dei solidi]].
+
+Come si arriva:
+
+1. Il fianco destro sta nel piano di profilo β: r = α ∩ β è proiettante in seconda, quindi r₂ è il punto in cui t₂α incontra il fianco, e r₁ è perpendicolare alla LT.
+2. r taglia i due spigoli orizzontali del fianco in 1 e 2; con il richiamo si trovano 1₁ e 2₁.
+3. La faccia superiore sta nel piano orizzontale γ: s = α ∩ γ è di nuovo proiettante in seconda, con s₂ su t₂α alla quota della faccia.
+4. s taglia gli spigoli della faccia superiore in 3 e 4 (a lezione la docente li chiama di nuovo 1 e 2).
+5. Si campisce il rettangolo 1-2-3-4 in prima proiezione e si toglie il pezzo di solido sopra α.
+
+#### 3.9.5 La piramide tagliata da un piano generico (24 novembre, in aula)
+
+Dati: una piramide a base triangolare ABC su π₁, con AC parallelo alla LT, e un piano generico α con t₁α parallela ad AB. Richiesta: la sezione nelle due proiezioni e il suo ribaltamento.
+
+Risultato: il triangolo di sezione 1-2-3, con 1 su VC, 2 su VA e 3 su VB; in prima proiezione 2₁3₁ è parallelo ad A₁B₁ e all'asse; in seconda 2₂3₂ è parallelo alla LT. Il ribaltamento 1\*2\*3\* è la sezione in vera forma. I disegni sono i Disegni 83, 85 e 86 di [[PO 11 - Le sezioni dei solidi]].
+
+Come si arriva:
+
+1. Punto 1, con il piano β proiettante in prima per VC: t₁β per V₁C₁. r = α ∩ β ha T₁ᵣ = t₁α ∩ t₁β e T₂ᵣ = t₂α ∩ t₂β; r₁ ≡ t₁β, r₂ = (T₁ᵣ)₂T₂ᵣ. r₂ incontra V₂C₂ in 1₂ (non gli altri spigoli: conta solo quello del piano), e con il richiamo 1₁.
+2. Punto 2, con il piano γ proiettante in seconda per VA: t₂γ per V₂A₂. s₂ ≡ t₂γ, s₁ = T₁ₛ(T₂ₛ)₁ incontra V₁A₁ in 2₁; con il richiamo 2₂. Questa volta il punto si legge in prima.
+3. Punto 3 con l'omologia di Desargues (centro V₁, asse t₁α): A₁B₁ è parallela all'asse, quindi da 2₁ la parallela ad A₁B₁ incontra V₁B₁ in 3₁.
+4. Controllo: A₁C₁ prolungata fino all'asse in K; la retta K1₁ deve passare per 2₁.
+5. Seconda proiezione di 3: VB è una retta di profilo e il richiamo non basta. 2-3 è un'orizzontale di α, quindi 3₂ sta su V₂B₂ alla quota di 2₂.
+6. Ribaltamento: da 1₁ la perpendicolare a t₁α dà H; parallela all'asse da 1₁ si riporta la quota di 1; centro H, il raggio va sulla perpendicolare: 1\*. Con l'affinità (1₁3₁ prolungata fino all'asse e da lì verso 1\*) si trova 3\*; 2\*3\* è parallelo all'asse e dà 2\*.
+
+#### 3.9.6 La sezione della piramide con un solo punto e Desargues (soluzione del libro, applicazione 27, pp. 136-140)
+
+Dati: una piramide a base triangolare ABC su π₁, con il vertice V, e un piano generico α con le tracce. Richiesta: la sezione nelle due proiezioni, trovando con un piano ausiliario un solo punto e gli altri con il teorema di Desargues.
+
+Risultato: la sezione è il triangolo 1-2-3, con 1 su VC, 2 su VA e 3 su VB; in pianta 1₁2₁3₁ è l'omologo di C₁A₁B₁ nell'omologia di centro V₁ e asse t₁α; in seconda 1₂2₂3₂ si trova con le linee di richiamo.
+
+> [!example] Disegno 98 · La sezione della piramide nel libro
+> ![[b15-libro-p139-sezione-piramide-desargues.png|520]]
+>
+> 1. Piano β proiettante in prima per VC: t₁β per V₁ e C₁. Retta m = α ∩ β: m₁ ≡ t₁β, m₂ = (T₁ₘ)₂T₂ₘ.
+> 2. m₂ incontra V₂C₂ in 1₂; con il richiamo 1₁ su V₁C₁.
+> 3. Omologia: asse t₁α ≡ u, centro V₁ ≡ U, coppia C₁ e 1₁.
+> 4. C₁A₁ prolungato fino all'asse, e da lì la retta per 1₁: incontra V₁A₁ in 2₁. Lo stesso con C₁B₁: 3₁ su V₁B₁.
+> 5. Con i richiami 2₂ su V₂A₂ e 3₂ su V₂B₂ (qui nessuno spigolo è di profilo). Si campisce la sezione e si completa il solido.
+
+#### 3.9.7 Gli altri esercizi del libro sulle sezioni (soluzioni del libro)
+
+- Applicazione 22 (pp. 120-121): solidi tagliati da piani verticali, proiettanti e paralleli alla linea di terra. Risultato: con i piani verticali la sezione si legge in pianta sulla traccia; con il piano parallelo alla LT si trova con il ribaltamento laterale di un piano di profilo, dove il piano secante si vede di taglio (come la terza proiezione dell'esercizio 3.9.1).
+- Applicazione 23 (pp. 122-123): piramidi e prismi tagliati da piani frontali, orizzontali, di profilo e proiettanti. Risultato: le sezioni con piani frontali, orizzontali e di profilo sono in vera grandezza nella proiezione parallela al piano (seconda, prima e terza), e quella orizzontale di una piramide è un'omotetia della base.
+- Applicazioni 24 e 25 (pp. 124-131): prisma tagliato da un piano generico, in proiezioni ortogonali e in cavaliera militare. Risultato: due punti a terra su t₁α, i punti sulle facce frontali con le frontali (seconda proiezione parallela a t₂α), quello sul fianco di profilo con il ribaltamento laterale; sulle facce opposte parallele le rette di sezione sono parallele.
+- Applicazione 26 (pp. 132-135): prisma ruotato in pianta tagliato da un piano generico. Risultato: le facce laterali sono proiettanti in prima; i punti a terra sono le intersezioni tra gli spigoli di base e t₁α, e la retta di intersezione di ogni faccia incontra lo spigolo verticale e quello di base.
+- In tutti: l'ultima consegna è completare il solido risultante.
+
+---
+
+## 4. L'ASSONOMETRIA
+
+Gli esercizi di assonometria vengono da quattro fonti:
+
+- gli esercizi svolti in aula il 10 e il 12 novembre;
+- la scheda «Esercizio guidato ASSONOMETRIA_ORTOGONALE»;
+- le applicazioni delle proiezioni assonometriche nel libro della docente (allegato 566_3.pdf, pp. 185-216);
+- il ripasso del 24 novembre per la Prova n. 2.
+
+L'assonometria è l'argomento della Prova n. 2 di giovedì 26 novembre. La teoria che serve sta in [[AX 1 - Principi e assonometria ortogonale]], [[AX 2 - La cavaliera militare]], [[AX 3 - La cavaliera frontale]] e [[AX 4 - Piani e sezioni in assonometria]].
+
+La docente raccomanda di prepararsi un foglio A3 con tutte le assonometrie, svolte correttamente. Gli errori classici sono due: sbagliare le assonometrie, oppure averle studiate senza averle capite.
+
+### 4.1 L'assonometria ortogonale
+
+#### 4.1.1 Le unità accorciate dal triangolo delle tracce (soluzione della docente, scheda «Esercizio guidato ASSONOMETRIA_ORTOGONALE»)
+
+Dati: il triangolo delle tracce con gli assi x′, y′, z′ e i ribaltamenti dei piani coordinati già disegnati, e in alto a destra le proiezioni ortogonali di un solido con gli assi ribaltati x\*, y\*, z\*. Richiesta: svolgere l'assonometria raddoppiando le misure delle proiezioni ortogonali, tenendo conto di come il solido è disposto rispetto agli assi.
+
+> [!success]- Soluzione
+> Risultato: il triangolo delle tracce della scheda è isoscele (il lato XY è orizzontale e Z sta sulla verticale del suo punto medio), quindi l'assonometria è dimetrica: le unità accorciate su x′ e su y′ sono uguali, quella su z′ è diversa.
+>
+> Come si arriva:
+> 1. Si controlla che O′ sia l'ortocentro: z′ è l'altezza del triangolo condotta da Z, e x′, y′ passano per gli altri due vertici.
+> 2. Faccia xOy: sulla semicirconferenza di diametro XY, sotto il triangolo, c'è O\*, dove arriva il prolungamento di z′; O\*X e O\*Y sono x\* e y\*, ad angolo retto. Lì si segnano le unità vere u\*x e u\*y.
+> 3. Con le perpendicolari a XY le unità vere si riportano su x′ e su y′: perché tra la faccia ribaltata e la sua proiezione c'è un'affinità ortogonale con asse XY.
+> 4. Faccia yOz: la semicirconferenza di diametro YZ dà un altro O\*, con y\* e z\*; si segna u\*z e la si riporta su z′ con la perpendicolare a YZ.
+> 5. Le misure del solido, raddoppiate, si prendono sulle proiezioni ortogonali con gli assi ribaltati e si portano negli assi assonometrici con le unità accorciate.
+
+> [!example] Disegno 113 · La scheda della docente
+> ![[ap-scheda-assonometria-ortogonale.png|520]]
+>
+> In basso la faccia xOy ribaltata (x\*, y\*, O\*), a destra la faccia yOz ribaltata (y\*, z\*, O\*); in alto a destra le proiezioni ortogonali del solido.
+> La costruzione è la stessa del Disegno 103 in [[AX 1 - Principi e assonometria ortogonale]].
+
+#### 4.1.2 Assonometria ortogonale dimetrica di due solidi (proposto, non fatto a lezione, libro della docente, applicazione 13, pp. 207-210)
+
+Dati: pianta e prospetto di due solidi, un prisma triangolare e una lastra inclinata appoggiata sopra (vertici A₁, A₂). Richiesta: disegnare l'assonometria ortogonale dimetrica.
+
+> [!success]- Soluzione
+> Risultato: il triangolo delle tracce Tx Ty Tz è isoscele, quindi u′x = u′y e u′z è diversa; la pianta si porta in assonometria con l'affinità ortogonale della faccia xy ribaltata, e le altezze con il ribaltamento della faccia yz.
+>
+> Come si arriva:
+> 1. Si disegnano il triangolo delle tracce, le altezze e O′; i ribaltamenti delle facce xy (O\* in basso) e yz (O\* a destra) danno le unità accorciate.
+> 2. In questa assonometria basterebbe ribaltare un solo piano verticale, perché le unità su x′ e y′ sono uguali; il ribaltamento del piano orizzontale serve comunque per la pianta.
+> 3. Si ridisegna la pianta sugli assi ribaltati x\* e y\* (il libro consiglia di tracciarli sul disegno in proiezioni ortogonali e poi riportare le misure).
+> 4. Ogni punto della pianta ribaltata si porta nella pianta assonometrica con le perpendicolari a TxTy: è l'affinità ortogonale con asse TxTy.
+> 5. Si fa lo stesso con l'alzato ribaltato sul piano yz (A₃\*): ottenuta la sua immagine assonometrica, le dimensioni sono già ridotte nell'unità di z′.
+> 6. Per il volume si traslano i punti dell'alzato allineandoli ai punti corrispondenti della pianta assonometrica.
+
+> [!example] Disegno 114 · L'impostazione nel libro
+> ![[ap-libro-p207-ortogonale-dimetrica-costruzione.png|600]]
+>
+> Il triangolo delle tracce, le unità ribaltate e la pianta ribaltata sotto TxTy (allegato, p. 207).
+
+> [!example] Disegno 115 · Il risultato nel libro
+> ![[ap-libro-p210-ortogonale-dimetrica-risultato.png|600]]
+>
+> L'alzato ribaltato in alto a destra, la pianta ribaltata in basso e i due solidi in assonometria al centro (allegato, p. 210).
+
+### 4.2 La cavaliera militare
+
+#### 4.2.1 Il prisma con pianta 4 × 2 cm e altezza 5 cm (10 novembre, in aula)
+
+Dati: una pianta rettangolare di 4 × 2 cm; unità di 2 cm su x′ e y′, di 1,5 cm su z′; altezza vera del solido 5 cm. Richiesta: disegnare il solido in cavaliera militare con l'angolo a terra di 90 gradi, con la seconda e la terza proiezione assonometrica.
+
+> [!success]- Soluzione
+> Risultato: l'altezza ridotta è h′ = 3,75 cm (5 × 1,5 / 2).
+>
+> Come si arriva:
+> 1. Si disegnano x′ e y′ ad angolo retto e z′; si segnano 2 cm su x′ e y′ (con il segno di uguaglianza) e 1,5 cm su z′.
+> 2. Si disegna la pianta in vera forma, con un segno leggero: in cavaliera militare il quadro è il piano della pianta.
+> 3. Si ribalta z: su z\* si riporta col compasso l'unità vera di 2 cm, perché nello spazio le unità sono uguali su tutti gli assi. Unendo i 2 cm su z\* con 1,5 cm su z′ si trova s\*.
+> 4. Si prendono i 5 cm su z\* e si portano su z′ con la parallela a s\*: è h′.
+> 5. Seconda e terza proiezione assonometrica: la pianta si proietta su x′ (parallelamente a y′) e su y′ (parallelamente a x′), poi si alza fino a h′.
+> 6. Dai vertici della pianta si alzano gli spigoli paralleli a z′, lunghi h′, e si chiude la faccia superiore; gli spigoli nascosti si tratteggiano.
+
+Il disegno è il Disegno 106 in [[AX 2 - La cavaliera militare]].
+
+#### 4.2.2 Un solido composto con il metodo del prospetto (proposto, non fatto a lezione, libro della docente, applicazione 7, pp. 185-188)
+
+Dati: pianta e prospetto di un solido composto, misurato con il modulo a, e gli assi x′, y′, z′ con le unità u′x, u′y, u′z. Richiesta: disegnare la cavaliera militare.
+
+> [!success]- Soluzione
+> Risultato: il solido composto in cavaliera militare, con la pianta in vera forma e le altezze ridotte trovate con l'affinità del prospetto ribaltato (direzione U∞).
+>
+> Come si arriva:
+> 1. Prima di disegnare si valuta, anche con schizzi a mano libera, in che direzione ruotare gli assi e l'oggetto perché i volumi siano tutti leggibili: ogni vista nasconde una parte della composizione.
+> 2. Si disegna la pianta in vera forma sugli assi x′ e y′ con il modulo a.
+> 3. Si ribalta il piano verticale del prospetto intorno a y′: z\* è perpendicolare a y′, e su z\* si segna l'unità vera u\*z.
+> 4. Si uniscono u\*z e u′z: è la direzione U∞ dell'affinità tra il prospetto ribaltato e il prospetto assonometrico.
+> 5. Ogni punto del prospetto ribaltato si porta in assonometria con le parallele a U∞; da lì le altezze si riportano sul solido con le verticali parallele a z′.
+> 6. Si comincia dai solidi in primo piano. Le unità di misura, nel disegno finale, si possono cancellare e ridisegnare a lato.
+
+> [!example] Disegno 116 · I dati nel libro
+> ![[ap-libro-p185-cavaliera-militare-dati.png|600]]
+>
+> A sinistra pianta e prospetto con il modulo a, a destra gli assi e la pianta in vera forma (allegato, p. 185).
+
+> [!example] Disegno 117 · Il risultato nel libro
+> ![[ap-libro-p188-cavaliera-militare-risultato.png|600]]
+>
+> Il solido composto in cavaliera militare, con le costruzioni in grigio; le unità di misura sono ridisegnate in basso a sinistra (allegato, p. 188).
+
+Il libro ha altri due esercizi sulla cavaliera militare: l'applicazione 8 (pp. 189-193) e l'applicazione 9, la cavaliera militare dal basso (pp. 194-196).
+
+### 4.3 La cavaliera frontale
+
+#### 4.3.1 Un parallelepipedo staccato dal quadro, con il metodo della pianta (12 novembre, in aula)
+
+Dati: un solido semplice di cui si conoscono pianta e prospetto. Richiesta: disegnarlo in cavaliera frontale.
+
+> [!success]- Soluzione
+> Risultato: il prospetto resta in vera forma sul quadro; la pianta assonometrica si ottiene dalla pianta ribaltata con l'affinità di asse x′; gli spigoli di profondità sono tutti paralleli a y′ e l'altezza resta quella vera.
+>
+> Come si arriva:
+> 1. Si disegna lo schema della direzione: x′ e z′ ad angolo retto con l'unità vera, y′ inclinato con un'unità un po' più corta; si ribalta y e si trova la direzione unendo le due unità.
+> 2. Si disegna il prospetto con le misure vere, senza calcarlo: il solido gli starà davanti.
+> 3. Si ribalta la pianta sotto x′. Se il solido è staccato dal quadro, la distanza a cui inizia si prende su y\* e si porta su y′: è il lato posteriore; poi si aggiunge la profondità del solido: è il lato anteriore.
+> 4. A₁\*B₁\* è parallela a y\*, quindi A₁′B₁′ è parallela a y′; B₁\*C₁\* è parallela all'asse, quindi anche B₁′C₁′ lo è. Si chiude la pianta assonometrica, leggera.
+> 5. Dai vertici si alzano gli spigoli paralleli a z′ con l'altezza vera; lo spigolo nascosto si tratteggia.
+
+Il disegno è il Disegno 110 in [[AX 3 - La cavaliera frontale]] (ricostruzione: il solido della lavagna non si capisce dalla registrazione).
+
+A casa bisogna porsi le domande da soli: e se aggiungo un pezzo al solido, se scavo qui, se tolgo una parte? Conviene inventare un solido e provare a farne l'assonometria.
+
+#### 4.3.2 Una casa con il camino (proposto, non fatto a lezione, libro della docente, applicazione 10, pp. 197-199)
+
+Dati: il solido in proiezioni ortogonali, una casa con il tetto a capanna e il camino, larga tre moduli a e profonda a + b; gli assi con u′y più piccola di u′x. Richiesta: disegnare un'assonometria cavaliera frontale.
+
+> [!success]- Soluzione
+> Risultato: il prospetto della casa resta in vera forma sul quadro; le profondità a e b si riducono su y′ con la direzione di proiezione S∞, e tutti gli spigoli di profondità sono paralleli a y′.
+>
+> Come si arriva:
+> 1. Il quadro coincide con π₂: u′x e u′z non si riducono, e il prospetto si disegna con le misure vere.
+> 2. Si ribalta il triangolo della squadretta intorno a y′: y\* è perpendicolare a y′, e su y\* si segna l'unità vera u\*y. Unendo u\*y con u′y si trova S∞.
+> 3. Si riportano su y\* le profondità vere a e b (in rosso nel libro) e con le parallele a S∞ si portano su y′.
+> 4. Dai vertici del prospetto si conducono le parallele a y′, lunghe quanto le profondità ridotte, e si chiudono le facce posteriori, il tetto e il camino.
+> 5. Le linee nascoste si tratteggiano; le facce si campiscono come nel libro.
+
+> [!example] Disegno 118 · I dati nel libro
+> ![[ap-libro-p197-cavaliera-frontale-dati.png|600]]
+>
+> A destra pianta e prospetto della casa; al centro gli assi della cavaliera frontale con u′y più corta (allegato, p. 197).
+
+> [!example] Disegno 119 · Il risultato nel libro
+> ![[ap-libro-p199-cavaliera-frontale-risultato.png|600]]
+>
+> La direzione S∞ unisce u\*y e u′y; le profondità a e b prese su y\* (in rosso) si portano su y′ con le parallele a S∞ (allegato, p. 199).
+
+Il libro ha altri due esercizi sulla cavaliera frontale: l'applicazione 11, cavaliera associata alle proiezioni ortogonali (pp. 200-203), e l'applicazione 12, con l'omologia di ribaltamento del piano π₁ (pp. 204-206).
+
+### 4.4 Le sezioni in assonometria
+
+#### 4.4.1 Il parallelepipedo 3 × 4 × 5 tagliato da un piano parallelo alla linea di terra (10 novembre, in aula)
+
+Dati: un parallelepipedo a base rettangolare di 3 × 4 × 5, disegnato in cavaliera militare con le misure riportate direttamente, e un piano secante α parallelo alla linea di terra. Richiesta: costruire la sezione.
+
+> [!success]- Soluzione
+> Risultato: la sezione è il rettangolo inclinato 1-2-3-4, con 1 e 2 sugli spigoli verticali della faccia anteriore e 3 e 4 su quelli della faccia posteriore; la parte del solido sopra α si elimina.
+>
+> Come si arriva:
+> 1. Si disegna il piano β della faccia anteriore, con le tracce t₁′β (parallela a x′) e t₃′β (parallela a z′).
+> 2. La retta r = α ∩ β parte dal punto in cui t₃′α incontra t₃′β ed è parallela a x′, perché α e β sono tutti e due paralleli all'asse x.
+> 3. r′ incontra gli spigoli della faccia anteriore in 1 e 2: contano solo gli spigoli di quella faccia, anche se sul disegno r′ si sovrappone ad altri.
+> 4. Lo stesso con il piano γ della faccia posteriore: m′ dà 3 e 4.
+> 5. Sui fianchi la sezione va da 4 a 1 e da 2 a 3, senza costruire altri piani. Si ripassa la sezione con un segno forte e si campisce.
+
+Il disegno è il Disegno 112 in [[AX 4 - Piani e sezioni in assonometria]]; la stessa sezione in proiezioni ortogonali è nella bozza [[11-assonometria-cavaliera-e-sezioni-dei-solidi]].
+
+Il libro ha le sezioni in cavaliera militare nelle applicazioni 3 e 4 delle proiezioni assonometriche (pp. 166-173).
+
+---
+
+## 5. LA PROSPETTIVA
+
+Gli esercizi di prospettiva vengono da tre fonti:
+
+- le esercitazioni in aula del 17, 19, 24 e 26 novembre, quasi tutte guidate alla lavagna (le registrazioni sono parziali: dove i dati non si sentono, l'esercizio è descritto con una figura semplificata);
+- gli esercizi-tipo delle bozze 13, 14 e 16, con dati inventati per esercitarsi (uno di questi, i due solidi ad altezze diverse, è quello consigliato dalla docente il 26 novembre);
+- due esercizi proposti, inventati, sul modello di quanto suggerito a lezione («provate a inventare gli esercizi», «provate figure senza angoli retti»).
+
+La teoria che serve è nelle pagine [[PR 1 - Gli elementi della prospettiva]], [[PR 2 - Traccia e fuga delle rette]], [[PR 3 - Il metodo della pianta]], [[PR 4 - Le altezze e il punto di misura]] e [[PR 5 - La prospettiva a occhio di formica]]. La prospettiva è l'argomento della Prova n. 3, giovedì 17 dicembre.
+
+Nella prospettiva i punti si scrivono con l'apice (A′ è la prospettiva di A), come nell'omologia; Tᵣ′ è la traccia di r, Fᵣ la fuga, Mᵣ il punto di misura, Aᵣ il punto di r riportato sulla fondamentale.
+
+### 5.1 Il metodo
+
+Ogni esercizio di prospettiva si risolve con poche regole:
+
+1. si impostano orizzonte, fondamentale, O₀, O* e il cerchio di distanza;
+2. ogni retta si disegna congiungendo la sua traccia (sulla fondamentale, per le rette del geometrale) e la sua fuga (sull'orizzonte, dove arriva la parallela per O);
+3. rette parallele hanno la stessa fuga: le figure si chiudono sulle fughe;
+4. gli angoli veri si leggono in O*, le lunghezze vere si portano con il punto di misura (o, con la pianta, con il piano proiettante);
+5. le altezze si staccano vere sulla traccia del piano verticale della faccia.
+
+### 5.2 Il metodo della pianta
+
+#### 5.2.1 Il quadrato appoggiato al quadro: il punto C e il controllo a 45° (17 novembre, in aula; figura semplificata)
+
+Dati: una figura appoggiata sul geometrale, con due vertici A e B attaccati al quadro; la pianta è disegnata sopra l'orizzonte, con O ≡ O*. Richiesta: la prospettiva della figura con il metodo della pianta. Nell'esercizio della lezione c'era anche un lato AE inclinato di un angolo qualsiasi (con una misura di 7 cm); qui la figura è semplificata in un quadrato ABCD, come negli schemi della sbobina.
+
+Risultato: A′ e B′ stanno sulla fondamentale; B′C′ va in O₀; D′C′ è parallelo alla fondamentale; la diagonale A′C′ va nel punto di distanza a destra.
+
+> [!example] Disegno 161 · A e B sul quadro, la retta perpendicolare r e il punto C
+> ![[13-prospettiva-metodo-pianta-retta-perpendicolare.svg|620]]
+>
+> 1. Si traccia l'orizzonte, che è anche la linea del quadro in pianta, la fondamentale un paio di centimetri sotto, O₀, O ≡ O* e il cerchio di distanza. Perché: sono il riferimento di ogni prospettiva.
+> 2. Da A e B si scende in verticale sulla fondamentale: A′ e B′. Perché: A e B stanno sul quadro e sul geometrale, quindi sulla fondamentale.
+> 3. La retta r del lato BC è perpendicolare al quadro: traccia B′ ≡ Tᵣ′, fuga O₀. Si traccia r′ = B′O₀. Perché: la parallela a r per O è OO₀.
+> 4. In pianta si traccia il raggio OC; dove incontra la linea del quadro si scende con la verticale. Dove la verticale incontra r′ c'è C′. Perché: la verticale è la retta in cui il piano proiettante taglia il quadro.
+> 5. Il lato DC è parallelo al quadro: D′C′ si traccia parallelo alla fondamentale, e D′ si trova come C′ (raggio OD e verticale), oppure sulla retta A′O₀.
+
+> [!example] Disegno 162 · Il controllo con la diagonale a 45°
+> ![[13-prospettiva-retta-a-45-punto-di-distanza.svg|620]]
+>
+> 1. La diagonale s = AC forma 45° con il quadro: la parallela per O arriva sull'orizzonte nel punto di distanza a destra D_d. Perché: le rette a 45° hanno la fuga sul cerchio di distanza.
+> 2. La traccia di s è A, quindi Tₛ′ ≡ A′; s′ = A′D_d.
+> 3. Controllo: s′ deve passare per C′. Se non ci passa, c'è un errore nel disegno.
+
+Per i lati inclinati di un angolo qualsiasi, come AE nell'esercizio della lezione, la fuga si trova sempre conducendo da O, in pianta, la parallela al lato fino alla linea del quadro.
+
+#### 5.2.2 Il rettangolo inclinato sul quadro (esercizio-tipo della bozza 13; dati inventati, non della docente)
+
+Dati: il rettangolo ABCD sta sul geometrale, con il vertice A appoggiato al quadro; il lato AB forma 35° con il quadro ed è lungo 7,5 cm, il lato AD è lungo 4,5 cm. Distanza d = 8,5 cm, altezza dell'occhio 4,5 cm. Richiesta: la prospettiva di ABCD con il metodo della pianta.
+
+Risultato: il quadrilatero A′B′C′D′ del disegno. A′ sta sulla fondamentale; A′B′ e D′C′ vanno verso Fᵣ, A′D′ e B′C′ verso Fₙ; l'angolo Fᵣ O Fₙ è retto.
+
+> [!example] Disegno 163 · Il rettangolo con il metodo della pianta
+> ![[b13-esercizio-rettangolo-metodo-della-pianta.svg|620]]
+>
+> 1. Orizzonte (linea del quadro in pianta), fondamentale 4,5 cm sotto, O₀ e O ≡ O* 8,5 cm sotto O₀. Perché: la distanza tra orizzonte e fondamentale è l'altezza dell'occhio.
+> 2. Pianta sopra l'orizzonte, con A sulla linea del quadro; da A si scende sulla fondamentale: A′. Perché: A sta sul quadro e sul geometrale. A′ è la traccia sia di r (retta di AB) sia di n (retta di AD).
+> 3. Da O la parallela a r dà Fᵣ sull'orizzonte, la parallela a n dà Fₙ. Perché: la fuga è dove arriva la parallela per O.
+> 4. r′ = A′Fᵣ e n′ = A′Fₙ. Perché: la prospettiva di una retta congiunge traccia e fuga.
+> 5. Il raggio OB, portato giù in verticale dalla linea del quadro, dà B′ su r′; il raggio OD dà D′ su n′. Perché: la verticale è la traccia del piano proiettante.
+> 6. B′Fₙ e D′Fᵣ si incontrano in C′. Perché: rette parallele hanno la stessa fuga.
+> 7. Controllo: il raggio OC, portato giù in verticale, passa per C′.
+
+#### 5.2.3 Il quadrato in prospettiva centrale con il punto di distanza (proposto, inventato; non fatto a lezione)
+
+Dati: un quadrato ABCD di lato 5 cm sul geometrale, con il lato AB sulla fondamentale (cioè appoggiato al quadro) e A 3 cm a sinistra di O₀. Distanza d = 7,5 cm, altezza dell'occhio 3,5 cm. Richiesta: la prospettiva del quadrato senza disegnare la pianta, usando solo O₀ e il punto di distanza.
+
+Risultato: un trapezio A′B′C′D′ con la base A′B′ vera (5 cm) sulla fondamentale e il lato D′C′ più corto, parallelo alla fondamentale (con questi dati D′C′ è lungo 3 cm, a 1,4 cm sopra la fondamentale).
+
+> [!example] Disegno 164 · Il quadrato in prospettiva centrale
+> ![[ap-pr-esercizio-quadrato-punto-di-distanza.svg|620]]
+>
+> 1. Orizzonte, fondamentale 3,5 cm sotto, O₀, O* 7,5 cm sotto O₀ e il cerchio di distanza; dove il cerchio incontra l'orizzonte ci sono D_d e Dₛ. Perché: i punti di distanza sono le fughe delle rette a 45°.
+> 2. A′B′ sulla fondamentale, in vera grandezza. Perché: AB sta sul quadro, dove le misure sono vere.
+> 3. Si uniscono A′ e B′ con O₀. Perché: AD e BC sono perpendicolari al quadro, quindi hanno la fuga in O₀.
+> 4. Si unisce A′ con D_d: dove incontra B′O₀ c'è C′. Perché: la diagonale AC forma 45° con il quadro e la sua traccia è A.
+> 5. Da C′ si traccia la parallela alla fondamentale fino ad A′O₀: D′. Perché: DC è parallelo al quadro, quindi la sua prospettiva è parallela alla fondamentale.
+
+### 5.3 Le altezze
+
+#### 5.3.1 Le altezze di un solido con lo schema laterale (19 novembre, in aula)
+
+Dati: la pianta in prospettiva di un parallelepipedo, con lo spigolo per B′ sul quadro, e lo schema laterale con l'omino, il quadro e il solido. Richiesta: le altezze degli spigoli in prospettiva. Le misure dell'esercizio non sono nella registrazione.
+
+Risultato: lo spigolo per B′, che sta sul quadro, ha l'altezza vera; gli spigoli dietro hanno l'altezza ridotta letta sul quadro nello schema laterale.
+
+> [!example] Disegno 165 · Le altezze con lo schema laterale
+> ![[14-prospettiva-altezze-schema-laterale.svg|620]]
+>
+> 1. Nello schema laterale si traguardano dall'occhio lo spigolo superiore e lo spigolo di base della faccia posteriore. Perché: il punto in cui il raggio buca il quadro è il punto del disegno.
+> 2. Il tratto tra i due punti sul quadro (in rosso) è l'altezza dello spigolo nel disegno, dalla fondamentale in su.
+> 3. La misura si porta in orizzontale sulla verticale dello spigolo in prospettiva (qui quello per C′). Perché: sul quadro le orizzontali conservano la quota.
+> 4. Lo spigolo per B′ si alza con l'altezza vera. Perché: sta sul quadro.
+> 5. Si chiude con le fughe: il lato superiore di ogni faccia va nella stessa fuga del lato di base. Bastano due raggi, uno per faccia, non quattro.
+
+### 5.4 Il punto di misura
+
+#### 5.4.1 La prospettiva senza pianta: il segmento AB e la retta perpendicolare (19 novembre, in aula)
+
+Dati: nessuno schema in pianta. Si sceglie la fuga Fᵣ di r, la traccia e il punto A′ su r′; si conosce la lunghezza di AB e si sa che la retta s, in B, è perpendicolare a r. Richiesta: B′ e la retta s′. Le misure non si sentono nella registrazione; la docente le raddoppia perché si veda meglio.
+
+Risultato: B′ sta su r′ dove la retta da Mᵣ per Bᵣ la incontra; s′ è la retta B′Fₛ, con l'angolo Fᵣ O* Fₛ di 90°.
+
+> [!example] Disegno 166 · Il punto di misura e la retta perpendicolare
+> ![[14-prospettiva-punto-di-misura-e-angolo-retto.svg|620]]
+>
+> 1. Orizzonte, fondamentale, O₀, O* sotto O₀ alla distanza d; si scelgono Fᵣ e la traccia, si traccia r′ e si sceglie A′. Perché: senza pianta si decide direttamente sul quadro.
+> 2. Centro in Fᵣ, raggio FᵣO*: si riporta O* sull'orizzonte e si trova Mᵣ. Perché: è il punto di misura di r.
+> 3. Da Mᵣ si proietta A′ sulla fondamentale (A₀, che più avanti la docente chiama Aᵣ); si riporta la misura vera di AB verso la fuga e si trova B₀. Perché: sulla fondamentale le misure sono vere.
+> 4. Si unisce B₀ con Mᵣ: dove incontra r′ c'è B′.
+> 5. In O* si costruisce l'angolo di 90° con O*Fᵣ: il secondo lato dà Fₛ. s′ = B′Fₛ. Perché: l'angolo vero si legge in O*.
+
+#### 5.4.2 L'esercitazione del 24 novembre: il lato CD su r e il lato su m (24 novembre, in aula; ricostruita dalle frasi dei compagni)
+
+Dati: la prospettiva di una figura già avviata, con C′ costruito; la retta r (fuga Fᵣ, punto di misura Mᵣ) e la retta m (punto di misura Mₘ). CD = 1,4 sulla retta parallela a r; sull'altra retta la misura è 2,1. La spiegazione della docente non è nella registrazione: si sentono solo i compagni che si ripetono i passaggi.
+
+Risultato: D′ sta sulla retta C′Fᵣ, dove la incontra la retta MᵣDᵣ.
+
+Si risolve con la stessa costruzione del Disegno 166:
+
+1. la retta di CD è parallela a r, quindi ha la stessa fuga: la si fa passare per C′ e per Fᵣ;
+2. si unisce Mᵣ con C′ e si prolunga fino alla fondamentale: lì c'è Cᵣ*;
+3. da Cᵣ* si prende sulla fondamentale la misura di CD (1,4), verso sinistra, e si trova Dᵣ;
+4. si unisce Mᵣ con Dᵣ: dove la retta incontra la retta C′Fᵣ c'è D′;
+5. per il lato che sta sulla retta m si usa il suo punto di misura Mₘ, con la misura 2,1 (punto Cₘ sulla fondamentale, da unire con Mₘ).
+
+#### 5.4.3 Il parallelepipedo senza pianta (esercizio-tipo della bozza 14; dati inventati, non della docente)
+
+Dati: un parallelepipedo sul geometrale con base ABCD (AB = 6 cm, BC = 4 cm) e altezza H = 3,5 cm. Distanza d = 8,5 cm, orizzonte 4,5 cm sopra la fondamentale. La retta r del lato AB forma 38° con il quadro, con la fuga Fᵣ a destra e la traccia 2 cm a sinistra di O₀; A dista 1 cm dalla traccia. Richiesta: la prospettiva senza pianta.
+
+Risultato: il parallelepipedo del disegno. I lati paralleli ad AB vanno in Fᵣ, quelli paralleli a BC in Fₛ, con l'angolo Fᵣ O* Fₛ retto; si vede la faccia superiore, perché l'occhio è più alto del solido; lo spigolo per C′ è nascosto.
+
+> [!example] Disegno 167 · Il parallelepipedo senza pianta
+> ![[b14-esercizio-parallelepipedo-senza-pianta.svg|620]]
+>
+> 1. Orizzonte e fondamentale (4,5 cm), O₀ e O* (8,5 cm sotto O₀); Fᵣ, Tᵣ′ e r′; in O* l'angolo retto con O*Fᵣ dà Fₛ. Perché: AB e BC sono perpendicolari, e l'angolo vero si legge in O*.
+> 2. Mᵣ (centro Fᵣ, raggio FᵣO*) e Mₛ (centro Fₛ, raggio FₛO*). Perché: ogni retta si misura con il suo punto di misura.
+> 3. Sulla fondamentale, 1 cm a destra di Tᵣ′, c'è Aᵣ; MᵣAᵣ incontra r′ in A′. Da Aᵣ si staccano 6 cm verso destra: Bᵣ; MᵣBᵣ incontra r′ in B′.
+> 4. s′ = B′Fₛ. Si proietta B′ da Mₛ sulla fondamentale (Bₛ), si staccano 4 cm verso Fₛ (Cₛ), e MₛCₛ incontra s′ in C′. Perché: B sta anche su s, e su s si misura con Mₛ.
+> 5. D′ = A′Fₛ ∩ C′Fᵣ. Perché: la pianta si chiude sulle fughe, non sui punti di misura.
+> 6. Da Tᵣ′ si alza la traccia tα, lunga; si stacca H = 3,5 cm dalla fondamentale e si unisce l'estremo con Fᵣ: dà le cime per A′ e B′. Perché: sulla traccia del piano le altezze sono vere.
+> 7. Le altre cime con le fughe; si ripassano gli spigoli visti e si tratteggia quello nascosto.
+
+#### 5.4.4 Un triangolo con un angolo di 60° (proposto, inventato; non fatto a lezione)
+
+La docente il 26 novembre consiglia di provare figure senza angoli retti, «se no mi viene in mente che in O* ci sono solo angoli di 90 gradi». Questo esercizio è inventato su quel suggerimento.
+
+Dati: il triangolo ABC sul geometrale, con l'angolo in A di 60°, AB = 7,5 cm e AC = 6 cm. Distanza d = 10 cm, orizzonte 5,5 cm sopra la fondamentale. La retta r di AB forma 40° con il quadro, con la fuga a destra; A è 3,5 cm dietro il quadro e 1 cm a sinistra di O₀. Richiesta: la prospettiva senza pianta.
+
+Risultato: il triangolo A′B′C′ del disegno; l'angolo Fᵣ O* Fₛ è di 60°, Fₛ cade poco a sinistra di O₀; A′B′ si misura con Mᵣ e A′C′ con Mₛ.
+
+> [!example] Disegno 168 · Il triangolo con l'angolo di 60° in A
+> ![[ap-pr-esercizio-triangolo-60.svg|620]]
+>
+> 1. Orizzonte, fondamentale, O₀, O*; si segna Fᵣ, si traccia r′ dalla traccia Tᵣ′ e si colloca A′ su r′. Perché: si comincia dalla retta del primo lato.
+> 2. Si unisce O* con Fᵣ e in O* si costruisce l'angolo di 60°: il secondo lato incontra l'orizzonte in Fₛ. Perché: l'angolo vero tra r e s si legge in O*.
+> 3. s′ è la retta A′Fₛ; prolungata, incontra la fondamentale nella traccia Tₛ′. Perché: A sta anche sulla retta s.
+> 4. Mᵣ con il compasso (centro Fᵣ, raggio FᵣO*); da Mᵣ si proietta A′ sulla fondamentale (Aᵣ), si staccano 7,5 cm verso Fᵣ (Bᵣ) e si riproietta su r′: B′.
+> 5. Mₛ con il compasso (centro Fₛ, raggio FₛO*); da Mₛ si proietta A′ sulla fondamentale (Aₛ), si staccano 6 cm verso Fₛ, cioè a sinistra (Cₛ), e si riproietta su s′: C′. Perché: ogni retta si misura solo con il suo punto di misura.
+> 6. Si unisce B′ con C′. Il lato BC ha una sua fuga, che non serve trovare: i due estremi bastano.
+
+### 5.5 La prospettiva a occhio di formica
+
+#### 5.5.1 Il parallelepipedo a occhio di formica (26 novembre, in aula)
+
+Dati: nessuna misura fissa: la docente chiede di scegliere un rettangolo «che avete in testa» e un'altezza. Orizzonte e fondamentale coincidono; si mette la fondamentale ausiliaria (F) sotto l'orizzonte, dentro il cerchio di distanza. Richiesta: la prospettiva a occhio di formica del parallelepipedo.
+
+Risultato: il solido sta tutto sopra l'orizzonte; la base si riduce a una linea orizzontale sull'orizzonte; la faccia superiore non si vede.
+
+> [!example] Disegno 169 · La pianta con la fondamentale ausiliaria
+> ![[16-occhio-di-formica-pianta-fondamentale-ausiliaria.svg|620]]
+>
+> 1. Orizzonte ≡ fondamentale, O₀, O* sotto alla distanza scelta, (F) sotto l'orizzonte. Perché: l'occhio è sul geometrale, e la pianta sulla fondamentale vera si schiaccerebbe.
+> 2. Si sceglie Fᵣ e la traccia di r su (F); in O* l'angolo di 90° con O*Fᵣ dà Fₙ. Prima di fissare A′ si guarda dove cadono le due fughe. Perché: la riuscita della pianta dipende dall'inclinazione di r′ e da A′.
+> 3. Si sceglie A′ su r′; con Mᵣ si trova B′ (Aᵣ, Bᵣ su (F)).
+> 4. B si considera sulla retta n: con Mₙ si trova C′ (Bₙ, Cₙ su (F)).
+> 5. D′ = A′Fₙ ∩ C′Fᵣ. Perché: si chiude sulle fughe, non sui punti di misura.
+
+> [!example] Disegno 170 · Le altezze sulla traccia del piano α
+> ![[16-occhio-di-formica-altezze-traccia-piano.svg|620]]
+>
+> 1. Si prolunga r′ fino a (F): Tᵣ′. Da lì sale tα, lunga, oltre l'orizzonte. Perché: la traccia del piano verticale sale dalla traccia della retta di base.
+> 2. Su tα si stacca l'altezza vera H a partire dall'orizzonte, non da (F). Perché: nella prospettiva a occhio di formica le altezze si misurano dall'orizzonte.
+> 3. Dalla pianta si alzano le verticali; l'estremo di H proiettato da Fᵣ dà le cime per A′ e B′.
+> 4. Le altre cime con Fₙ. La base sta sull'orizzonte; faccia superiore e spigolo per C′ nascosti.
+
+#### 5.5.2 Due solidi attaccati ad altezze diverse (esercizio consigliato dalla docente il 26 novembre; dati inventati nella bozza 16)
+
+La docente consiglia di non disegnare più un rettangolo solo, ma almeno due solidi ad altezze diverse, H1 e H2, con quello più alto più dietro, e di non mettere mai un punto sulla fondamentale.
+
+Dati: due parallelepipedi sul geometrale, uno dietro l'altro lungo la stessa retta r. Il primo ha base ABCD (AB = 5,5 cm, BC = 4 cm) e altezza H1 = 3 cm; il secondo ha base BEGC (BE = 5,5 cm, EG = 4 cm) e altezza H2 = 5,5 cm. Le facce AB e BE stanno nello stesso piano verticale. Distanza d = 10,5 cm; (F) 6 cm sotto l'orizzonte; r forma 36° con il quadro, con la traccia 6,5 cm a sinistra di O₀; A dista 2 cm dalla traccia. Richiesta: la prospettiva a occhio di formica.
+
+Risultato: i due solidi stanno tutti sopra l'orizzonte; il solido alto spunta dietro quello basso; le due altezze si trovano su una sola traccia tα, quella del piano comune alle facce AB e BE.
+
+> [!example] Disegno 171 · Due solidi a occhio di formica
+> ![[b16-esercizio-due-solidi-h1-h2.svg|620]]
+>
+> 1. Orizzonte ≡ fondamentale, (F) 6 cm sotto, O₀ e O* (10,5 cm sotto O₀).
+> 2. Fᵣ e la traccia su (F), r′; in O* l'angolo retto dà Fₙ.
+> 3. Mᵣ e Mₙ con il compasso. Su (F), 2 cm a destra di Tᵣ′, c'è Aᵣ; si staccano 5,5 cm (Bᵣ) e altri 5,5 cm (Eᵣ). Da Mᵣ su r′: A′, B′, E′. Perché: i tre punti stanno su r.
+> 4. B′ da Mₙ su (F): Bₙ; 4 cm verso Fₙ: Cₙ; riproiettando su B′Fₙ si trova C′.
+> 5. D′ = A′Fₙ ∩ C′Fᵣ e G′ = E′Fₙ ∩ C′Fᵣ. Perché: rette parallele hanno la stessa fuga.
+> 6. Da Tᵣ′ si alza tα; dall'orizzonte si staccano H1 = 3 cm e H2 = 5,5 cm. Perché: le facce AB e BE stanno nello stesso piano, quindi una traccia basta per tutte e due le altezze.
+> 7. H1 da Fᵣ dà le cime per A′ e B′ del solido basso; H2 da Fᵣ le cime per B′ ed E′ del solido alto.
+> 8. Le altre cime con Fₙ; si ripassano gli spigoli visti e si tratteggiano quelli nascosti.
+
 ## Collegamenti
 
 Gli esercizi di questa pagina mettono in pratica la teoria raccolta in [[teoria-omologia]] e [[PO 1 - Il metodo di Monge|Proiezioni ortogonali]], e seguono le lezioni nell'ordine in cui sono state fatte.
@@ -631,3 +1305,5 @@ Le piante e i prospetti dei solidi della [[01-strumenti-materiali-e-regole|prima
 Tutti gli esercizi di omologia applicano le due stesse proprietà spiegate nella bozza [[02-proiezioni-e-omologia-schema|geometria proiettiva e omologia]], e sono l'argomento della prima prova, preparata nel [[00-ripasso-prova-1|ripasso]]. Per chi vuole rifare passo passo le costruzioni di base ci sono anche i tutorial [[02-omologia-dai-due-centri-passo-passo|dai due centri al centro dell'omologia]] e [[02-affinita-ortogonale-passo-passo|l'affinità ortogonale]].
 
 L'affinità torna nel [[07-il-ribaltamento|ribaltamento]], dove tra la prima proiezione di una figura e il suo ribaltamento c'è un'omologia con l'asse sulla cerniera e il centro all'infinito. Gli esercizi sulle figure piane e sulle tracce del piano, dalle [[04-rette-e-piani-nelle-varie-posizioni|rette e i piani nelle varie posizioni]] all'[[05-appartenenza-e-rette-ausiliarie|appartenenza]] e ai [[06-piani-ausiliari-e-perpendicolarita|piani ausiliari]], servono proprio a preparare il ribaltamento: per vedere una figura in vera forma bisogna prima sapere in che piano sta e dove sono le sue tracce.
+
+Gli esercizi dal 27 ottobre in poi continuano lo stesso percorso: il [[PO 9 - Il ribaltamento del punto e del piano generico|ribaltamento del piano generico]], l'[[PO 10 - Intersezione retta-piano e distanze|intersezione retta-piano]] e le [[PO 11 - Le sezioni dei solidi|sezioni dei solidi]] preparano l'[[AX 1 - Principi e assonometria ortogonale|assonometria]], dove gli stessi solidi si vedono nello spazio, e la [[PR 1 - Gli elementi della prospettiva|prospettiva]], argomento della Prova n. 3 del 17 dicembre.

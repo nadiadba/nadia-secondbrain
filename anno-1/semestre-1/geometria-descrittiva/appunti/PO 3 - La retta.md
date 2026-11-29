@@ -16,7 +16,7 @@ tags: [geometria-descrittiva, appunti, teoria]
 >
 > Bozze delle lezioni: [[03-proiezioni-ortogonali-punto-e-rette]] · [[04-rette-e-piani-nelle-varie-posizioni]] · [[05-appartenenza-e-rette-ausiliarie]] · [[06-piani-ausiliari-e-perpendicolarita]]
 
-Capitolo 3 di 8 della teoria delle proiezioni ortogonali. Lezioni: 8-20 ottobre. Questa pagina è un riassunto diviso per tipo di retta; la versione completa, lezione per lezione, è nelle bozze collegate qui sopra.
+Capitolo 3 di 11 della teoria delle proiezioni ortogonali. Lezioni: 8-20 ottobre. Questa pagina è un riassunto diviso per tipo di retta; la versione completa, lezione per lezione, è nelle bozze collegate qui sopra.
 
 ## 3.0 Tre regole che valgono per tutte le rette
 

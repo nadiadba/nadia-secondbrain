@@ -16,7 +16,7 @@ tags: [geometria-descrittiva, appunti, teoria]
 >
 > Bozze delle lezioni: [[04-rette-e-piani-nelle-varie-posizioni]] · [[06-piani-ausiliari-e-perpendicolarita]]
 
-Capitolo 7 di 8 della teoria delle proiezioni ortogonali. Lezioni: 13 e 20 ottobre.
+Capitolo 7 di 11 della teoria delle proiezioni ortogonali. Lezioni: 13 e 20 ottobre.
 
 ## 7.1 La figura e il suo piano (20 ottobre)
 

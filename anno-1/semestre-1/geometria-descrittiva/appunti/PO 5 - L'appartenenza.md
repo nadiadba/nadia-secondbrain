@@ -16,7 +16,7 @@ tags: [geometria-descrittiva, appunti, teoria]
 >
 > Bozze delle lezioni: [[04-rette-e-piani-nelle-varie-posizioni]] · [[05-appartenenza-e-rette-ausiliarie]] · [[06-piani-ausiliari-e-perpendicolarita]]
 
-Capitolo 5 di 8 della teoria delle proiezioni ortogonali. Lezioni: 13-20 ottobre.
+Capitolo 5 di 11 della teoria delle proiezioni ortogonali. Lezioni: 13-20 ottobre.
 
 ## 5.1 Le tre condizioni di appartenenza (13 e 15 ottobre)
 

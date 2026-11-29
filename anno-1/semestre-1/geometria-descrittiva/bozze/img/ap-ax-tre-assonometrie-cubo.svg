@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 540" width="1060" height="540" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="1060" height="540" fill="#fff"/>
+<line x1="190.0" y1="300.0" x2="39.3" y2="387.0" stroke="#999" stroke-width="1.2" stroke-linecap="round"/>
+<text x="27.2" y="399.0" font-size="15" fill="#999" text-anchor="middle" font-weight="normal">x′</text>
+<line x1="190.0" y1="300.0" x2="340.7" y2="387.0" stroke="#999" stroke-width="1.2" stroke-linecap="round"/>
+<text x="352.8" y="399.0" font-size="15" fill="#999" text-anchor="middle" font-weight="normal">y′</text>
+<line x1="190.0" y1="300.0" x2="190.0" y2="126.0" stroke="#999" stroke-width="1.2" stroke-linecap="round"/>
+<text x="190.0" y="117.0" font-size="15" fill="#999" text-anchor="middle" font-weight="normal">z′</text>
+<text x="200.0" y="294.0" font-size="14" fill="#999" text-anchor="start" font-weight="normal">O′</text>
+<polygon points="105.2,349.0 190.0,397.9 190.0,300.0 105.2,251.0" fill="#ffffff" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="274.8,349.0 190.0,397.9 190.0,300.0 274.8,251.0" fill="#ffffff" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="190.0,202.1 105.2,251.0 190.0,300.0 274.8,251.0" fill="#ffffff" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="190.0" y1="300.0" x2="105.2" y2="349.0" stroke="#222" stroke-width="1.2" stroke-dasharray="5 4" stroke-linecap="round"/>
+<line x1="190.0" y1="300.0" x2="274.8" y2="349.0" stroke="#222" stroke-width="1.2" stroke-dasharray="5 4" stroke-linecap="round"/>
+<line x1="190.0" y1="300.0" x2="190.0" y2="202.1" stroke="#222" stroke-width="1.2" stroke-dasharray="5 4" stroke-linecap="round"/>
+<text x="190.0" y="36.0" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Ortogonale isometrica</text>
+<text x="190.0" y="495.0" font-size="14" fill="#222" text-anchor="middle" font-weight="normal">tutte le misure si accorciano</text>
+<text x="190.0" y="515.0" font-size="14" fill="#222" text-anchor="middle" font-weight="normal">allo stesso modo</text>
+<line x1="530.0" y1="250.0" x2="379.3" y2="337.0" stroke="#999" stroke-width="1.2" stroke-linecap="round"/>
+<text x="367.2" y="349.0" font-size="15" fill="#999" text-anchor="middle" font-weight="normal">x′</text>
+<line x1="530.0" y1="250.0" x2="617.0" y2="400.7" stroke="#999" stroke-width="1.2" stroke-linecap="round"/>
+<text x="624.0" y="417.8" font-size="15" fill="#999" text-anchor="middle" font-weight="normal">y′</text>
+<line x1="530.0" y1="250.0" x2="530.0" y2="76.0" stroke="#999" stroke-width="1.2" stroke-linecap="round"/>
+<text x="530.0" y="67.0" font-size="15" fill="#999" text-anchor="middle" font-weight="normal">z′</text>
+<text x="540.0" y="244.0" font-size="14" fill="#999" text-anchor="start" font-weight="normal">O′</text>
+<polygon points="426.1,310.0 486.1,413.9 486.1,323.9 426.1,220.0" fill="#ffffff" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="590.0,353.9 486.1,413.9 486.1,323.9 590.0,263.9" fill="#ffffff" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="530.0,160.0 426.1,220.0 486.1,323.9 590.0,263.9" fill="#d9d9d9" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="530.0" y1="250.0" x2="426.1" y2="310.0" stroke="#222" stroke-width="1.2" stroke-dasharray="5 4" stroke-linecap="round"/>
+<line x1="530.0" y1="250.0" x2="590.0" y2="353.9" stroke="#222" stroke-width="1.2" stroke-dasharray="5 4" stroke-linecap="round"/>
+<line x1="530.0" y1="250.0" x2="530.0" y2="160.0" stroke="#222" stroke-width="1.2" stroke-dasharray="5 4" stroke-linecap="round"/>
+<text x="530.0" y="36.0" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Cavaliera militare</text>
+<text x="530.0" y="495.0" font-size="14" fill="#222" text-anchor="middle" font-weight="normal">la pianta (in grigio) resta vera;</text>
+<text x="530.0" y="515.0" font-size="14" fill="#222" text-anchor="middle" font-weight="normal">si riduce solo l'altezza</text>
+<line x1="920.0" y1="300.0" x2="746.0" y2="300.0" stroke="#999" stroke-width="1.2" stroke-linecap="round"/>
+<text x="732.0" y="305.0" font-size="15" fill="#999" text-anchor="middle" font-weight="normal">x′</text>
+<line x1="920.0" y1="300.0" x2="1043.0" y2="423.0" stroke="#999" stroke-width="1.2" stroke-linecap="round"/>
+<text x="1052.9" y="437.9" font-size="15" fill="#999" text-anchor="middle" font-weight="normal">y′</text>
+<line x1="920.0" y1="300.0" x2="920.0" y2="126.0" stroke="#999" stroke-width="1.2" stroke-linecap="round"/>
+<text x="920.0" y="117.0" font-size="15" fill="#999" text-anchor="middle" font-weight="normal">z′</text>
+<text x="930.0" y="294.0" font-size="14" fill="#999" text-anchor="start" font-weight="normal">O′</text>
+<polygon points="800.0,300.0 850.9,350.9 850.9,230.9 800.0,180.0" fill="#ffffff" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="970.9,350.9 850.9,350.9 850.9,230.9 970.9,230.9" fill="#cfe3f5" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="920.0,180.0 800.0,180.0 850.9,230.9 970.9,230.9" fill="#ffffff" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="920.0" y1="300.0" x2="800.0" y2="300.0" stroke="#222" stroke-width="1.2" stroke-dasharray="5 4" stroke-linecap="round"/>
+<line x1="920.0" y1="300.0" x2="970.9" y2="350.9" stroke="#222" stroke-width="1.2" stroke-dasharray="5 4" stroke-linecap="round"/>
+<line x1="920.0" y1="300.0" x2="920.0" y2="180.0" stroke="#222" stroke-width="1.2" stroke-dasharray="5 4" stroke-linecap="round"/>
+<text x="870.0" y="36.0" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Cavaliera frontale</text>
+<text x="870.0" y="495.0" font-size="14" fill="#222" text-anchor="middle" font-weight="normal">il prospetto (in azzurro) resta vero;</text>
+<text x="870.0" y="515.0" font-size="14" fill="#222" text-anchor="middle" font-weight="normal">si riduce solo la profondità</text>
+</svg>
