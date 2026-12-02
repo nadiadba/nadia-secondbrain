@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+<defs><pattern id="tratt" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#9a9a9a" stroke-width="1"/></pattern></defs>
+<rect x="0" y="0" width="1200" height="840" fill="white"/>
+<text x="30.00" y="32.00" font-family="Helvetica, Arial, sans-serif" font-size="17.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">La scala: quanti gradini e quanto spazio serve per salire allo studio</text>
+<text x="30.00" y="54.00" font-family="Helvetica, Arial, sans-serif" font-size="11.50" fill="#555" text-anchor="start" font-weight="normal">alzata (altezza del gradino) al massimo 18 cm · pedata (dove appoggi il piede) 28 cm · controllo: 2 alzate + 1 pedata = 62-64 cm</text>
+<polyline points="60.00,240.00 60.00,232.94 71.20,232.94 71.20,225.88 82.40,225.88 82.40,218.82 93.60,218.82 93.60,211.76 104.80,211.76 104.80,204.71 116.00,204.71 116.00,197.65 127.20,197.65 127.20,190.59 138.40,190.59 138.40,183.53 149.60,183.53 149.60,176.47 160.80,176.47 160.80,169.41 172.00,169.41 172.00,162.35 183.20,162.35 183.20,155.29 194.40,155.29 194.40,148.24 205.60,148.24 205.60,141.18 216.80,141.18 216.80,134.12 228.00,134.12 228.00,127.06 239.20,127.06 239.20,120.00 279.20,120.00" fill="none" stroke="#d9822b" stroke-width="2.00"/>
+<line x1="50.00" y1="240.00" x2="295.20" y2="240.00" stroke="#1f1f1f" stroke-width="1.20"/>
+<line x1="239.20" y1="120.00" x2="279.20" y2="120.00" stroke="#1f1f1f" stroke-width="3.00"/>
+<text x="259.20" y="112.00" font-family="Helvetica, Arial, sans-serif" font-size="9.50" fill="#555" text-anchor="middle" font-weight="normal">pianerottolo 1,00</text>
+<line x1="60.00" y1="256.00" x2="239.20" y2="256.00" stroke="#1f1f1f" stroke-width="0.80"/>
+<line x1="57.00" y1="259.00" x2="63.00" y2="253.00" stroke="#1f1f1f" stroke-width="1.30"/>
+<line x1="236.20" y1="259.00" x2="242.20" y2="253.00" stroke="#1f1f1f" stroke-width="1.30"/>
+<text x="149.60" y="270.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f1f1f" text-anchor="middle" font-weight="normal" stroke="white" stroke-width="3.15" paint-order="stroke">16 pedate × 0,28 = 4,48 m</text>
+<line x1="38.00" y1="240.00" x2="38.00" y2="120.00" stroke="#1f1f1f" stroke-width="0.80"/>
+<line x1="35.00" y1="243.00" x2="41.00" y2="237.00" stroke="#1f1f1f" stroke-width="1.30"/>
+<line x1="35.00" y1="123.00" x2="41.00" y2="117.00" stroke="#1f1f1f" stroke-width="1.30"/>
+<text x="32.00" y="180.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold" transform="rotate(-90.0 32.00 180.00)">+3,00</text>
+<text x="303.20" y="134.00" font-family="Helvetica, Arial, sans-serif" font-size="13.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">Salire a +3,00</text>
+<text x="303.20" y="152.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#1f1f1f" text-anchor="start" font-weight="normal">17 alzate da 17,6 cm</text>
+<text x="303.20" y="168.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#1f1f1f" text-anchor="start" font-weight="normal">16 pedate da 28 cm</text>
+<text x="303.20" y="184.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#1f1f1f" text-anchor="start" font-weight="normal">una rampa: 4,48 m + pianerottolo</text>
+<polyline points="60.00,450.00 60.00,443.00 71.20,443.00 71.20,436.00 82.40,436.00 82.40,429.00 93.60,429.00 93.60,422.00 104.80,422.00 104.80,415.00 116.00,415.00 116.00,408.00 127.20,408.00 127.20,401.00 138.40,401.00 138.40,394.00 149.60,394.00 149.60,387.00 160.80,387.00 160.80,380.00 172.00,380.00 172.00,373.00 183.20,373.00 183.20,366.00 194.40,366.00 194.40,359.00 205.60,359.00 205.60,352.00 216.80,352.00 216.80,345.00 228.00,345.00 228.00,338.00 239.20,338.00 239.20,331.00 250.40,331.00 250.40,324.00 261.60,324.00 261.60,317.00 272.80,317.00 272.80,310.00 312.80,310.00" fill="none" stroke="#d9822b" stroke-width="2.00"/>
+<line x1="50.00" y1="450.00" x2="328.80" y2="450.00" stroke="#1f1f1f" stroke-width="1.20"/>
+<line x1="272.80" y1="310.00" x2="312.80" y2="310.00" stroke="#1f1f1f" stroke-width="3.00"/>
+<text x="292.80" y="302.00" font-family="Helvetica, Arial, sans-serif" font-size="9.50" fill="#555" text-anchor="middle" font-weight="normal">pianerottolo 1,00</text>
+<line x1="60.00" y1="466.00" x2="272.80" y2="466.00" stroke="#1f1f1f" stroke-width="0.80"/>
+<line x1="57.00" y1="469.00" x2="63.00" y2="463.00" stroke="#1f1f1f" stroke-width="1.30"/>
+<line x1="269.80" y1="469.00" x2="275.80" y2="463.00" stroke="#1f1f1f" stroke-width="1.30"/>
+<text x="166.40" y="480.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f1f1f" text-anchor="middle" font-weight="normal" stroke="white" stroke-width="3.15" paint-order="stroke">19 pedate × 0,28 = 5,32 m</text>
+<line x1="38.00" y1="450.00" x2="38.00" y2="310.00" stroke="#1f1f1f" stroke-width="0.80"/>
+<line x1="35.00" y1="453.00" x2="41.00" y2="447.00" stroke="#1f1f1f" stroke-width="1.30"/>
+<line x1="35.00" y1="313.00" x2="41.00" y2="307.00" stroke="#1f1f1f" stroke-width="1.30"/>
+<text x="32.00" y="380.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold" transform="rotate(-90.0 32.00 380.00)">+3,50</text>
+<text x="336.80" y="324.00" font-family="Helvetica, Arial, sans-serif" font-size="13.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">Salire a +3,50</text>
+<text x="336.80" y="342.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#1f1f1f" text-anchor="start" font-weight="normal">20 alzate da 17,5 cm</text>
+<text x="336.80" y="358.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#1f1f1f" text-anchor="start" font-weight="normal">19 pedate da 28 cm</text>
+<text x="336.80" y="374.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#1f1f1f" text-anchor="start" font-weight="normal">una rampa: 5,32 m + pianerottolo</text>
+<polyline points="60.00,700.00 60.00,692.80 71.20,692.80 71.20,685.60 82.40,685.60 82.40,678.40 93.60,678.40 93.60,671.20 104.80,671.20 104.80,664.00 116.00,664.00 116.00,656.80 127.20,656.80 127.20,649.60 138.40,649.60 138.40,642.40 149.60,642.40 149.60,635.20 160.80,635.20 160.80,628.00 172.00,628.00 172.00,620.80 183.20,620.80 183.20,613.60 194.40,613.60 194.40,606.40 205.60,606.40 205.60,599.20 216.80,599.20 216.80,592.00 228.00,592.00 228.00,584.80 239.20,584.80 239.20,577.60 250.40,577.60 250.40,570.40 261.60,570.40 261.60,563.20 272.80,563.20 272.80,556.00 284.00,556.00 284.00,548.80 295.20,548.80 295.20,541.60 306.40,541.60 306.40,534.40 317.60,534.40 317.60,527.20 328.80,527.20 328.80,520.00 368.80,520.00" fill="none" stroke="#d9822b" stroke-width="2.00"/>
+<line x1="50.00" y1="700.00" x2="384.80" y2="700.00" stroke="#1f1f1f" stroke-width="1.20"/>
+<line x1="328.80" y1="520.00" x2="368.80" y2="520.00" stroke="#1f1f1f" stroke-width="3.00"/>
+<text x="348.80" y="512.00" font-family="Helvetica, Arial, sans-serif" font-size="9.50" fill="#555" text-anchor="middle" font-weight="normal">pianerottolo 1,00</text>
+<line x1="60.00" y1="716.00" x2="328.80" y2="716.00" stroke="#1f1f1f" stroke-width="0.80"/>
+<line x1="57.00" y1="719.00" x2="63.00" y2="713.00" stroke="#1f1f1f" stroke-width="1.30"/>
+<line x1="325.80" y1="719.00" x2="331.80" y2="713.00" stroke="#1f1f1f" stroke-width="1.30"/>
+<text x="194.40" y="730.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f1f1f" text-anchor="middle" font-weight="normal" stroke="white" stroke-width="3.15" paint-order="stroke">24 pedate × 0,28 = 6,72 m</text>
+<line x1="38.00" y1="700.00" x2="38.00" y2="520.00" stroke="#1f1f1f" stroke-width="0.80"/>
+<line x1="35.00" y1="703.00" x2="41.00" y2="697.00" stroke="#1f1f1f" stroke-width="1.30"/>
+<line x1="35.00" y1="523.00" x2="41.00" y2="517.00" stroke="#1f1f1f" stroke-width="1.30"/>
+<text x="32.00" y="610.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold" transform="rotate(-90.0 32.00 610.00)">+4,50</text>
+<text x="392.80" y="534.00" font-family="Helvetica, Arial, sans-serif" font-size="13.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">Salire a +4,50</text>
+<text x="392.80" y="552.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#1f1f1f" text-anchor="start" font-weight="normal">25 alzate da 18,0 cm</text>
+<text x="392.80" y="568.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#1f1f1f" text-anchor="start" font-weight="normal">24 pedate da 28 cm</text>
+<text x="392.80" y="584.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#1f1f1f" text-anchor="start" font-weight="normal">una rampa: 6,72 m + pianerottolo</text>
+<text x="760.00" y="102.00" font-family="Helvetica, Arial, sans-serif" font-size="13.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">In pianta (larghezza 0,90-1,00)</text>
+<rect x="760.00" y="130.00" width="134.40" height="30.00" fill="white" stroke="#d9822b" stroke-width="1.20" />
+<line x1="768.40" y1="130.00" x2="768.40" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="776.80" y1="130.00" x2="776.80" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="785.20" y1="130.00" x2="785.20" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="793.60" y1="130.00" x2="793.60" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="802.00" y1="130.00" x2="802.00" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="810.40" y1="130.00" x2="810.40" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="818.80" y1="130.00" x2="818.80" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="827.20" y1="130.00" x2="827.20" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="835.60" y1="130.00" x2="835.60" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="844.00" y1="130.00" x2="844.00" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="852.40" y1="130.00" x2="852.40" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="860.80" y1="130.00" x2="860.80" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="869.20" y1="130.00" x2="869.20" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="877.60" y1="130.00" x2="877.60" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="886.00" y1="130.00" x2="886.00" y2="160.00" stroke="#d9822b" stroke-width="0.60"/>
+<rect x="894.40" y="130.00" width="30.00" height="30.00" fill="#eee" stroke="#d9822b" stroke-width="1.20" />
+<text x="760.00" y="182.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f1f1f" text-anchor="start" font-weight="normal">una rampa a +3,00: 4,48 × 1,00 (+ pianerottolo 1,00)</text>
+<rect x="760.00" y="230.00" width="67.20" height="28.50" fill="white" stroke="#d9822b" stroke-width="1.20" />
+<line x1="768.40" y1="230.00" x2="768.40" y2="258.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="776.80" y1="230.00" x2="776.80" y2="258.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="785.20" y1="230.00" x2="785.20" y2="258.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="793.60" y1="230.00" x2="793.60" y2="258.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="802.00" y1="230.00" x2="802.00" y2="258.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="810.40" y1="230.00" x2="810.40" y2="258.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="818.80" y1="230.00" x2="818.80" y2="258.50" stroke="#d9822b" stroke-width="0.60"/>
+<rect x="760.00" y="261.50" width="67.20" height="28.50" fill="white" stroke="#d9822b" stroke-width="1.20" />
+<line x1="769.60" y1="261.50" x2="769.60" y2="290.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="779.20" y1="261.50" x2="779.20" y2="290.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="788.80" y1="261.50" x2="788.80" y2="290.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="798.40" y1="261.50" x2="798.40" y2="290.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="808.00" y1="261.50" x2="808.00" y2="290.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="817.60" y1="261.50" x2="817.60" y2="290.00" stroke="#d9822b" stroke-width="0.60"/>
+<rect x="827.20" y="230.00" width="30.00" height="60.00" fill="#eee" stroke="#d9822b" stroke-width="1.20" />
+<text x="760.00" y="308.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f1f1f" text-anchor="start" font-weight="normal">due rampe (a U) a +3,00: 3,24 × 2,00</text>
+<text x="760.00" y="323.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#555" text-anchor="start" font-weight="normal">9 + 8 alzate, il pianerottolo a metà altezza</text>
+<rect x="760.00" y="380.00" width="67.20" height="30.00" fill="white" stroke="#d9822b" stroke-width="1.20" />
+<line x1="768.40" y1="380.00" x2="768.40" y2="410.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="776.80" y1="380.00" x2="776.80" y2="410.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="785.20" y1="380.00" x2="785.20" y2="410.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="793.60" y1="380.00" x2="793.60" y2="410.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="802.00" y1="380.00" x2="802.00" y2="410.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="810.40" y1="380.00" x2="810.40" y2="410.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="818.80" y1="380.00" x2="818.80" y2="410.00" stroke="#d9822b" stroke-width="0.60"/>
+<rect x="827.20" y="380.00" width="30.00" height="30.00" fill="#eee" stroke="#d9822b" stroke-width="1.20" />
+<rect x="827.20" y="410.00" width="30.00" height="58.80" fill="white" stroke="#d9822b" stroke-width="1.20" />
+<line x1="827.20" y1="418.40" x2="857.20" y2="418.40" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="827.20" y1="426.80" x2="857.20" y2="426.80" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="827.20" y1="435.20" x2="857.20" y2="435.20" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="827.20" y1="443.60" x2="857.20" y2="443.60" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="827.20" y1="452.00" x2="857.20" y2="452.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="827.20" y1="460.40" x2="857.20" y2="460.40" stroke="#d9822b" stroke-width="0.60"/>
+<text x="760.00" y="486.80" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f1f1f" text-anchor="start" font-weight="normal">a L a +3,00: 3,24 × 2,96</text>
+<rect x="760.00" y="540.00" width="100.80" height="28.50" fill="white" stroke="#d9822b" stroke-width="1.20" />
+<line x1="768.40" y1="540.00" x2="768.40" y2="568.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="776.80" y1="540.00" x2="776.80" y2="568.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="785.20" y1="540.00" x2="785.20" y2="568.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="793.60" y1="540.00" x2="793.60" y2="568.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="802.00" y1="540.00" x2="802.00" y2="568.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="810.40" y1="540.00" x2="810.40" y2="568.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="818.80" y1="540.00" x2="818.80" y2="568.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="827.20" y1="540.00" x2="827.20" y2="568.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="835.60" y1="540.00" x2="835.60" y2="568.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="844.00" y1="540.00" x2="844.00" y2="568.50" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="852.40" y1="540.00" x2="852.40" y2="568.50" stroke="#d9822b" stroke-width="0.60"/>
+<rect x="760.00" y="571.50" width="100.80" height="28.50" fill="white" stroke="#d9822b" stroke-width="1.20" />
+<line x1="769.16" y1="571.50" x2="769.16" y2="600.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="778.33" y1="571.50" x2="778.33" y2="600.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="787.49" y1="571.50" x2="787.49" y2="600.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="796.65" y1="571.50" x2="796.65" y2="600.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="805.82" y1="571.50" x2="805.82" y2="600.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="814.98" y1="571.50" x2="814.98" y2="600.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="824.15" y1="571.50" x2="824.15" y2="600.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="833.31" y1="571.50" x2="833.31" y2="600.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="842.47" y1="571.50" x2="842.47" y2="600.00" stroke="#d9822b" stroke-width="0.60"/>
+<line x1="851.64" y1="571.50" x2="851.64" y2="600.00" stroke="#d9822b" stroke-width="0.60"/>
+<rect x="860.80" y="540.00" width="30.00" height="60.00" fill="#eee" stroke="#d9822b" stroke-width="1.20" />
+<text x="760.00" y="618.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f1f1f" text-anchor="start" font-weight="normal">due rampe a +4,50: 4,36 × 2,00 (13 + 12 alzate)</text>
+<text x="30.00" y="820.00" font-family="Helvetica, Arial, sans-serif" font-size="11.50" fill="#c62828" text-anchor="start" font-weight="normal">Sopra ogni gradino servono almeno 2,10 m liberi: dove la scala arriva sotto un solaio, nel solaio va lasciato il buco (il vano della scala).</text>
+</svg>

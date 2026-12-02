@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" width="1100" height="600">
+<defs><pattern id="tratt" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#9a9a9a" stroke-width="1"/></pattern></defs>
+<rect x="0" y="0" width="1100" height="600" fill="white"/>
+<text x="30.00" y="32.00" font-family="Helvetica, Arial, sans-serif" font-size="17.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">Le relazioni tra gli spazi: chi deve stare vicino a chi</text>
+<text x="30.00" y="54.00" font-family="Helvetica, Arial, sans-serif" font-size="11.50" fill="#555" text-anchor="start" font-weight="normal">frecce piene: collegamento diretto (porta o apertura) · tratteggio: vista o vicinanza · arancio: livello dello studio</text>
+<rect x="30.00" y="300.00" width="110.00" height="50.00" fill="white" stroke="#aaa" stroke-width="1.20" rx="4"/>
+<text x="85.00" y="323.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">strada</text>
+<text x="85.00" y="339.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">fuori dal recinto</text>
+<rect x="190.00" y="450.00" width="160.00" height="60.00" fill="#efe9d6" stroke="#555" stroke-width="1.20" rx="4"/>
+<text x="270.00" y="478.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">garage</text>
+<text x="270.00" y="494.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">a cielo aperto</text>
+<rect x="190.00" y="290.00" width="160.00" height="70.00" fill="#efe9d6" stroke="#555" stroke-width="1.20" rx="4"/>
+<text x="270.00" y="323.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">patio d'ingresso</text>
+<text x="270.00" y="339.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">vuoto</text>
+<rect x="400.00" y="300.00" width="120.00" height="50.00" fill="#fff3e3" stroke="#555" stroke-width="1.20" rx="4"/>
+<text x="460.00" y="323.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">ingresso</text>
+<text x="460.00" y="339.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">3-5 m²</text>
+<rect x="570.00" y="280.00" width="190.00" height="90.00" fill="#fff3e3" stroke="#555" stroke-width="1.20" rx="4"/>
+<text x="665.00" y="323.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">soggiorno-pranzo</text>
+<text x="665.00" y="339.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">40-46 m²</text>
+<rect x="570.00" y="450.00" width="190.00" height="60.00" fill="#fff3e3" stroke="#555" stroke-width="1.20" rx="4"/>
+<text x="665.00" y="478.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">cucina</text>
+<text x="665.00" y="494.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">6-10 m²</text>
+<rect x="400.00" y="450.00" width="120.00" height="60.00" fill="#fff3e3" stroke="#555" stroke-width="1.20" rx="4"/>
+<text x="460.00" y="478.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">wc</text>
+<text x="460.00" y="494.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">1,5-3 m²</text>
+<rect x="810.00" y="450.00" width="150.00" height="60.00" fill="#efe9d6" stroke="#555" stroke-width="1.20" rx="4"/>
+<text x="885.00" y="478.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">stenditoio</text>
+<text x="885.00" y="494.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">vuoto di servizio</text>
+<rect x="570.00" y="120.00" width="190.00" height="70.00" fill="#efe9d6" stroke="#555" stroke-width="1.20" rx="4"/>
+<text x="665.00" y="153.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">patio privato</text>
+<text x="665.00" y="169.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">vuoto, con la vasca</text>
+<rect x="810.00" y="300.00" width="120.00" height="50.00" fill="#e6eef8" stroke="#555" stroke-width="1.20" rx="4"/>
+<text x="870.00" y="323.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">disimpegno</text>
+<rect x="970.00" y="220.00" width="110.00" height="50.00" fill="#e6eef8" stroke="#555" stroke-width="1.20" rx="4"/>
+<text x="1025.00" y="243.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">camera 1</text>
+<text x="1025.00" y="259.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">~10 m²</text>
+<rect x="970.00" y="300.00" width="110.00" height="50.00" fill="#e6eef8" stroke="#555" stroke-width="1.20" rx="4"/>
+<text x="1025.00" y="323.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">camera 2</text>
+<text x="1025.00" y="339.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">~9 m²</text>
+<rect x="970.00" y="380.00" width="110.00" height="50.00" fill="#e6eef8" stroke="#555" stroke-width="1.20" rx="4"/>
+<text x="1025.00" y="403.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">bagno + armadi</text>
+<text x="1025.00" y="419.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">~4 + 2-4 m²</text>
+<rect x="380.00" y="140.00" width="130.00" height="50.00" fill="#fde7cf" stroke="#d9822b" stroke-width="1.20" rx="4"/>
+<text x="445.00" y="163.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">scala</text>
+<text x="445.00" y="179.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">esterna o interna</text>
+<rect x="340.00" y="70.00" width="210.00" height="50.00" fill="#fde7cf" stroke="#d9822b" stroke-width="1.20" rx="4"/>
+<text x="445.00" y="93.00" font-family="Helvetica, Arial, sans-serif" font-size="12.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">STUDIO</text>
+<text x="445.00" y="109.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">27 m² netti, più in alto</text>
+<line x1="140.00" y1="325.00" x2="190.00" y2="325.00" stroke="#1f1f1f" stroke-width="1.40"/>
+<polygon points="190.00,325.00 183.55,327.73 183.55,322.27" fill="#1f1f1f" stroke="none" stroke-width="0.00"/>
+<text x="165.00" y="318.00" font-family="Helvetica, Arial, sans-serif" font-size="9.50" fill="#c62828" text-anchor="middle" font-weight="normal">porta</text>
+<polyline points="85.00,350.00 85.00,480.00" fill="none" stroke="#1f1f1f" stroke-width="1.40"/>
+<line x1="85.00" y1="480.00" x2="190.00" y2="480.00" stroke="#1f1f1f" stroke-width="1.40"/>
+<polygon points="190.00,480.00 183.55,482.73 183.55,477.27" fill="#1f1f1f" stroke="none" stroke-width="0.00"/>
+<text x="112.00" y="495.00" font-family="Helvetica, Arial, sans-serif" font-size="9.50" fill="#c62828" text-anchor="middle" font-weight="normal">cancello</text>
+<line x1="350.00" y1="325.00" x2="400.00" y2="325.00" stroke="#1f1f1f" stroke-width="1.40"/>
+<polygon points="400.00,325.00 393.55,327.73 393.55,322.27" fill="#1f1f1f" stroke="none" stroke-width="0.00"/>
+<line x1="520.00" y1="325.00" x2="570.00" y2="325.00" stroke="#1f1f1f" stroke-width="1.40"/>
+<polygon points="570.00,325.00 563.55,327.73 563.55,322.27" fill="#1f1f1f" stroke="none" stroke-width="0.00"/>
+<line x1="460.00" y1="350.00" x2="460.00" y2="450.00" stroke="#1f1f1f" stroke-width="1.40"/>
+<polygon points="460.00,450.00 457.27,443.55 462.73,443.55" fill="#1f1f1f" stroke="none" stroke-width="0.00"/>
+<line x1="665.00" y1="370.00" x2="665.00" y2="450.00" stroke="#1f1f1f" stroke-width="1.40"/>
+<polygon points="665.00,450.00 662.27,443.55 667.73,443.55" fill="#1f1f1f" stroke="none" stroke-width="0.00"/>
+<line x1="665.00" y1="450.00" x2="665.00" y2="370.00" stroke="#1f1f1f" stroke-width="1.40"/>
+<polygon points="665.00,370.00 667.73,376.45 662.27,376.45" fill="#1f1f1f" stroke="none" stroke-width="0.00"/>
+<line x1="760.00" y1="480.00" x2="810.00" y2="480.00" stroke="#1f1f1f" stroke-width="1.40"/>
+<polygon points="810.00,480.00 803.55,482.73 803.55,477.27" fill="#1f1f1f" stroke="none" stroke-width="0.00"/>
+<line x1="665.00" y1="280.00" x2="665.00" y2="190.00" stroke="#1f1f1f" stroke-width="1.40"/>
+<polygon points="665.00,190.00 667.73,196.45 662.27,196.45" fill="#1f1f1f" stroke="none" stroke-width="0.00"/>
+<line x1="665.00" y1="190.00" x2="665.00" y2="280.00" stroke="#1f1f1f" stroke-width="1.40"/>
+<polygon points="665.00,280.00 662.27,273.55 667.73,273.55" fill="#1f1f1f" stroke="none" stroke-width="0.00"/>
+<line x1="760.00" y1="325.00" x2="810.00" y2="325.00" stroke="#1f1f1f" stroke-width="1.40"/>
+<polygon points="810.00,325.00 803.55,327.73 803.55,322.27" fill="#1f1f1f" stroke="none" stroke-width="0.00"/>
+<line x1="930.00" y1="325.00" x2="970.00" y2="245.00" stroke="#1f1f1f" stroke-width="1.40"/>
+<polygon points="970.00,245.00 969.55,251.99 964.68,249.55" fill="#1f1f1f" stroke="none" stroke-width="0.00"/>
+<line x1="930.00" y1="325.00" x2="970.00" y2="325.00" stroke="#1f1f1f" stroke-width="1.40"/>
+<polygon points="970.00,325.00 963.55,327.73 963.55,322.27" fill="#1f1f1f" stroke="none" stroke-width="0.00"/>
+<line x1="930.00" y1="325.00" x2="970.00" y2="405.00" stroke="#1f1f1f" stroke-width="1.40"/>
+<polygon points="970.00,405.00 964.68,400.45 969.55,398.01" fill="#1f1f1f" stroke="none" stroke-width="0.00"/>
+<line x1="270.00" y1="360.00" x2="270.00" y2="450.00" stroke="#1f1f1f" stroke-width="1.30" stroke-dasharray="5,4"/>
+<line x1="570.00" y1="325.00" x2="445.00" y2="190.00" stroke="#d9822b" stroke-width="1.40"/>
+<polygon points="445.00,190.00 451.38,192.88 447.38,196.58" fill="#d9822b" stroke="none" stroke-width="0.00"/>
+<line x1="445.00" y1="140.00" x2="445.00" y2="120.00" stroke="#d9822b" stroke-width="1.40"/>
+<polygon points="445.00,120.00 447.73,126.45 442.27,126.45" fill="#d9822b" stroke="none" stroke-width="0.00"/>
+<line x1="550.00" y1="95.00" x2="570.00" y2="155.00" stroke="#d9822b" stroke-width="1.30" stroke-dasharray="5,4"/>
+<rect x="380.00" y="265.00" width="400.00" height="260.00" fill="none" stroke="#d9822b" stroke-width="1.00" stroke-dasharray="4,4" />
+<text x="580.00" y="545.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#b06a1f" text-anchor="middle" font-weight="bold">ZONA GIORNO: vicina all'ingresso</text>
+<rect x="795.00" y="205.00" width="295.00" height="240.00" fill="none" stroke="#1f5fae" stroke-width="1.00" stroke-dasharray="4,4" />
+<text x="942.00" y="462.00" font-family="Helvetica, Arial, sans-serif" font-size="1.00" fill="#1f1f1f" text-anchor="middle" font-weight="normal"></text>
+<text x="942.00" y="198.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#1f5fae" text-anchor="middle" font-weight="bold">ZONA NOTTE: la più lontana</text>
+<text x="560.00" y="590.00" font-family="Helvetica, Arial, sans-serif" font-size="11.00" fill="#555" text-anchor="middle" font-weight="normal">Più a destra = più lontano dall'ingresso e più privato.</text>
+</svg>

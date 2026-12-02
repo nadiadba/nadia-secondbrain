@@ -25,8 +25,12 @@ import os
 BASE = "/Users/nadia/Documents/GitHub/nadia-secondbrain/anno-1/semestre-1/composizione-architettonica/bozze/"
 OUT = BASE + "img/"
 # Obsidian non ricarica un SVG rifatto con lo stesso nome: a ogni modifica si alza la versione
-VER = "v1"
+VER = "v2"
 PRE = "gaspar-%s-" % VER
+# v1 = altezze dei disegni del progetto (aprile 1990); v2 = altezze date dal prof a lezione (1/12/2026):
+# casa 4,50, muri di cinta 3,50, muretti bassi 2,00, aperture 2 x 2. In v2 si rifanno solo le figure che
+# usano le altezze (pianta, sezioni, vista 3D); matrici, pieni/vuoti e PDF 1:100 restano quelli della v1.
+PROF = VER != "v1"
 
 NERO, BLU, ROSSO, GRIGIO, VERDE = "#1f1f1f", "#1f5fae", "#c62828", "#8a8a8a", "#2e7d32"
 FONT = "Helvetica, Arial, sans-serif"
@@ -37,10 +41,17 @@ FONT = "Helvetica, Arial, sans-serif"
 L = 18.00
 TP = 0.27          # muri di cinta dei patii
 TL = 0.42          # muri lunghi del corpo coperto (doppia parete con intercapedine)
-H_CINTA = 3.40     # muri di cinta e parapetto delle stanze basse (3,55 dal terreno)
-H_BASSO = 2.10     # muri bassi a L nei patii, aperture 2,10 x 2,10, porte
-H_ALTO = 4.70      # parapetto del volume alto del salone (4,85 dal terreno)
-SOFF_BASSO, SOFF_ALTO = 2.50, 3.50   # intradosso dei solai (scritto)
+H_CINTA = 3.50 if PROF else 3.40     # muri di cinta e parapetto delle stanze basse (progetto: 3,55 dal terreno)
+H_BASSO = 2.00 if PROF else 2.10     # muri bassi a L nei patii
+H_AP = 2.00 if PROF else 2.10        # altezza di aperture vetrate e porte
+H_ALTO = 4.50 if PROF else 4.70      # volume alto del salone (progetto: parapetto 4,85 dal terreno)
+# intradosso dei solai: scritto nel progetto (2,50 e 3,50); in v2 ricavato tenendo uguale lo spessore
+# di solaio + parapetto del progetto (0,90 e 1,20), quindi stimato (blu)
+SOFF_BASSO = H_CINTA - 0.90
+SOFF_ALTO = H_ALTO - 1.20
+COL_SOFF = "#1f5fae" if PROF else "#1f1f1f"
+LEG_PROF = ("Nero = altezze date dal prof a lezione (1/12): casa 4,50, muri di cinta 3,50, muri bassi e aperture 2,00 · "
+            "Blu = stimato (soffitti e solai, dal progetto 1990) · Quote dal pavimento (±0,00).")
 SOLAIO = 0.25      # spessore dei solai di copertura (misurato sulle sezioni, blu)
 TERRENO = -0.15
 
@@ -62,7 +73,7 @@ muro(L - TP, 12.00, L, L - TP, H_CINTA, tipo="cinta")
 for a, b in ((0, 0.80), (3.60, 8.54), (9.45, L)):
     muro(a, L - TP, b, L, H_CINTA, tipo="cinta")
 for a, b in ((0.80, 3.60), (8.54, 9.45)):
-    muro(a, L - TP, b, L, H_CINTA, z1=2.10, tipo="cinta")
+    muro(a, L - TP, b, L, H_CINTA, z1=H_AP, tipo="cinta")
 # muri di testata del corpo coperto (42 nelle camere, 44 nel bagno e nella cucina)
 muro(0, 6.00, 0.42, 9.74, H_CINTA, tipo="testata")
 muro(0, 9.74, 0.44, 12.00, H_CINTA, tipo="testata")
@@ -91,21 +102,21 @@ def muro_lungo(y1, aperture):
             muro(x, y1, b, y2, h, tipo="lungo")
 
 
-AP_ALTO = [(2.79, 3.60, 0, 2.10),      # porta camera sud -> patio
-           (4.50, 6.60, 0, 2.10),      # apertura vetrata 2,10 x 2,10
-           (8.54, 9.45, 0, 2.10),      # porta del salone (a bilico)
-           (11.39, 13.50, 0, 2.10),    # apertura vetrata
-           (14.40, 15.21, 0, 2.10)]    # porta camera nord -> patio
-AP_BASSO = [(4.50, 6.60, 0, 2.10), (8.54, 9.45, 0, 2.10), (11.39, 13.50, 0, 2.10),
-            (14.40, 15.21, 0, 2.10),   # porta del disimpegno nord -> stenditoio
-            (15.90, 17.00, 1.00, 2.10)]  # finestra della cucina (davanzale 1,00, alta 1,10)
+AP_ALTO = [(2.79, 3.60, 0, H_AP),      # porta camera sud -> patio
+           (4.50, 6.60, 0, H_AP),      # apertura vetrata 2,10 x 2,10
+           (8.54, 9.45, 0, H_AP),      # porta del salone (a bilico)
+           (11.39, 13.50, 0, H_AP),    # apertura vetrata
+           (14.40, 15.21, 0, H_AP)]    # porta camera nord -> patio
+AP_BASSO = [(4.50, 6.60, 0, H_AP), (8.54, 9.45, 0, H_AP), (11.39, 13.50, 0, H_AP),
+            (14.40, 15.21, 0, H_AP),   # porta del disimpegno nord -> stenditoio
+            (15.90, 17.00, 1.00, H_AP)]  # finestra della cucina (davanzale 1,00, alta 1,10)
 muro_lungo(6.00, AP_ALTO)
 muro_lungo(11.58, AP_BASSO)
 
 # testate del volume alto (muri spessi 27 tra salone e zone basse), con il passaggio largo 81
 for xa, xb in ((4.23, 4.50), (13.50, 13.77)):
     muro(xa, 6.42, xb, 9.61, H_ALTO, tipo="alto")
-    muro(xa, 9.61, xb, 10.42, H_ALTO, z1=2.10, tipo="alto")
+    muro(xa, 9.61, xb, 10.42, H_ALTO, z1=H_AP, tipo="alto")
     muro(xa, 10.42, xb, 11.58, H_ALTO, tipo="alto")
 # muri bassi a L nei patii: muro 27 lungo 4,93 + risvolto 90 x 27 in testa (verso il patio piccolo)
 for (xw, xr1, xr2) in ((4.23, 3.60, 4.50), (13.50, 13.50, 14.40)):
@@ -125,7 +136,7 @@ for t in TRAMEZZI:
 # armadi (alti come i muri bassi: altezza non scritta, ipotesi)
 ARMADI = [(3.60, 6.42, 4.23, 9.61), (13.77, 6.42, 14.40, 9.61), (13.77, 10.53, 14.40, 11.58)]
 for a in ARMADI:
-    muro(*a, 2.10, tipo="armadio")
+    muro(*a, H_AP, tipo="armadio")
 
 TETTI = [  # (x1, y1, x2, y2, intradosso)
     (0.42, 6.42, 4.23, 11.58, SOFF_BASSO), (13.77, 6.42, L - 0.42, 11.58, SOFF_BASSO),
@@ -386,10 +397,10 @@ def disegna_pianta(f, stampa=False):
     stanza(16.0, 14.9, "Stenditoio (patio)", "3,96 × 5,73", "22,52 m²", s=0.2)
     f.text(3.92, 3.6, "nicchia 0,63", 0.15, rot=-90, col=NERO, halo=True)
     f.text(14.08, 3.6, "nicchia 0,63", 0.15, rot=-90, col=NERO, halo=True)
-    f.text(4.75, 3.6, "muro basso h 2,10", 0.16, rot=-90, col="#555", halo=True)
-    f.text(13.25, 3.6, "muro basso h 2,10", 0.16, rot=-90, col="#555", halo=True)
-    f.text(4.75, 14.45, "muro basso h 2,10", 0.16, rot=-90, col="#555", halo=True)
-    f.text(13.25, 14.45, "muro basso h 2,10", 0.16, rot=-90, col="#555", halo=True)
+    f.text(4.75, 3.6, "muro basso h " + num(H_BASSO), 0.16, rot=-90, col="#555", halo=True)
+    f.text(13.25, 3.6, "muro basso h " + num(H_BASSO), 0.16, rot=-90, col="#555", halo=True)
+    f.text(4.75, 14.45, "muro basso h " + num(H_BASSO), 0.16, rot=-90, col="#555", halo=True)
+    f.text(13.25, 14.45, "muro basso h " + num(H_BASSO), 0.16, rot=-90, col="#555", halo=True)
     # quote di livello
     def livello(x, y, s, col=NERO):
         S.poly([(f.X(x), f.Y(y)), (f.X(x - 0.12), f.Y(y - 0.18)), (f.X(x + 0.12), f.Y(y - 0.18))], fill=col)
@@ -492,7 +503,8 @@ def fig_pianta():
     y2 = y + 0.42 * k
     S.text(f.X(0), y2, "Nero = misura scritta sulla pianta dello studio · Blu = misurata in scala (vasca, limoni, 0,44) · Rosso = assi di simmetria e tracce delle sezioni A e B",
            0.21 * k, anchor="start")
-    S.text(f.X(0), y2 + 0.36 * k, "Muri neri: tagliati sopra 1 m · grigi: muri bassi (2,10) · D = disimpegno · armadi con la croce · vetri delle 4 aperture 2,10 × 2,10 in azzurro · pavimento di casa e patii a ±0,00",
+    S.text(f.X(0), y2 + 0.36 * k, ("Muri neri: tagliati sopra 1 m · grigi: muri bassi (h %s) · D = disimpegno · armadi con la croce · vetri delle 4 aperture (larghe 2,10, alte %s) in azzurro · pavimento a ±0,00"
+            % (num(H_BASSO), num(H_AP))),
            0.21 * k, anchor="start")
     S.save(OUT + PRE + "1-pianta-quotata.svg")
 
@@ -536,27 +548,30 @@ def fig_sezione_A():
     taglio(4.50, 13.50, SOFF_ALTO, SOFF_ALTO + SOLAIO)        # solaio alto
     # armadi tagliati (altezza non scritta: tratteggio)
     for (a, b) in ((3.60, 4.23), (13.77, 14.40)):
-        f.rect(a, Z(2.10), b, Z(0), fill="#cfcfcf", col=NERO, sw=0.012 * k)
+        f.rect(a, Z(H_AP), b, Z(0), fill="#cfcfcf", col=NERO, sw=0.012 * k)
     # quote verticali a destra (dal pavimento)
     xq = L + 0.7
     def qv(x, z1, z2, lab, col=NERO, side=1):
         f.quota(Z(z2), Z(z1), x, lab, col=col, vert=True, size=0.2, side=side)
-    qv(xq, 0, H_CINTA, "3,40")
-    qv(xq + 0.75, TERRENO, H_ALTO, "4,85")
-    qv(xq, H_CINTA, H_ALTO, "1,30")
+    qv(xq, 0, H_CINTA, num(H_CINTA))
+    if PROF:
+        qv(xq + 0.75, 0, H_ALTO, num(H_ALTO))
+    else:
+        qv(xq + 0.75, TERRENO, H_ALTO, "4,85")
+    qv(xq, H_CINTA, H_ALTO, num(H_ALTO - H_CINTA))
     # dentro: salone
-    qv(6.0, 0, 2.10, "2,10")
-    qv(6.0, 2.10, SOFF_ALTO, "1,40")
-    qv(7.6, 0, SOFF_ALTO, "3,50")
-    qv(7.6, SOFF_ALTO, H_ALTO, "1,20")
+    qv(6.0, 0, H_AP, num(H_AP))
+    qv(6.0, H_AP, SOFF_ALTO, num(SOFF_ALTO - H_AP), col=COL_SOFF)
+    qv(7.6, 0, SOFF_ALTO, num(SOFF_ALTO), col=COL_SOFF)
+    qv(7.6, SOFF_ALTO, H_ALTO, num(H_ALTO - SOFF_ALTO), col=COL_SOFF)
     f.text(11.6, Z(SOFF_ALTO) + 0.3, "solaio ≈ 0,25", 0.17, col=BLU, halo=True)
     # zone basse
-    qv(0.8, 0, SOFF_BASSO, "2,50")
-    qv(0.8, SOFF_BASSO, H_CINTA, "0,90")
+    qv(0.8, 0, SOFF_BASSO, num(SOFF_BASSO), col=COL_SOFF)
+    qv(0.8, SOFF_BASSO, H_CINTA, num(H_CINTA - SOFF_BASSO), col=COL_SOFF)
     f.text(1.75, Z(SOFF_BASSO) + 0.3, "solaio ≈ 0,25", 0.17, col=BLU, halo=True)
-    qv(15.35, 0, 2.10, "2,10")
-    qv(15.35, 2.10, SOFF_BASSO, "0,40")
-    qv(17.35, 0, SOFF_BASSO, "2,50")
+    qv(15.35, 0, H_AP, num(H_AP))
+    qv(15.35, H_AP, SOFF_BASSO, num(SOFF_BASSO - H_AP), col=COL_SOFF)
+    qv(17.35 if not PROF else 17.3, 0, SOFF_BASSO, num(SOFF_BASSO), col=COL_SOFF, side=1 if not PROF else -1)
     # quote orizzontali sotto
     xs = [0, 0.42, 3.60, 4.23, 4.50, 13.50, 13.77, 14.40, L - 0.42, L]
     labs = ["0,42", "3,18", "0,63", "0,27", "9,00", "0,27", "0,63", "3,18", "0,42"]
@@ -564,24 +579,24 @@ def fig_sezione_A():
              offs=[-0.1, 0, -0.05, 0.1, 0, -0.1, 0.05, 0, 0.1])
     f.quota(0, L, Z(TERRENO) + 1.35, "18,00", size=0.22, side=1)
     # aperture viste (sopra le porte)
-    f.catena([2.79, 3.60], ["0,81"], Z(2.10) - 0.12, size=0.16)
-    f.catena([4.50, 6.60, 8.54, 9.45, 11.39, 13.50], ["2,10", "1,94", "0,91", "1,94", "2,10"], Z(2.10) - 0.12, size=0.18)
-    f.catena([14.40, 15.21], ["0,81"], Z(2.10) - 0.12, size=0.16)
+    f.catena([2.79, 3.60], ["0,81"], Z(H_AP) - 0.12, size=0.16)
+    f.catena([4.50, 6.60, 8.54, 9.45, 11.39, 13.50], ["2,10", "1,94", "0,91", "1,94", "2,10"], Z(H_AP) - 0.12, size=0.18)
+    f.catena([14.40, 15.21], ["0,81"], Z(H_AP) - 0.12, size=0.16)
     # livelli
-    for (x, z, s) in ((5.0, 0, "±0,00"), (5.0, H_ALTO, "+4,70"), (2.6, H_CINTA, "+3,40"), (L + 1.5, TERRENO, "−0,15")):
+    for (x, z, s) in ((5.0, 0, "±0,00"), (5.0, H_ALTO, "+" + num(H_ALTO)), (2.6, H_CINTA, "+" + num(H_CINTA)), (L + 1.5, TERRENO, "−0,15")):
         S.poly([(f.X(x), f.Y(Z(z))), (f.X(x - 0.12), f.Y(Z(z)) - 0.18 * k), (f.X(x + 0.12), f.Y(Z(z)) - 0.18 * k)], fill=NERO)
         f.text(x + 0.18, Z(z) - 0.05, s, 0.18, anchor="start", halo=True)
     # nomi
     f.text(9.0, Z(2.8), "SALONE", 0.26, weight="bold")
     f.text(1.85, Z(0.5), "CAMERA SUD", 0.2, weight="bold")
-    f.text(16.45, Z(1.2), "CAMERA NORD", 0.17, weight="bold")
+    f.text(16.45 if not PROF else 16.25, Z(1.2 if not PROF else 0.5), "CAMERA NORD", 0.17, weight="bold")
     f.text(3.92, Z(1.0), "armadio", 0.15, rot=-90)
     f.text(14.08, Z(1.0), "armadio", 0.15, rot=-90)
     f.text(-1.1, Z(H_ALTO + 0.15), "SEZIONE A-A (longitudinale)", 0.3, anchor="start", weight="bold")
     yl = f.Y(Z(TERRENO) + 2.05)
     S.text(f.X(-1.1), yl, "Taglio a 8,00 m dal filo in alto della pianta (salone e camere); si guarda verso il patio con la vasca: si vede il muro lungo con porte e aperture.",
            0.21 * k, anchor="start")
-    S.text(f.X(-1.1), yl + 0.36 * k, "Nero = scritto sulle sezioni dello studio (1990) · Blu = misurato (solai 0,25) · Quote dal pavimento (±0,00), 15 cm sopra il terreno.",
+    S.text(f.X(-1.1), yl + 0.36 * k, (LEG_PROF if PROF else "Nero = scritto sulle sezioni dello studio (1990) · Blu = misurato (solai 0,25) · Quote dal pavimento (±0,00), 15 cm sopra il terreno."),
            0.21 * k, anchor="start")
     S.save(OUT + PRE + "2-sezione-longitudinale.svg")
 
@@ -609,7 +624,7 @@ def fig_sezione_B():
     f.rect(12.00, Z(H_BASSO), 16.93, Z(0), fill="#e2e2e2", col=NERO, sw=0.015 * k)
     # testata del volume alto (x 13,50) vista dal salone, con il passaggio 0,81
     f.rect(6.42, Z(SOFF_ALTO), 11.58, Z(0), fill="#fafafa", col=GRIGIO, sw=0.012 * k)
-    f.rect(9.61, Z(2.10), 10.42, Z(0), fill="white", col=NERO, sw=0.015 * k)
+    f.rect(9.61, Z(H_AP), 10.42, Z(0), fill="white", col=NERO, sw=0.015 * k)
     # volume alto visto sopra il muro di cinta: niente (stesso piano); limoni (x 11,40) davanti ai muri bassi
     for cy in (3.30, 14.70):
         f.line(cy, Z(0), cy, Z(1.2), col="#6b4f2a", w=0.05 * k)
@@ -621,14 +636,14 @@ def fig_sezione_B():
         f.rect(y1, Z(z2), y2, Z(z1), fill=TAGLIO, col=TAGLIO, sw=0.004 * k)
     taglio(0, TP, TERRENO - 0.2, H_CINTA)                     # muro di cinta in alto (ovest)
     taglio(L - TP, L, TERRENO - 0.2, TERRENO)                 # muro d'ingresso: tagliato nella porta
-    taglio(L - TP, L, 2.10, H_CINTA)                          # architrave sopra la porta d'ingresso
+    taglio(L - TP, L, H_AP, H_CINTA)                          # architrave sopra la porta d'ingresso
     for y1 in (6.00, 11.58):                                  # muri lunghi tagliati nelle porte a bilico
-        taglio(y1, y1 + TL, 2.10, H_ALTO)
+        taglio(y1, y1 + TL, H_AP, H_ALTO)
     taglio(6.42, 11.58, SOFF_ALTO, SOFF_ALTO + SOLAIO)        # solaio alto
     # porte a bilico (vetro? anta) e porta d'ingresso: anta in vista come linea
     for y1 in (6.00, 11.58):
-        f.rect(y1 + 0.17, Z(2.10), y1 + 0.25, Z(0), fill="#bbbbbb", col=NERO, sw=0.008 * k)
-    f.rect(L - 0.17, Z(2.10), L - 0.10, Z(0), fill="#bbbbbb", col=NERO, sw=0.008 * k)
+        f.rect(y1 + 0.17, Z(H_AP), y1 + 0.25, Z(0), fill="#bbbbbb", col=NERO, sw=0.008 * k)
+    f.rect(L - 0.17, Z(H_AP), L - 0.10, Z(0), fill="#bbbbbb", col=NERO, sw=0.008 * k)
     # vasca tagliata (profondita' non scritta)
     vx1, vy1, vx2, vy2 = VASCA
     f.rect(vy1, Z(0), vy2, Z(-0.45), fill="#d6ebf7", col=BLU, sw=0.015 * k, extra='stroke-dasharray="4 3"')
@@ -637,38 +652,41 @@ def fig_sezione_B():
     def qv(x, z1, z2, lab, col=NERO, side=1):
         f.quota(Z(z2), Z(z1), x, lab, col=col, vert=True, size=0.2, side=side)
     xq = L + 0.7
-    qv(xq, 0, H_CINTA, "3,40")
-    qv(xq + 0.75, TERRENO, H_ALTO, "4,85")
-    qv(xq, H_CINTA, H_ALTO, "1,30")
-    qv(7.0, 0, 2.10, "2,10")
-    qv(7.0, 2.10, SOFF_ALTO, "1,40")
-    qv(7.9, 0, SOFF_ALTO, "3,50")
-    qv(7.9, SOFF_ALTO, H_ALTO, "1,20")
+    qv(xq, 0, H_CINTA, num(H_CINTA))
+    if PROF:
+        qv(xq + 0.75, 0, H_ALTO, num(H_ALTO))
+    else:
+        qv(xq + 0.75, TERRENO, H_ALTO, "4,85")
+    qv(xq, H_CINTA, H_ALTO, num(H_ALTO - H_CINTA))
+    qv(7.0, 0, H_AP, num(H_AP))
+    qv(7.0, H_AP, SOFF_ALTO, num(SOFF_ALTO - H_AP), col=COL_SOFF)
+    qv(7.9, 0, SOFF_ALTO, num(SOFF_ALTO), col=COL_SOFF)
+    qv(7.9, SOFF_ALTO, H_ALTO, num(H_ALTO - SOFF_ALTO), col=COL_SOFF)
     f.text(11.0, Z(SOFF_ALTO) + 0.3, "solaio ≈ 0,25", 0.17, col=BLU, halo=True)
-    qv(1.6, 0, H_BASSO, "2,10")
-    qv(16.4, 0, H_BASSO, "2,10")
+    qv(1.6, 0, H_BASSO, num(H_BASSO))
+    qv(16.4, 0, H_BASSO, num(H_BASSO))
     ys = [0, TP, 6.00, 6.42, 11.58, 12.00, L - TP, L]
     labs = ["0,27", "5,73", "0,42", "5,16", "0,42", "5,73", "0,27"]
     f.catena(ys, labs, Z(TERRENO) + 0.75, size=0.2, side=1, ext=(Z(TERRENO) + 0.3, Z(TERRENO) + 0.85),
              offs=[-0.12, 0, -0.05, 0, 0.05, 0, 0.12])
     f.catena([0, 6.0, 12.0, L], ["6,00", "6,00", "6,00"], Z(TERRENO) + 1.35, size=0.2, side=1)
-    for (x, z, s) in ((3.0, 0, "±0,00"), (7.0, H_ALTO, "+4,70"), (1.0, H_CINTA, "+3,40"), (L + 1.5, TERRENO, "−0,15")):
+    for (x, z, s) in ((3.0, 0, "±0,00"), (7.0, H_ALTO, "+" + num(H_ALTO)), (1.0, H_CINTA, "+" + num(H_CINTA)), (L + 1.5, TERRENO, "−0,15")):
         S.poly([(f.X(x), f.Y(Z(z))), (f.X(x - 0.12), f.Y(Z(z)) - 0.18 * k), (f.X(x + 0.12), f.Y(Z(z)) - 0.18 * k)], fill=NERO)
         f.text(x + 0.18, Z(z) - 0.05, s, 0.18, anchor="start", halo=True)
-    f.text(10.0, Z(2.85), "SALONE", 0.26, weight="bold")
-    f.text(10.0, Z(2.45), "(dietro: passaggio 0,81)", 0.16)
+    f.text(10.0, Z(min(2.85, SOFF_ALTO - 0.75)), "SALONE", 0.26, weight="bold")
+    f.text(10.0, Z(min(2.45, SOFF_ALTO - 1.1)), "(dietro: passaggio 0,81)", 0.16)
     f.text(3.0, Z(3.0), "PATIO CON LA VASCA", 0.2, weight="bold")
     f.text(15.0, Z(3.0), "PATIO DELL'INGRESSO", 0.2, weight="bold")
     f.text(4.8, Z(0.35), "muro basso a L (visto)", 0.15, halo=True)
     f.text(13.2, Z(0.35), "muro basso a L (visto)", 0.15, halo=True)
-    f.text(L - 0.45, Z(1.05), "porta d'ingresso h 2,10", 0.15, rot=-90, halo=True)
+    f.text(L - 0.45, Z(1.05), "porta d'ingresso h " + num(H_AP), 0.15, rot=-90, halo=True)
     f.text(-1.1, Z(H_ALTO + 0.15), "SEZIONE B-B (trasversale)", 0.3, anchor="start", weight="bold")
     yl = f.Y(Z(TERRENO) + 2.05)
     S.text(f.X(-1.1), yl, "Taglio a 9,20 m dal filo sinistro della pianta (porte a bilico del salone, vasca, porta d'ingresso); si guarda verso nord (la cucina).",
            0.21 * k, anchor="start")
     S.text(f.X(-1.1), yl + 0.36 * k, "A sinistra il patio con la vasca, a destra quello dell'ingresso. Le tre fasce sono uguali: 6,00 + 6,00 + 6,00.",
            0.21 * k, anchor="start")
-    S.text(f.X(-1.1), yl + 0.72 * k, "Nero = scritto sulle sezioni dello studio (1990) · Blu = misurato o stimato dalle foto · Quote dal pavimento (±0,00), 15 cm sopra il terreno.",
+    S.text(f.X(-1.1), yl + 0.72 * k, (LEG_PROF if PROF else "Nero = scritto sulle sezioni dello studio (1990) · Blu = misurato o stimato dalle foto · Quote dal pavimento (±0,00), 15 cm sopra il terreno."),
            0.21 * k, anchor="start")
     S.save(OUT + PRE + "3-sezione-trasversale.svg")
 
@@ -844,7 +862,7 @@ def fig_3d():
     # vetri
     for (a, b) in ((4.50, 6.60), (11.39, 13.50)):
         for y in (6.19, 11.79):
-            facce.append((depth((a + b) / 2, y + 0.02, 1.05), [(a, y + 0.02, 0), (b, y + 0.02, 0), (b, y + 0.02, 2.10), (a, y + 0.02, 2.10)],
+            facce.append((depth((a + b) / 2, y + 0.02, 1.05), [(a, y + 0.02, 0), (b, y + 0.02, 0), (b, y + 0.02, H_AP), (a, y + 0.02, H_AP)],
                           "#9cc7e6", 0.45))
     facce.sort(key=lambda t: t[0])
     xs, ys = [], []
@@ -887,18 +905,18 @@ def fig_3d():
     def etich(x, y, z, s, dx=0, dy=0, col=NERO):
         p = T(P(x, y, z))
         S.text(p[0] + dx, p[1] + dy, s, 13, col=col, weight="bold", halo=True)
-    etich(9.0, 9.0, H_ALTO + 0.2, "salone (volume alto, +4,70)", dy=-6)
-    etich(2.2, 9.0, H_CINTA + 0.3, "bagno e camera (+3,40)", dy=-4)
-    etich(15.8, 9.0, H_CINTA + 0.3, "cucina e camera (+3,40)", dy=-4)
-    etich(9.0, 4.9, 0.2, "patio con la vasca", dy=0)
+    etich(9.0, 9.0, H_ALTO + 0.2, "salone (volume alto, +" + num(H_ALTO) + ")", dy=-6 if not PROF else -24)
+    etich(2.2, 9.0, H_CINTA + 0.3, "bagno e camera (+" + num(H_CINTA) + ")", dy=-4)
+    etich(15.8, 9.0, H_CINTA + 0.3, "cucina e camera (+" + num(H_CINTA) + ")", dy=-4)
+    etich(9.0 if not PROF else 10.4, 4.9 if not PROF else 3.0, 0.2, "patio con la vasca", dy=0)
     etich(9.0, 14.0, 0.2, "patio dell'ingresso", dy=0)
-    etich(4.4, 15.2, H_BASSO + 0.2, "muro basso 2,10", dy=-4, col="#444")
+    etich(4.4, 15.2, H_BASSO + 0.2, "muro basso " + num(H_BASSO), dy=-4, col="#444")
     etich(2.1, 15.0, 0.2, "garage", dy=6)
     etich(16.0, 14.8, 0.2, "stenditoio", dy=6)
-    etich(12.5, L, 0, "muro di cinta +3,40 (trasparente)", dy=30, col="#555")
+    etich(12.5, L, 0, "muro di cinta +" + num(H_CINTA) + " (trasparente)", dy=30, col="#555")
     pN = T(P(L + 1.0, 9.0, 0))
     S.text(pN[0], pN[1], "N →", 15, col=ROSSO, weight="bold")
-    S.text(12, H - 14, "Vista dall'alto dall'angolo sud-est (ingresso in basso). Muri di cinta davanti resi trasparenti. Misure del progetto 1990.",
+    S.text(12, H - 14, "Vista dall'alto dall'angolo sud-est (ingresso in basso). Muri di cinta davanti resi trasparenti. " + ("Altezze date dal prof a lezione (1/12)." if PROF else "Misure del progetto 1990."),
            13, anchor="start")
     S.save(OUT + PRE + "6-vista-3d.svg")
 
@@ -965,7 +983,8 @@ if __name__ == "__main__":
     fig_pianta()
     fig_sezione_A()
     fig_sezione_B()
-    fig_matrici()
-    fig_pieni_vuoti()
     fig_3d()
-    pdf_1_100()
+    if not PROF:          # non dipendono dalle altezze: restano i file v1
+        fig_matrici()
+        fig_pieni_vuoti()
+        pdf_1_100()

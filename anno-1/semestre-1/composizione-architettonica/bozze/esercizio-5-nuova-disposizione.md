@@ -1,0 +1,254 @@
+---
+tipo: bozza
+corso: Fondamenti di composizione architettonica
+anno: 1
+semestre: 1
+tags: [composizione-architettonica, bozza]
+---
+
+# Esercizio 5: il programma della nuova casa Gaspar con lo studio
+
+Il punto 4 dell'esercizio chiede di ridistribuire gli spazi della casa Gaspar e di aggiungere uno studio/atelier di 27 m² netti a un livello più alto. In questa pagina trovi il programma (cioè l'elenco degli spazi con le superfici e i collegamenti tra loro), le regole che il prof ha dato a lezione il 1° dicembre in forma di checklist, le misure che servono per lo studio e per la scala e tre proposte di disposizione già controllate con i conti. Le proposte sono idee da cui partire: la nuova casa la scegli e la disegni tu.
+
+> [!info] Note collegate
+> Casa originale: [[esercizio-5-casa-gaspar]] · Lezione: [[04-campo-baeza-casa-gaspar]] · Materiale: [[ESERCIZIO 5.pdf|testo dell'esercizio 5]]
+>
+> Esercizio precedente: [[esercizio-4-nuova-disposizione]]
+>
+> Pagina interattiva per spostare stanze, studio, scala e muretti: [Nuova casa Gaspar](https://claude.ai/artifact/XKubktDJrmnVZ3FNmnqLwy)
+
+> [!note] Come leggere i numeri
+> **Netto**: misura da muro a muro, cioè lo spazio dentro la stanza. **Lordo**: misura ai fili esterni, compresi i muri.
+>
+> Il **pieno** (108 m²) e il **vuoto** (216 m²) si misurano lordi, ai fili esterni, come nello schema pieni/vuoti della casa originale: 108 + 216 = 324 = 18 × 18. Lo **studio** invece si misura netto: 27 m² dentro i muri.
+
+## Le regole del prof (lezione del 1° dicembre)
+
+- [ ] Il recinto quadrato di 18 × 18 m non si tocca: muri di cinta alti 3,50 e spessi 0,27, con la porta e il cancello dove sono. Non si esce dal recinto.
+- [ ] La casa si può spostare dove vuoi dentro il quadrato.
+- [ ] 108 m² di pieno (la casa coperta) e 216 m² di vuoto scoperto: i «due terzi di vuoto» restano. Scala e vasca non contano nella metratura.
+- [ ] In più uno studio/atelier di 27 m² netti, a un livello diverso, più in alto, collegato con una scala (obbligatoria). Il 27 si lega al 6 (per esempio 6 × 4,5). Lo studio può essere un volume unico o diviso in due.
+- [ ] Dei muretti bassi (alti 2 m) qualcosa resta: si possono allungare, accorciare, se ne può togliere uno, ma non tutti, perché sono loro a creare i sottospazi (il garage a cielo aperto, lo stenditoio).
+- [ ] Tetti piani, niente falde; anche a quote diverse. Il corpo principale è alto 4,50.
+- [ ] Niente curve: forme ordinate.
+- [ ] Restano gli ambienti della casa originale: soggiorno-pranzo grande, cucina, due camere, bagno e wc, armadi, ingresso.
+- [ ] Restano un vuoto d'ingresso, un vuoto più privato (con la vasca) e il garage a cielo aperto.
+- [ ] La zona giorno sta vicino all'ingresso, la zona notte più lontano.
+- [ ] Da consegnare: pianta e sezioni della nuova casa (1:100), plastico 1:100 della nuova casa, plastico 1:50 di una sezione significativa che racconti il rapporto tra lo studio e la casa sotto.
+
+## Il programma
+
+### Gli spazi e le superfici
+
+La colonna «casa originale» viene dalla pianta quotata (vedi [[esercizio-5-casa-gaspar]], «Gli ambienti»). Il minimo è la misura sotto la quale la stanza non funziona più bene; il consigliato è la misura da tenere se c'è posto.
+
+| Spazio | Casa originale (netto) | Minimo | Consigliato | Livello | Deve stare vicino a |
+|---|---|---|---|---|---|
+| Soggiorno-pranzo | 46,44 m² (9,00 × 5,16) | 36 m² | 44-46 m² | piano terra, nel corpo alto 4,50 | ingresso, cucina, patio privato, scala dello studio |
+| Cucina | 5,39 m² | 5,5 m² | 7-10 m² (anche aperta sul pranzo) | piano terra | pranzo, stenditoio, ingresso |
+| Camera 1 | 10,14 m² | 9 m² | 10 m² | piano terra | disimpegno, bagno; lontana dall'ingresso |
+| Camera 2 | 8,70 m² | 8 m² | 9 m² | piano terra | disimpegno, bagno |
+| Bagno | 4,07 m² | 4 m² | 4-5 m² | piano terra | camere |
+| Wc | 1,46 m² | 1,5 m² | 2-3 m² | piano terra | zona giorno, ingresso |
+| Armadi | 4,02 m² (2 × 2,01) | 2 m² | 3-4 m² | piano terra | camere |
+| Ingresso e disimpegni | 3,60 m² | 3 m² | 4-6 m² | piano terra | tutto: sono i passaggi |
+| **Totale casa** | **84,5 m²** | **circa 70 m²** | **85-90 m²** | | |
+| **Studio/atelier** | non c'è | **27,00 m² esatti** | **27,00 m²** | più in alto: +3,00, +3,50 o +4,50 | scala, una terrazza, il soggiorno |
+| Scala | non c'è | larga 0,80 | larga 0,90-1,00 | da ±0,00 allo studio | non conta nella metratura |
+
+> [!tip] Quanto spazio c'è davvero
+> 108 m² lordi diventano circa 85-90 m² netti, perché i muri si prendono 18-23 m². Nella casa originale i muri sono spessi (0,42) e restano 84,5 m² netti. Se la scala sta dentro la casa, si prende altri 5-8 m² del piano terra: per questo una scala esterna nel patio (che non conta) lascia più spazio alle stanze.
+
+### I vuoti (216 m² in tutto)
+
+| Vuoto | Cosa serve | Nella casa originale |
+|---|---|---|
+| Patio d'ingresso | lo spazio scoperto in cui si entra dalla porta del recinto, prima della casa | patio grande davanti al salone, 9,00 × 5,73 |
+| Patio privato con la vasca | il vuoto più intimo, su cui si aprono il soggiorno (e le camere) | patio grande dietro il salone, 9,00 × 5,73 |
+| Garage a cielo aperto | dietro il cancello (largo 2,80), chiuso da un muretto basso | patio piccolo nell'angolo, 3,96 × 5,73 |
+| Stenditoio, patio di servizio | vicino alla cucina o al bagno, chiuso da un muretto basso | patio piccolo nell'angolo |
+| Altri patii e giardino | quello che avanza fino a 216 m² | gli altri due patii piccoli |
+
+La somma si controlla così: **vuoto = 324 − pieno**. Se il pieno a terra è 108 m², il vuoto è 216 m². Ma attenzione a due casi:
+
+- se lo studio sporge fuori dalla casa sotto (a sbalzo sopra un patio), la parte che sporge copre il vuoto e va contata nel pieno;
+- un portico coperto non è vuoto scoperto: conta nel pieno anche se è aperto ai lati.
+
+### Le relazioni tra gli spazi
+
+![[gaspar-nuova-v2-relazioni.svg|1000]]
+
+In ordine, da chi entra verso il più privato:
+
+1. dalla porta del recinto si entra nel **patio d'ingresso** (vuoto); dal cancello, nel **garage**;
+2. dal patio d'ingresso si entra in casa: **ingresso** (anche solo una zona del soggiorno, come nella casa originale), con il **wc** vicino;
+3. **soggiorno-pranzo**: è il centro della casa; da qui si va alla **cucina** (attaccata al pranzo), al **patio privato** con la vasca e alla **scala** dello studio;
+4. dal soggiorno, attraverso un **disimpegno**, si va alla zona notte: **camere**, **bagno**, **armadi**, che sono la parte più lontana dall'ingresso;
+5. **studio → scala → soggiorno**: lo studio è un posto per lavorare, separato dalla casa ma raggiungibile senza uscire troppo lontano dal soggiorno.
+
+## Le misure dello studio e della scala
+
+### Le forme dello studio
+
+![[gaspar-nuova-v2-forme-studio.svg|1000]]
+
+27 m² netti si possono fare in molti modi. Le più utili:
+
+- **6,00 × 4,50**: è quella che suggerisce il prof (27 = 6 × 4,5): 6 è la fascia della casa, 4,50 è la parte A. Con i muri da 0,30 diventa 6,60 × 5,10 lordi. È la forma delle proposte 1 e 2.
+- **3,00 × 9,00**: una galleria lunga e stretta, larga come mezzo modulo; lunga come la parte 2A (il salone).
+- **5,00 × 5,40**: entra esattamente in una fascia di 6 m (6,00 − 2 muri da 0,30 = 5,40 netti). È la forma della proposta 3.
+- **6,75 × 4,00**: 6,75 è una volta e mezzo 4,50.
+- **due pezzi da 13,5 m²** (per esempio 4,50 × 3,00 ciascuno): lo studio diviso in due, magari ai due lati della casa o collegati da una terrazza.
+- **a L** (6,00 × 3,00 + 3,00 × 3,00): lascia libero un angolo per la terrazza.
+
+Attenzione: lo studio costruito occupa la misura lorda, con i muri, ed è questa che deve stare sopra la casa (se non vuoi che sporga sul vuoto).
+
+### A che altezza mettere lo studio
+
+Il pavimento dello studio sta sopra il solaio della stanza di sotto. Il conto è sempre: **altezza della stanza sotto + spessore del solaio (circa 0,30) = quota del pavimento dello studio**. Poi si aggiunge l'altezza dello studio e il suo tetto.
+
+| Lo studio sta sopra... | Pavimento dello studio | Tetto dello studio (interno 2,70 + solaio 0,30) | Quanto si vede da fuori |
+|---|---|---|---|
+| una stanza bassa alta 2,70 (camere, cucina) | **+3,00** | +6,00 | 2,50 sopra il recinto, 1,50 sopra il soggiorno |
+| una stanza bassa alta 3,20 (come le zone basse della casa originale, che arrivano al recinto) | **+3,50** | +6,50 | 3,00 sopra il recinto |
+| il soggiorno alto 4,50 | **+4,50** | +7,50 | 4,00 sopra il recinto: è la parte più alta di tutte |
+
+- L'altezza interna dello studio va tenuta a **2,70**: in Italia è l'altezza minima delle stanze in cui si sta (2,40 basta solo per bagni, corridoi, ripostigli). Puoi farlo più alto (3,00) se vuoi uno studio più luminoso.
+- Un **soppalco dentro il soggiorno** non funziona: servirebbero almeno 2,20 sotto + 0,20 di soppalco + 2,20 sopra = 4,60 m interni, e il soggiorno alto 4,50 fuori ne ha circa 4,20 dentro. Per farlo dovresti alzare il soggiorno oltre 5 m, ma il prof vuole il corpo principale a 4,50. Per questo nessuna proposta usa il soppalco.
+- Se lo studio sta più in basso del tetto del soggiorno (per esempio a +3,00 accanto al soggiorno alto 4,50), la porta dello studio non si apre sul soggiorno: tra pavimento dello studio (+3,00) e soffitto del soggiorno (+4,20) restano solo 1,20 m. Lo studio si raggiunge con una scala che arriva fino a lui (scala esterna o vano della scala sotto lo studio).
+
+### La scala
+
+![[gaspar-nuova-v2-scale.svg|1000]]
+
+Le parole:
+
+- **alzata**: l'altezza di un gradino, al massimo 18 cm (comoda 17-18);
+- **pedata**: la parte orizzontale dove appoggi il piede, 28-30 cm (qui 28);
+- **controllo**: 2 alzate + 1 pedata devono fare 62-64 cm (è la lunghezza del passo);
+- **larghezza**: almeno 0,80, meglio 0,90-1,00;
+- **pianerottolo**: il ripiano in cima (o a metà), lungo almeno quanto la scala è larga (1,00).
+
+Il conto dei gradini: **numero di alzate = altezza da salire ÷ 0,18, arrotondato per eccesso**. Le pedate sono una in meno delle alzate, perché l'ultimo «gradino» è il pavimento d'arrivo.
+
+| Salire a | Alzate | Pedate | Lunghezza di una rampa unica | Controllo 2a + p |
+|---|---|---|---|---|
+| +3,00 | 17 da 17,6 cm | 16 da 28 cm | 16 × 0,28 = **4,48 m** + pianerottolo 1,00 | 63,3 cm |
+| +3,50 | 20 da 17,5 cm | 19 da 28 cm | 19 × 0,28 = **5,32 m** + pianerottolo 1,00 | 63,0 cm |
+| +4,50 | 25 da 18,0 cm | 24 da 28 cm | 24 × 0,28 = **6,72 m** + pianerottolo 1,00 | 64,0 cm |
+
+Le forme della scala in pianta:
+
+- **una rampa**: la più semplice e la più ordinata, ma lunga (da 4,50 a 6,70 m); sta bene appoggiata a un muro lungo;
+- **due rampe (a U)**: due rampe affiancate con un pianerottolo a metà; per +3,00 occupa circa 3,24 × 2,00, per +4,50 circa 4,36 × 2,00;
+- **a L**: due rampe ad angolo, per +3,00 circa 3,24 × 2,96; sta bene in un angolo.
+
+Sopra ogni gradino servono almeno 2,10 m liberi. Se la scala sale sotto un solaio (per esempio sotto lo studio), nel solaio si lascia un buco lungo quanto la parte alta della scala: il **vano della scala**. Il vano non conta nei 27 m² dello studio, quindi il volume dello studio diventa un po' più grande. Una scala esterna, in un patio, non ha questo problema e non conta nella metratura.
+
+## Le proposte
+
+Tutte e tre rispettano le regole: il recinto, la porta e il cancello restano come sono; pieno 108 m², vuoto 216 m², studio 27,00 m² netti (lo script controlla i conti, vedi in fondo); restano almeno tre muretti bassi; tetti piani; zona giorno vicina all'ingresso. Le misure sono arrotondate ai 5 cm circa e i disegni sono schemi da rifinire: le porte ci sono, gli arredi no.
+
+| | Proposta 1 | Proposta 2 | Proposta 3 |
+|---|---|---|---|
+| Idea | casa sul lato nord, studio-torre sopra le camere | casa a L, studio sopra il soggiorno | due volumi, studio-ponte sopra il portico |
+| Pieno a terra | 108,00 m² (6 × 18) | 108,00 m² (54 + 54) | 108,00 m² (55,8 + 12,6 di portico + 39,6) |
+| Vuoto scoperto | 216,00 m² | 216,00 m² | 216,00 m² |
+| Studio | 4,50 × 6,00 = 27,00 m², a +3,00 | 6,00 × 4,50 = 27,00 m², a +4,50 | 5,00 × 5,40 = 27,00 m², a +3,00 |
+| Parte più alta | +6,00 | +7,50 | +6,00 |
+| Scala | esterna, nel patio privato lungo il muro ovest (17 alzate) | interna, nel soggiorno, una rampa (25 alzate) | esterna, nel patio privato lungo il soggiorno (17 alzate) |
+| Ambienti della casa | 90,1 m² netti | 90,9 m² netti | 76,7 m² netti |
+| Muretti bassi | 2 originali + 1 nuovo | 3 originali (uno tolto) | 3 originali (uno tolto) |
+
+### Proposta 1: la casa sul lato nord e lo studio-torre sopra le camere
+
+![[gaspar-nuova-v2-proposta-1.svg|1000]]
+
+La fascia coperta di 6 × 18 m della casa originale ruota di 90° e si appoggia al muro di cinta nord. Tutto il resto del quadrato (12 × 18 = 216 m²) è vuoto e i muretti lo dividono in quattro: il garage dietro il cancello, il patio d'ingresso davanti alla porta, il grande patio privato con la vasca, lo stenditoio nell'angolo in alto. I due muretti originali del lato sud restano dove sono; un muretto nuovo, lungo 6,70 m, separa il patio d'ingresso dal patio privato e lascia un passaggio di 0,80 vicino alla casa.
+
+Nella fascia, dall'ingresso verso il fondo: cucina, ingresso con guardaroba e wc (vicino alla porta), soggiorno-pranzo di 44 m² alto 4,50 (con una porta sul patio d'ingresso e una portafinestra sul patio privato), e in fondo la zona notte (due camere, bagno, disimpegno, armadi). Sopra la zona notte sale lo studio, 4,50 × 6,00, con il pavimento a +3,00 e il tetto a +6,00. La scala corre lungo il muro di cinta ovest, dentro il patio privato, e arriva a una piccola terrazza larga 0,93 sul tetto delle camere, da cui si entra nello studio.
+
+| Ambiente | Netto |
+|---|---|
+| Soggiorno-pranzo | 44,15 m² |
+| Cucina | 9,89 m² |
+| Camera 1 | 10,18 m² |
+| Camera 2 | 8,64 m² |
+| Bagno | 4,22 m² |
+| Wc | 2,65 m² |
+| Armadi | 3,07 m² |
+| Disimpegno | 4,66 m² |
+| Ingresso e guardaroba | 2,67 m² |
+| **Totale** | **90,1 m²** |
+| Studio | 27,00 m² |
+
+- **Pro**: è la casa originale ruotata, quindi tiene la sua regola (la fascia di 6 m); il vuoto diventa un unico grande patio, la zona notte è davvero la più lontana dall'ingresso e lo studio sopra è la parte più privata.
+- **Contro**: lo studio sta nell'angolo del recinto, quindi lì il muro di cinta sale fino a 6,00 e da fuori il recinto non è più tutto uguale; per salire allo studio si attraversa il patio; lo stenditoio è lontano dalla cucina.
+
+### Proposta 2: la casa a L e lo studio sopra il soggiorno
+
+![[gaspar-nuova-v2-proposta-2.svg|1000]]
+
+Il soggiorno resta il salone di 9 × 6 m al centro del quadrato, alto 4,50, con il patio d'ingresso davanti e il patio con la vasca dietro, come nella casa originale. Le stanze di servizio non stanno più ai due lati: sono tutte in un'ala bassa (+3,00) lungo il muro nord, lunga 12 m, che va dal patio della vasca fino al soggiorno. In fondo all'ala, le due camere guardano il patio privato; un corridoio lungo il muro di cinta le collega al soggiorno; vicino al soggiorno ci sono la cucina (aperta sul pranzo), il bagno e il wc. Restano tre muretti originali: quello del garage, quello del patio a sud-ovest e quello dello stenditoio, che ora sta accanto alla cucina. Il quarto muretto è stato tolto perché lì adesso c'è l'ala delle camere.
+
+Lo studio, 6,00 × 4,50, è una scatola appoggiata sul tetto del soggiorno, con il pavimento a +4,50 e il tetto a +7,50. Non tocca i muri di cinta. Accanto ha una terrazza a +4,50 sul resto del tetto del soggiorno. La scala è dentro il soggiorno: una rampa unica di 25 alzate lungo il muro verso il patio privato, che arriva in una striscia larga 0,90 lungo il lato ovest dello studio (il buco nel solaio sopra la parte alta della scala, più il pianerottolo e un passaggio). Questa striscia (0,90 × 6,00 = 5,4 m²) è in più rispetto ai 27 m² dello studio.
+
+| Ambiente | Netto |
+|---|---|
+| Soggiorno-pranzo | 45,36 m² (la scala se ne prende circa 6) |
+| Cucina | 7,82 m² |
+| Camera 1 | 10,14 m² |
+| Camera 2 | 8,71 m² |
+| Bagno | 4,22 m² |
+| Wc | 3,78 m² |
+| Corridoio (con armadi lungo il muro) | 10,83 m² |
+| **Totale** | **90,9 m²** |
+| Studio | 27,00 m² (+ 5,4 m² di vano della scala) |
+
+La sezione B-B passa lungo la scala ed è quella da fare nel plastico 1:50: si vede come si sale dal soggiorno allo studio.
+
+- **Pro**: il rapporto studio → scala → soggiorno è diretto, senza uscire; il soggiorno e il patio con la vasca restano come nella casa di Campo Baeza; lo studio è un volume puro staccato dai muri di cinta, con la sua terrazza.
+- **Contro**: è la proposta più alta (+7,50, cioè 4 m sopra il recinto); la scala è lunga 6,72 m, occupa il soggiorno e passa davanti alla parete sul patio privato; le camere prendono luce da un solo lato.
+
+### Proposta 3: due volumi e lo studio-ponte sopra il portico d'ingresso
+
+![[gaspar-nuova-v2-proposta-3.svg|1000]]
+
+Resta la fascia centrale di 6 m della casa originale, ma è tagliata in due da un **portico** largo 2,10 (come le aperture vetrate della casa originale), che collega il patio d'ingresso al patio con la vasca. A sinistra del portico c'è il volume del giorno, alto 4,50 (soggiorno-pranzo, cucina aperta, wc); a destra quello della notte, alto 3,00 (due camere sul patio privato, corridoio con armadi, bagno). Lo studio, 5,00 × 5,40, scavalca il portico come un ponte e si appoggia sul volume della notte, con il pavimento a +3,00; il resto del tetto della notte diventa una terrazza. La scala è esterna, nel patio privato, lungo il muro del soggiorno, e arriva a un pianerottolo davanti alla porta dello studio. I muretti: restano quelli del garage, dello stenditoio e del patio delle camere; quello a sud-ovest è stato tolto per lasciare posto alla scala.
+
+Il portico è coperto (dallo studio), quindi conta nel pieno: 55,8 (giorno) + 12,6 (portico) + 39,6 (notte) = 108 m².
+
+| Ambiente | Netto |
+|---|---|
+| Soggiorno-pranzo | 36,35 m² |
+| Cucina (aperta sul pranzo) | 7,49 m² |
+| Wc | 2,25 m² |
+| Camera 1 | 10,08 m² |
+| Camera 2 | 8,71 m² |
+| Bagno | 3,95 m² |
+| Corridoio | 4,10 m² |
+| Armadi | 3,73 m² |
+| **Totale** | **76,7 m²** |
+| Studio | 27,00 m² |
+
+- **Pro**: è la proposta più vicina allo spirito della casa Gaspar: il portico mette in fila patio d'ingresso, passaggio e patio con la vasca, e lo studio sopra il portico racconta bene in sezione il rapporto tra lo studio e la casa sotto (sezione C-C).
+- **Contro**: il portico si prende 12,6 m² di pieno, quindi alle stanze restano solo 76,7 m² netti (soggiorno più piccolo dell'originale); la zona notte è separata dal giorno, ma per arrivarci si passa dal portico; il soggiorno tocca il muro di cinta sud, che lì sale a 4,50.
+
+## Come scegliere
+
+- Se per te conta di più **lo studio collegato alla casa** (scala interna, studio → scala → soggiorno), parti dalla **proposta 2**, ma controlla con il prof se va bene un volume a +7,50.
+- Se vuoi **la casa più bassa e un vuoto grande e unico**, parti dalla **proposta 1**.
+- Se vuoi **la sezione più bella da raccontare nel plastico 1:50**, parti dalla **proposta 3** e prova ad allargare un po' il volume del giorno (per esempio con un portico più stretto, 1,50-1,80) per avere più soggiorno.
+- In tutte puoi cambiare la forma dello studio (vedi le forme qui sopra) e il tipo di scala: per ogni cambiamento rifai il conto **pieno = 108, vuoto = 324 − pieno = 216, studio = 27 netti**.
+- Per il plastico 1:50 scegli una sezione che tagli insieme lo studio, la scala (o il punto dove arriva) e la stanza sotto.
+
+> [!question] Da chiedere al prof
+> - Se lo studio può superare di molto il recinto (fino a +7,50 nella proposta 2).
+> - Se la scala esterna può appoggiarsi al muro di cinta (proposta 1) e se un portico coperto conta come pieno (proposta 3).
+> - Se lo studio può stare a filo del muro di cinta, facendolo salire più in alto (proposta 1), o se il recinto deve restare alto 3,50 su tutti i lati.
+
+I disegni di questa pagina sono generati dallo script `.claude/scripts/disegni/composizione-gaspar-nuova.py`, che controlla per ogni proposta pieno (108 m²), vuoto (216 m²), studio (27 m² netti), che le stanze non si sovrappongano e che stiano dentro la casa.
+
+## Collegamenti
+
+Il programma nasce dalla lettura della [[esercizio-5-casa-gaspar|casa Gaspar]]: la fascia di 6 m, la divisione A-2A-A, i patii chiusi dai muretti bassi e il rapporto fisso tra pieno e vuoto (un terzo e due terzi) sono le regole da cui partono tutte le proposte. Rispetto alla [[esercizio-4-nuova-disposizione|nuova disposizione di Muuratsalo]], dove lo studio era un soppalco dentro il soggiorno, qui lo studio è un volume a sé, e per questo la sezione diventa importante quanto la pianta; anche nella [[esercizio-3-nuova-disposizione|nuova disposizione di Arzachena]] il recinto restava fermo e cambiava solo il modo di abitarlo. Il conto della scala (alzate, pedate, altezza libera) e la lettura dei volumi da pianta e sezione sono lo stesso lavoro delle [[03-proiezioni-ortogonali-punto-e-rette|proiezioni ortogonali]] di Geometria descrittiva.

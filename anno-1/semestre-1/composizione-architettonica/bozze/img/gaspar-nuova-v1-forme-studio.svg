@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" width="1180" height="560">
+<defs><pattern id="tratt" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#9a9a9a" stroke-width="1"/></pattern></defs>
+<rect x="0" y="0" width="1180" height="560" fill="white"/>
+<text x="30.00" y="32.00" font-family="Helvetica, Arial, sans-serif" font-size="17.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">Forme possibili per lo studio: tutte fanno 27 m² netti (misure da muro a muro)</text>
+<text x="30.00" y="54.00" font-family="Helvetica, Arial, sans-serif" font-size="11.50" fill="#555" text-anchor="start" font-weight="normal">quadretti di 1 m · arancio = superficie netta · grigio = muri spessi 0,30 · lo studio costruito occupa la misura lorda</text>
+<rect x="41.00" y="101.00" width="198.00" height="153.00" fill="#9a9a9a" stroke="none" stroke-width="0.00" />
+<rect x="50.00" y="110.00" width="180.00" height="135.00" fill="#fde7cf" stroke="none" stroke-width="0.00" />
+<line x1="80.00" y1="110.00" x2="80.00" y2="245.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="110.00" y1="110.00" x2="110.00" y2="245.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="140.00" y1="110.00" x2="140.00" y2="245.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="170.00" y1="110.00" x2="170.00" y2="245.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="200.00" y1="110.00" x2="200.00" y2="245.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="50.00" y1="140.00" x2="230.00" y2="140.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="50.00" y1="170.00" x2="230.00" y2="170.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="50.00" y1="200.00" x2="230.00" y2="200.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="50.00" y1="230.00" x2="230.00" y2="230.00" stroke="#e8c79f" stroke-width="0.60"/>
+<text x="41.00" y="88.00" font-family="Helvetica, Arial, sans-serif" font-size="13.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">A · 6,00 × 4,50</text>
+<text x="41.00" y="275.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#555" text-anchor="start" font-weight="normal">il 27 legato al 6 (come la casa: fascia di 6 e parte A di 4,50)</text>
+<text x="41.00" y="291.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="start" font-weight="normal">lordo con i muri: 6,60 × 5,10</text>
+<rect x="321.00" y="101.00" width="288.00" height="108.00" fill="#9a9a9a" stroke="none" stroke-width="0.00" />
+<rect x="330.00" y="110.00" width="270.00" height="90.00" fill="#fde7cf" stroke="none" stroke-width="0.00" />
+<line x1="360.00" y1="110.00" x2="360.00" y2="200.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="390.00" y1="110.00" x2="390.00" y2="200.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="420.00" y1="110.00" x2="420.00" y2="200.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="450.00" y1="110.00" x2="450.00" y2="200.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="480.00" y1="110.00" x2="480.00" y2="200.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="510.00" y1="110.00" x2="510.00" y2="200.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="540.00" y1="110.00" x2="540.00" y2="200.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="570.00" y1="110.00" x2="570.00" y2="200.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="330.00" y1="140.00" x2="600.00" y2="140.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="330.00" y1="170.00" x2="600.00" y2="170.00" stroke="#e8c79f" stroke-width="0.60"/>
+<text x="321.00" y="88.00" font-family="Helvetica, Arial, sans-serif" font-size="13.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">B · 3,00 × 9,00</text>
+<text x="321.00" y="230.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#555" text-anchor="start" font-weight="normal">lungo e stretto: una galleria, come la parte 2A</text>
+<text x="321.00" y="246.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="start" font-weight="normal">lordo con i muri: 9,60 × 3,60</text>
+<rect x="671.00" y="101.00" width="168.00" height="180.00" fill="#9a9a9a" stroke="none" stroke-width="0.00" />
+<rect x="680.00" y="110.00" width="150.00" height="162.00" fill="#fde7cf" stroke="none" stroke-width="0.00" />
+<line x1="710.00" y1="110.00" x2="710.00" y2="272.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="740.00" y1="110.00" x2="740.00" y2="272.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="770.00" y1="110.00" x2="770.00" y2="272.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="800.00" y1="110.00" x2="800.00" y2="272.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="680.00" y1="140.00" x2="830.00" y2="140.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="680.00" y1="170.00" x2="830.00" y2="170.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="680.00" y1="200.00" x2="830.00" y2="200.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="680.00" y1="230.00" x2="830.00" y2="230.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="680.00" y1="260.00" x2="830.00" y2="260.00" stroke="#e8c79f" stroke-width="0.60"/>
+<text x="671.00" y="88.00" font-family="Helvetica, Arial, sans-serif" font-size="13.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">C · 5,00 × 5,40</text>
+<text x="671.00" y="302.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#555" text-anchor="start" font-weight="normal">entra in una fascia di 6 m (5,40 netti)</text>
+<text x="671.00" y="318.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="start" font-weight="normal">lordo con i muri: 5,60 × 6,00</text>
+<rect x="921.00" y="101.00" width="220.50" height="138.00" fill="#9a9a9a" stroke="none" stroke-width="0.00" />
+<rect x="930.00" y="110.00" width="202.50" height="120.00" fill="#fde7cf" stroke="none" stroke-width="0.00" />
+<line x1="960.00" y1="110.00" x2="960.00" y2="230.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="990.00" y1="110.00" x2="990.00" y2="230.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="1020.00" y1="110.00" x2="1020.00" y2="230.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="1050.00" y1="110.00" x2="1050.00" y2="230.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="1080.00" y1="110.00" x2="1080.00" y2="230.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="1110.00" y1="110.00" x2="1110.00" y2="230.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="930.00" y1="140.00" x2="1132.50" y2="140.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="930.00" y1="170.00" x2="1132.50" y2="170.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="930.00" y1="200.00" x2="1132.50" y2="200.00" stroke="#e8c79f" stroke-width="0.60"/>
+<text x="921.00" y="88.00" font-family="Helvetica, Arial, sans-serif" font-size="13.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">D · 6,75 × 4,00</text>
+<text x="921.00" y="260.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#555" text-anchor="start" font-weight="normal">6,75 = 4,50 × 1,5</text>
+<text x="921.00" y="276.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="start" font-weight="normal">lordo con i muri: 7,35 × 4,60</text>
+<rect x="41.00" y="351.00" width="153.00" height="108.00" fill="#9a9a9a" stroke="none" stroke-width="0.00" />
+<rect x="194.00" y="351.00" width="153.00" height="108.00" fill="#9a9a9a" stroke="none" stroke-width="0.00" />
+<rect x="50.00" y="360.00" width="135.00" height="90.00" fill="#fde7cf" stroke="none" stroke-width="0.00" />
+<line x1="80.00" y1="360.00" x2="80.00" y2="450.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="110.00" y1="360.00" x2="110.00" y2="450.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="140.00" y1="360.00" x2="140.00" y2="450.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="170.00" y1="360.00" x2="170.00" y2="450.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="50.00" y1="390.00" x2="185.00" y2="390.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="50.00" y1="420.00" x2="185.00" y2="420.00" stroke="#e8c79f" stroke-width="0.60"/>
+<rect x="203.00" y="360.00" width="135.00" height="90.00" fill="#fde7cf" stroke="none" stroke-width="0.00" />
+<line x1="233.00" y1="360.00" x2="233.00" y2="450.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="263.00" y1="360.00" x2="263.00" y2="450.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="293.00" y1="360.00" x2="293.00" y2="450.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="323.00" y1="360.00" x2="323.00" y2="450.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="203.00" y1="390.00" x2="338.00" y2="390.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="203.00" y1="420.00" x2="338.00" y2="420.00" stroke="#e8c79f" stroke-width="0.60"/>
+<text x="117.50" y="408.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">13,5 m²</text>
+<text x="270.50" y="408.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="middle" font-weight="normal">13,5 m²</text>
+<text x="41.00" y="338.00" font-family="Helvetica, Arial, sans-serif" font-size="13.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">E · due pezzi 4,50 × 3,00</text>
+<text x="41.00" y="480.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#555" text-anchor="start" font-weight="normal">13,5 + 13,5: studio diviso, per esempio ai due lati</text>
+<text x="41.00" y="496.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="start" font-weight="normal"></text>
+<rect x="421.00" y="351.00" width="198.00" height="108.00" fill="#9a9a9a" stroke="none" stroke-width="0.00" />
+<rect x="421.00" y="441.00" width="108.00" height="108.00" fill="#9a9a9a" stroke="none" stroke-width="0.00" />
+<rect x="430.00" y="360.00" width="180.00" height="90.00" fill="#fde7cf" stroke="none" stroke-width="0.00" />
+<line x1="460.00" y1="360.00" x2="460.00" y2="450.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="490.00" y1="360.00" x2="490.00" y2="450.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="520.00" y1="360.00" x2="520.00" y2="450.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="550.00" y1="360.00" x2="550.00" y2="450.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="580.00" y1="360.00" x2="580.00" y2="450.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="430.00" y1="390.00" x2="610.00" y2="390.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="430.00" y1="420.00" x2="610.00" y2="420.00" stroke="#e8c79f" stroke-width="0.60"/>
+<rect x="430.00" y="450.00" width="90.00" height="90.00" fill="#fde7cf" stroke="none" stroke-width="0.00" />
+<line x1="460.00" y1="450.00" x2="460.00" y2="540.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="490.00" y1="450.00" x2="490.00" y2="540.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="430.00" y1="480.00" x2="520.00" y2="480.00" stroke="#e8c79f" stroke-width="0.60"/>
+<line x1="430.00" y1="510.00" x2="520.00" y2="510.00" stroke="#e8c79f" stroke-width="0.60"/>
+<text x="421.00" y="338.00" font-family="Helvetica, Arial, sans-serif" font-size="13.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">F · a L: 6,00 × 3,00 + 3,00 × 3,00</text>
+<text x="421.00" y="570.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#555" text-anchor="start" font-weight="normal">18 + 9: lascia un angolo per la terrazza</text>
+<text x="421.00" y="586.00" font-family="Helvetica, Arial, sans-serif" font-size="10.50" fill="#1f5fae" text-anchor="start" font-weight="normal"></text>
+</svg>

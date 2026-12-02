@@ -12,7 +12,7 @@ tags: [composizione-architettonica, sbobina]
 > Trascrizione automatica con Whisper di due registrazioni della lezione (prof. V. Palmieri), unite in un testo unico: la prima parte continua la lezione del 3 novembre su Alvar Aalto e la casa sperimentale di Muuratsalo; la seconda, dopo la pausa, spiega la nuova esercitazione e risponde alle domande degli studenti. L'audio era in molti punti poco comprensibile: sono stati corretti gli errori di trascrizione (soprattutto nomi di architetti, opere e termini tecnici) e tolte le parti fuori tema o incomprensibili, senza aggiungere contenuti; i tagli sono segnati con [...]. Gli interventi degli studenti sono in corsivo. La registrazione inizia a lezione già avviata.
 
 > [!info] Note collegate
-> Sbobina precedente: [[02-aalto-casa-muuratsalo]]
+> Sbobina precedente: [[02-aalto-casa-muuratsalo]] · Successiva: [[04-campo-baeza-casa-gaspar]]
 >
 > Esercizio precedente: [[esercizio-3-casa-arzachena]] · [[esercizio-3-nuova-disposizione]]
 >
