@@ -28,3 +28,4 @@ Ancora nessuna.
 - [[esercizio-3-plastici-pezzi.pdf|Esercizio 3, i pezzi di Poliplat per i due plastici (PDF)]]
 - [[esercizio-4-casa-muuratsalo|Esercizio 4, casa di Aalto a Muuratsalo: pianta quotata, altezze, taglio del foglio di Poliplat 50 × 70 e montaggio del plastico passo per passo]]
 - [[esercizio-4-nuova-disposizione|Esercizio 4, la tua nuova disposizione: pianta quotata, altezze e link al modello 3D]]
+- [[esercizio-5-casa-gaspar|Esercizio 5, casa Gaspar di Campo Baeza: pianta quotata, sezioni, matrici, pieni/vuoti, vista 3D, superficie del vuoto e materiali per i plastici]] ([[esercizio-5-casa-gaspar-pianta-1-100.pdf|pianta 1:100 in PDF da stampare]])
