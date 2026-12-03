@@ -24,7 +24,7 @@ Il punto 4 dell'esercizio chiede di ridistribuire gli spazi della casa Gaspar e 
 
 ## Le regole del prof (lezione del 1° dicembre)
 
-- [ ] Il recinto quadrato di 18 × 18 m non si tocca: muri di cinta alti 3,50 e spessi 0,27, con la porta e il cancello dove sono. Non si esce dal recinto.
+- [ ] Il recinto quadrato di 18 × 18 m non si tocca: muri di cinta alti 3,50 e spessi 0,27. Non si esce dal recinto.
 - [ ] La casa si può spostare dove vuoi dentro il quadrato.
 - [ ] 108 m² di pieno (la casa coperta) e 216 m² di vuoto scoperto: i «due terzi di vuoto» restano. Scala e vasca non contano nella metratura.
 - [ ] In più uno studio/atelier di 27 m² netti, a un livello diverso, più in alto, collegato con una scala (obbligatoria). Il 27 si lega al 6 (per esempio 6 × 4,5). Lo studio può essere un volume unico o diviso in due.
@@ -248,6 +248,109 @@ Il portico è coperto (dallo studio), quindi conta nel pieno: 55,8 (giorno) + 12
 > - Se lo studio può stare a filo del muro di cinta, facendolo salire più in alto (proposta 1), o se il recinto deve restare alto 3,50 su tutti i lati.
 
 I disegni di questa pagina sono generati dallo script `.claude/scripts/disegni/composizione-gaspar-nuova.py`, che controlla per ogni proposta pieno (108 m²), vuoto (216 m²), studio (27 m² netti), che le stanze non si sovrappongano e che stiano dentro la casa.
+
+## La casa di Nadia (3 dicembre)
+
+Questa è la casa che hai scelto tu, ridisegnata con tutte le misure. La casa sta nella fascia centrale del quadrato e divide il recinto in sei patii con i quattro muretti bassi. A sud (in alto nel disegno) ci sono il patio della camera 1, lo stenditoio davanti a bagno e cucina e il grande patio privato con la vasca. A nord (in basso) ci sono il patio della camera 2 con il portico, il garage a cielo aperto e il patio d'ingresso. Il cuore della casa è il soggiorno-pranzo a doppia altezza (9,70 × 4,87, soffitto a +6,00). Lo studio è un loft aperto a +3,00 sopra camera 2, wc, disimpegno e portico: non ha un muro verso il soggiorno ma si affaccia sulla doppia altezza, con un parapetto in vetro alto 1,00. Ci si sale con una scala a U dentro il soggiorno, con i gradini sospesi e i parapetti in vetro. La zona notte (camere, bagno, armadi) sta a est, la più lontana dall'ingresso.
+
+> [!info] I file
+> Pianta da stampare: [[esercizio-5-nuova-casa-nadia-pianta-1-100.pdf|pianta del piano terra in scala 1:100 (PDF A4)]]. Stampala **al 100%** (senza «adatta alla pagina») e controlla col righello la barra di 5 m: deve misurare 5 cm.
+>
+> Orientamento di tutti i disegni: **sud in alto, nord in basso, ovest a destra, est a sinistra** (la freccia del nord punta in basso).
+
+### Pianta del piano terra
+
+![[gaspar-nadia-v1-1-pianta-piano-terra.svg|1000]]
+
+### Pianta del livello +3,00 (lo studio)
+
+![[gaspar-nadia-v1-2-pianta-studio.svg|1000]]
+
+### Sezione A-A (per il plastico 1:50)
+
+![[gaspar-nadia-v1-3-sezione-AA.svg|1000]]
+
+La sezione A-A taglia la seconda rampa, i due pianerottoli, il bagno e il cancello del garage, e guarda verso lo studio. Si vede come dal soggiorno si sale allo studio: pianerottolo a metà a +1,59, arrivo a +3,00, e il loft affacciato sulla doppia altezza dietro il parapetto in vetro.
+
+### Sezione B-B
+
+![[gaspar-nadia-v1-4-sezione-BB.svg|1000]]
+
+La sezione B-B taglia lo studio e le stanze sotto (camera 2 e wc), le due rampe e il soggiorno. È quella che mostra meglio lo studio «appoggiato» sulla casa bassa e aperto sul soggiorno alto.
+
+### Vista 3D
+
+![[gaspar-nadia-v1-5-vista-3d.svg|1000]]
+
+### Come sono stati ricavati i muri
+
+Nelle tue misure le stanze si toccano senza spazio per i muri (per esempio camera 1 finisce a 8,498 e camera 2 comincia a 8,50). Per disegnarle i muri sono stati inseriti così, tenendo le superfici il più vicino possibile alle tue:
+
+- muri esterni della casa spessi **0,30** invece di 0,42: con 0,42 il pieno superava i 108 m²;
+- muro tra disimpegno/wc/portico e soggiorno spesso **0,27**: regge il bordo del loft; tramezzi interni **0,12**;
+- il muro tra cucina e soggiorno (0,30) non c'era: per non rimpicciolire bagno e cucina (1,80 di profondità), il blocco basso è stato spostato in alto di 0,30, quindi la facciata sud della casa sta a 5,08 dal recinto invece che a 5,26 (i muretti M1 e M3 arrivano fino a lì);
+- armadi profondi **0,64** (ante comprese) invece di 0,71-0,75: così le camere restano larghe 3,60 e c'è posto per il tramezzo verso il disimpegno; l'armadio della camera 2 è lungo come la camera, come volevi;
+- soggiorno e studio sono profondi uguali (**4,87**, come il tuo studio), così il muro nord è dritto: il soggiorno guadagna 0,8 m²;
+- il lato sinistro di camere, armadi, studio e portico è il muro di cinta (0,27).
+
+### Gli ambienti
+
+| Ambiente | Misure nette | Superficie | Le tue misure |
+|---|---|---|---|
+| Soggiorno e pranzo (doppia altezza) | 9,70 × 4,87 | 47,24 m² | 46,44 m² |
+| Cucina | 2,98 × 1,80 | 5,36 m² | 5,37 m² |
+| Camera 1 | 3,60 × 2,82 | 10,15 m² | 10,14 m² |
+| Camera 2 | 3,60 × 2,45 | 8,82 m² | 8,71 m² |
+| Bagno | 2,25 × 1,80 | 4,05 m² | 4,07 m² |
+| Wc | 0,93 × 1,48 | 1,38 m² | 1,46 m² |
+| Armadio 1 | 0,64 × 2,82 | 1,80 m² | 2,01 m² |
+| Armadio 2 | 0,64 × 2,45 | 1,57 m² | 1,84 m² |
+| Disimpegno | 0,93 × 1,87 | 1,74 m² | 2,71 m² |
+| **Totale casa** | | **82,11 m²** | |
+| Portico (coperto, sotto lo studio) | 5,29 × 1,58 | 8,36 m² | |
+| **Studio (loft a +3,00)** | **5,55 × 4,87** | **27,03 m²** | 27,00 m² |
+
+Patii: camera 1 18,52 m² · stenditoio 18,71 m² · patio privato con la vasca 59,80 m² · striscia a ovest 10,39 m² · camera 2 19,56 m² · garage 19,76 m² · ingresso 46,63 m².
+
+### I controlli
+
+- **Pieno a terra** (casa con i muri + portico coperto): la sagoma è un rettangolo 15,83 × 7,57 (da x 0 a 15,83, da y 5,08 a 12,65) = 119,83 m², meno l'angolo libero sopra il soggiorno, dove non c'è la cucina: (15,83 − 10,28) × (7,18 − 5,08) = 5,55 × 2,10 = 11,66 m². **Pieno = 119,83 − 11,66 = 108,18 m²** (portico compreso, 8,36 m²).
+- **Vuoto = 324 − 108,18 = 215,82 m²**. L'obiettivo del prof è 216 m² (due terzi): manca 0,18 m², quindi torna. Controllo al contrario: patii 193,38 + muretti 5,34 + muri di cinta attorno ai patii 17,10 = 215,82 m².
+- **Studio**: 5,55 × 4,87 = **27,03 m² netti** (più il pianerottolo d'arrivo 0,90 × 1,00, che fa parte del pavimento del loft).
+- **Altezze**: terreno e pavimento ±0,00 · muretti 2,00 · recinto 3,50 · stanze basse alte 2,80 (soffitto +2,80, solaio 0,20) · tetto del blocco basso +3,50 (solaio, isolante e parapetto) · pavimento dello studio +3,00 · soffitto di studio e soggiorno +6,00 · tetto piano +6,20 · niente falde.
+- **Scala**: 3,00 ÷ 17 = **17 alzate da 17,6 cm**, pedata 28; controllo 2 × 17,6 + 28 = 63,3 cm (va bene: 62-64). Prima rampa 9 alzate e 8 pedate (8 × 0,28 = 2,24 m), pianerottolo intermedio 2,00 × 1,00 a **+1,59** (9 × 17,6), seconda rampa 8 alzate e 7 pedate (1,96 m), arrivo a +3,00. Rampe larghe 0,90 con 0,20 tra le due; ingombro 2,00 × 3,24 più il pianerottolo d'arrivo.
+
+### Porte e finestre
+
+Porte interne 0,80 × 2,10; aperture verso fuori alte 2,00 (come le vetrate 2 × 2 di Campo Baeza); finestre con davanzale 1,00.
+
+- **Soggiorno → patio privato (sud)**: vetrata fissa 2,00 × 2,00 e vetrata scorrevole 2,00 × 2,00 (è la portafinestra), a 0,50 dal muro della cucina e 0,50 tra loro.
+- **Soggiorno → ingresso (nord)**: porta d'ingresso 1,00 × 2,00 a 2,95 dal muro sotto lo studio, poi due vetrate fisse 2,00 × 2,00 allineate a quelle a sud (si vede da un patio all'altro).
+- **Soggiorno → ovest**: vetrata fissa 2,00 × 2,00 al centro del muro.
+- **Cucina**: apertura senza porta verso il pranzo 2,00 × 2,40, al centro della cucina; portafinestra 0,80 × 2,00 sullo stenditoio; finestra 1,00 × 1,20 (davanzale 1,00) sul patio privato.
+- **Bagno**: finestra alta 1,00 × 0,60 (davanzale 1,60) sullo stenditoio; porta sul disimpegno.
+- **Camera 1**: portafinestra a due ante 1,20 × 2,00 sul suo patio; porta sul disimpegno.
+- **Camera 2**: portafinestra a due ante 1,20 × 2,00 sul portico; porta sul disimpegno.
+- **Wc**: finestra alta 0,60 × 0,60 (davanzale 1,60) sul portico; porta sul disimpegno.
+- **Disimpegno → soggiorno**: passaggio senza porta largo 0,82 e alto 2,80 (sotto il solaio dello studio), accanto all'arrivo della scala.
+- **Studio**: due finestre 2,00 × 1,50 con davanzale a +4,00, una a sud (sopra il tetto del blocco basso) e una a nord.
+- **Recinto**: cancello del garage a due ante largo 2,80 al centro del garage; porta pedonale larga 1,00 sul muro nord del patio d'ingresso (da 14,20 a 15,20). La porta che avevi messo sul muro destro (ovest) è stata tolta.
+
+### Da decidere o da chiedere al prof
+
+> [!question] Punti aperti
+> - **La striscia a ovest** (1,90 × 5,47, tra il soggiorno e il recinto) è aperta: collega il patio privato con il patio d'ingresso, quindi chi entra dalla porta pedonale può arrivare fino alla vasca. Si può chiudere con un muretto o un cancelletto, oppure lasciare così se ti piace il passaggio.
+> - **Il muro di cinta a est** fa anche da muro dello studio: lì sale da 3,50 a 6,20 per 5,47 m. Chiedere se va bene, o se lo studio deve staccarsi dal recinto (ma perderebbe superficie).
+> - **Altezza**: il prof ha detto corpo principale alto 4,50; con la doppia altezza e lo studio sopra si arriva a +6,20. Chiedere se va bene.
+> - **Porta e cancello del recinto**: stanno sullo stesso muro della casa originale (quello in basso, il muro dell'ingresso di Campo Baeza), solo spostati lungo il muro: il cancello nel tratto del garage, la porta pedonale nel patio d'ingresso. A lezione il prof non ha detto che devono restare fermi.
+> - **Stenditoio**: con la sola finestra della cucina non ci si arrivava, per questo dalla cucina c'è una portafinestra.
+> - **Patio privato**: la terza apertura (la portafinestra in più) non ci sta, perché il muro libero è lungo solo 5,25 m; una delle due vetrate è scorrevole e fa da portafinestra.
+> - **Scala**: il pianerottolo a metà è a +1,59 (non +1,50) e quello d'arrivo è tra 8,39 e 9,39, perché la seconda rampa ha 7 pedate (1,96 m) e non 8.
+> - **Wc e disimpegno** sono stretti (0,93; il wc fa 1,38 m², sotto il minimo di 1,5): per allargarli bisognerebbe stringere le camere.
+> - **Garage**: comunica con la casa solo passando dal portico (portafinestra della camera 2).
+> - **Plastico 1:50**: la sezione A-A passa per la scala ma non taglia lo studio (lo vede dietro); se il prof vuole lo studio tagliato, la B-B lo taglia insieme alle stanze sotto.
+
+I disegni sono generati dallo script `.claude/scripts/disegni/composizione-gaspar-nadia.py`, che controlla pieno, vuoto, studio, numero di alzate e che le catene di quote facciano 18,00.
 
 ## Collegamenti
 
