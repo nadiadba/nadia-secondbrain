@@ -260,27 +260,27 @@ Questa è la casa che hai scelto tu, ridisegnata con tutte le misure. La casa st
 
 ### Pianta del piano terra
 
-![[gaspar-nadia-v3-1-pianta-piano-terra.svg|1000]]
+![[gaspar-nadia-v4-1-pianta-piano-terra.svg|1000]]
 
 ### Pianta del livello +3,00 (lo studio)
 
-![[gaspar-nadia-v3-2-pianta-studio.svg|1000]]
+![[gaspar-nadia-v4-2-pianta-studio.svg|1000]]
 
 ### Sezione A-A (per il plastico 1:50)
 
-![[gaspar-nadia-v3-3-sezione-AA.svg|1000]]
+![[gaspar-nadia-v4-3-sezione-AA.svg|1000]]
 
 La sezione A-A taglia la seconda rampa, i due pianerottoli, il bagno e il cancello del garage, e guarda verso lo studio. Si vede come dal soggiorno si sale allo studio: pianerottolo a metà a +1,59, arrivo a +3,00, e il loft affacciato sulla doppia altezza dietro il parapetto in vetro.
 
 ### Sezione B-B
 
-![[gaspar-nadia-v3-4-sezione-BB.svg|1000]]
+![[gaspar-nadia-v4-4-sezione-BB.svg|1000]]
 
 La sezione B-B taglia lo studio e le stanze sotto (camera 2 e wc), le due rampe e il soggiorno. È quella che mostra meglio lo studio «appoggiato» sulla casa bassa e aperto sul soggiorno alto.
 
 ### Vista 3D
 
-![[gaspar-nadia-v3-5-vista-3d.svg|1000]]
+![[gaspar-nadia-v4-5-vista-3d.svg|1000]]
 
 ### Come sono stati ricavati i muri
 
@@ -306,7 +306,7 @@ Con i passaggi e la striscia a ovest si può fare tutto il giro della casa senza
 
 ### I limoni
 
-Come nella casa originale ci sono tre limoni (fossa quadrata 0,60, chioma di circa 2,10 di diametro, alti circa 2,50). Uno è nel **patio privato**, nell'angolo tra il muretto M3 e la cucina: sta sull'asse della finestra della cucina (x 9,27, a 0,72 dal muretto) e alla stessa quota del centro della vasca (2,78 dal recinto sud, 2,03 dalla casa), così non tocca né il passaggio da 0,80 né la finestra. Gli altri due sono nel **patio d'ingresso**, a 2,70 dalla casa (come nell'originale), sui fili esterni delle due vetrate nord (x 10,78 e 15,28): sono simmetrici rispetto al pilastro tra le vetrate, e il percorso dalla porta pedonale alla porta di casa passa in mezzo, libero.
+Come nella casa originale ci sono tre limoni (fossa quadrata 0,60, chioma di circa 2,10 di diametro, alti circa 2,50). Uno è nel **patio privato**, vicino all'angolo della cucina: sta sul filo esterno del muro della cucina (x 10,28, a 1,73 dal muretto M3) e alla stessa quota del centro della vasca (2,78 dal recinto sud, 2,03 dalla casa). La chioma resta staccata di 0,68 dal muretto e di 1,20 dalla vasca, e non arriva né al passaggio da 0,80 né alla finestra della cucina né alle vetrate del soggiorno. Gli altri due sono nel **patio d'ingresso**, a 2,70 dalla casa (come nell'originale), sui fili esterni delle due vetrate nord (x 10,78 e 15,28): sono simmetrici rispetto al pilastro tra le vetrate, e il percorso dalla porta pedonale alla porta di casa passa in mezzo, libero.
 
 ### Gli ambienti
 

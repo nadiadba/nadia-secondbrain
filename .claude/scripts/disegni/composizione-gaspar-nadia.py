@@ -23,7 +23,8 @@ BASE = "/Users/nadia/Documents/GitHub/nadia-secondbrain/anno-1/semestre-1/compos
 OUT = BASE + "img/"
 SCR = "/private/tmp/claude-501/-Users-nadia-Documents-GitHub-nadia-secondbrain/f069a493-3b2f-415b-97ce-144b7709d29f/scratchpad/nadia/"
 # Obsidian non ricarica un SVG rifatto con lo stesso nome: a ogni modifica alzare VER e aggiornare la nota
-VER = "v3"
+VER = "v4"
+# v4 (3/12) = limone del patio privato spostato sul filo esterno della cucina (chioma staccata da M3)
 # v3 (3/12) = aggiunti i tre limoni (uno nel patio privato, due nel patio d'ingresso)
 # v1 = muretti fino alla casa e al recinto; v2 (3/12, richiesta di Nadia) = muretti accorciati con passaggi da 0,80
 PRE = "gaspar-nadia-%s-" % VER
@@ -99,7 +100,7 @@ MURETTI = {"M1": (4.12, TP, 4.39, Y_SUD[0] - PASS), "M3": (8.28, TP, 8.55, Y_SUD
            "M2": (8.28, Y_MN[1], 8.55, L - TP - PASS)}                                            # dalla casa
 # limoni come nella casa originale: fossa quadrata 0,60, chioma di raggio 1,05, alti circa 2,50
 FOSSA, R_CHIOMA, H_ALBERO = 0.60, 1.05, 2.50
-ALBERI = [(9.27, 3.05),      # patio privato: sull'asse della finestra della cucina, alla quota del centro della vasca
+ALBERI = [(10.28, 3.05),     # patio privato: sul filo esterno del muro della cucina, alla quota del centro della vasca
           (10.78, 15.35),    # patio d'ingresso: sui fili esterni delle due vetrate nord, a 2,70 dalla casa (come l'originale)
           (15.28, 15.35)]
 PASSAGGI = [(4.12, Y_SUD[0] - PASS, 4.39, Y_SUD[0]), (8.28, Y_SUD[0] - PASS, 8.55, Y_SUD[0]),
@@ -494,9 +495,9 @@ def disegna_pianta(f, stampa=False):
         f.text(cx, cy - R_CHIOMA - 0.08, "limone", sz * 0.8, col=VERDE, italic=True, halo=True)
     # quote dei limoni
     a1 = ALBERI[0]
-    f.quota(8.55, a1[0], 1.6, "0,72", size=sz * 0.8, ext=(1.7, a1[1]))
-    f.catena([TP, a1[1], Y_SUD[0]], ["2,78", "2,03"], 10.6, vert=True, size=sz * 0.8, side=1, ext=(a1[0], 10.7))
-    f.text(a1[0], a1[1] + 0.6, "asse finestra cucina", sz * 0.62, col=VERDE, halo=True)
+    f.quota(8.55, a1[0], 1.6, "1,73", size=sz * 0.8, ext=(1.7, Y_SUD[0]))
+    f.catena([TP, a1[1], Y_SUD[0]], ["2,78", "2,03"], 11.65, vert=True, size=sz * 0.8, side=1, ext=(a1[0], 11.75))
+    f.text(a1[0], a1[1] + 0.6, "sul filo della cucina", sz * 0.62, col=VERDE, halo=True)
     a2, a3 = ALBERI[1], ALBERI[2]
     f.catena([8.55, a2[0], a3[0], L - TP], ["2,23", "4,50", "2,45"], 17.05, size=sz * 0.8, ext=(a2[1], 17.15))
     f.catena([Y_MN[1], a2[1], L - TP], ["2,70", "2,38"], 17.0, vert=True, size=sz * 0.8, side=1, ext=(a3[0], 17.1))
