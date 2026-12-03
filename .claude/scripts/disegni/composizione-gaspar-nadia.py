@@ -23,7 +23,8 @@ BASE = "/Users/nadia/Documents/GitHub/nadia-secondbrain/anno-1/semestre-1/compos
 OUT = BASE + "img/"
 SCR = "/private/tmp/claude-501/-Users-nadia-Documents-GitHub-nadia-secondbrain/f069a493-3b2f-415b-97ce-144b7709d29f/scratchpad/nadia/"
 # Obsidian non ricarica un SVG rifatto con lo stesso nome: a ogni modifica alzare VER e aggiornare la nota
-VER = "v1"
+VER = "v2"
+# v1 = muretti fino alla casa e al recinto; v2 (3/12, richiesta di Nadia) = muretti accorciati con passaggi da 0,80
 PRE = "gaspar-nadia-%s-" % VER
 
 NERO, BLU, ROSSO, GRIGIO, VERDE = "#1f1f1f", "#1f5fae", "#c62828", "#8a8a8a", "#2e7d32"
@@ -91,8 +92,12 @@ Y_ARR = (Y_R2[0] - 1.00, Y_R2[0])                       # pianerottolo d'arrivo 
 X_TRAVE = (7.33, 7.43)                   # trave d'acciaio sotto la prima rampa
 
 VASCA = (12.53, 2.45, 15.53, 3.65)
-MURETTI = {"M1": (4.12, TP, 4.39, Y_SUD[0]), "M3": (8.28, TP, 8.55, Y_SUD[0]),
-           "M4": (4.12, Y_MN[1], 4.39, L - TP), "M2": (8.28, Y_MN[1], 8.55, L - TP)}
+PASS = 0.80                               # passaggio tra la testa del muretto e la casa o il recinto
+MURETTI = {"M1": (4.12, TP, 4.39, Y_SUD[0] - PASS), "M3": (8.28, TP, 8.55, Y_SUD[0] - PASS),     # dal recinto sud
+           "M4": (4.12, Y_MN[1] + PASS, 4.39, L - TP),                                            # dal recinto nord
+           "M2": (8.28, Y_MN[1], 8.55, L - TP - PASS)}                                            # dalla casa
+PASSAGGI = [(4.12, Y_SUD[0] - PASS, 4.39, Y_SUD[0]), (8.28, Y_SUD[0] - PASS, 8.55, Y_SUD[0]),
+            (4.12, Y_MN[1], 4.39, Y_MN[1] + PASS), (8.28, L - TP - PASS, 8.55, L - TP)]
 
 # sagoma della casa (pieno a terra: casa con i muri + portico coperto)
 SAGOMA = [(0, Y_SUD[0]), (X_CW[1], Y_SUD[0]), (X_CW[1], Y_MS[0]), (X_EST[1], Y_MS[0]),
@@ -176,9 +181,10 @@ def conti():
     muretti = sum(ra(m) for m in MURETTI.values())
     cinta = L * L - (L - 2 * TP) ** 2
     cinta_nel_pieno = TP * (Y_MN[1] - Y_SUD[0])
-    somma = sum(ap.values()) + muretti + cinta - cinta_nel_pieno
+    passaggi = sum(ra(q) for q in PASSAGGI)
+    somma = sum(ap.values()) + passaggi + muretti + cinta - cinta_nel_pieno
     return dict(pieno=pieno, vuoto=vuoto, patii=ap, muretti=muretti, cinta=cinta, cinta_pieno=cinta_nel_pieno,
-                somma=somma, studio=ra(LOFT), portico=ra(PORTICO))
+                somma=somma, passaggi=passaggi, studio=ra(LOFT), portico=ra(PORTICO))
 
 
 # ---------------------------------------------------------------------------------------------
@@ -530,8 +536,17 @@ def disegna_pianta(f, stampa=False):
     stanza(13.1, 15.75, "Patio d'ingresso", "9,18 × 5,08", "46,63 m²", s=0.24)
     # muretti
     for nome, (a, b, c, d) in MURETTI.items():
-        cy = (b + d) / 2 + (0.6 if b < 9 else -0.4)
-        f.text((a + c) / 2 + 0.06, cy, "%s muretto h 2,00" % nome, 0.14, rot=-90, col="white")
+        f.text((a + c) / 2 + 0.06, (b + d) / 2, "%s muretto %s × 0,27 h 2,00" % (nome, num(d - b)), 0.13, rot=-90, col="white")
+    for (a, b, c, d) in PASSAGGI:
+        if b == Y_MN[1]:      # M4: la scritta va nel patio, accanto
+            f.text(3.95, b + 0.5, "passaggio 0,80 →", 0.12, col=ROSSO, halo=True, anchor="end")
+        else:
+            f.text((a + c) / 2 + 0.05, (b + d) / 2, "pass. 0,80", 0.11, rot=-90, col=ROSSO, halo=True)
+    # lunghezze dei muretti (nei patii)
+    f.quota(TP, MURETTI["M1"][3], 3.9, "muretto 4,01", vert=True, size=0.15)
+    f.quota(TP, MURETTI["M3"][3], 8.0, "muretto 4,01", vert=True, size=0.15)
+    f.quota(MURETTI["M4"][1], L - TP, 3.9, "muretto " + num(L - TP - MURETTI["M4"][1]), vert=True, size=0.15)
+    f.quota(Y_MN[1], MURETTI["M2"][3], 8.0, "muretto " + num(MURETTI["M2"][3] - Y_MN[1]), vert=True, size=0.15)
     f.text(4.255, 12.12, "pilastro", 0.11, col="#555", halo=True)
     f.text(4.255, 12.28, "0,27×0,30", 0.10, col="#555", halo=True)
     # quote di livello
@@ -552,9 +567,11 @@ def disegna_pianta(f, stampa=False):
     f.catena(xs, labs, -1.15, size=sz * 0.92, offs=[-0.15, 0, 0, 0, 0, 0, 0, 0, 0, 0.05, 0.05])
     f.quota(0, L, -1.7, "18,00", size=sz * 1.1, ext=(-1.8, -1.25))
     # a sinistra
-    ys = [0, TP, Y_SUD[0], Y_SUD[1], Y_CAM1[1], Y_T3[1], Y_CAM2[1], Y_MP[1], Y_MN[1], L - TP, L]
-    labs = ["0,27", "4,81", "0,30", "2,82", "0,12", "2,45", "0,30", "1,58", "5,08", "0,27"]
-    f.catena(ys, labs, -0.6, vert=True, size=sz, ext=(-0.7, -0.1), offs=[-0.12, 0, -0.06, 0, 0.03, 0, -0.05, 0, 0, 0.12])
+    ys = [0, TP, Y_SUD[0] - PASS, Y_SUD[0], Y_SUD[1], Y_CAM1[1], Y_T3[1], Y_CAM2[1], Y_MP[1], Y_MN[1], Y_MN[1] + PASS,
+          L - TP - PASS, L - TP, L]
+    labs = ["0,27", "4,01", "0,80", "0,30", "2,82", "0,12", "2,45", "0,30", "1,58", "0,80", "3,48", "0,80", "0,27"]
+    f.catena(ys, labs, -0.6, vert=True, size=sz, ext=(-0.7, -0.1),
+             offs=[-0.12, 0, 0, -0.06, 0, 0.03, 0, -0.05, 0, 0, 0, 0, 0.12])
     ys = [0, Y_SUD[0], Y_MS[0], Y_MS[1], Y_SOG[1], Y_MN[1], L]
     f.catena(ys, ["5,08", "2,10", "0,30", "4,87", "0,30", "5,35"], -1.15, vert=True, size=sz * 0.92,
              offs=[0, 0, -0.06, 0, 0.06, 0])
@@ -804,10 +821,13 @@ def fig_sezione_A():
     # fondo: muro di cinta a est (x 0,27) visto, alto 3,50, e sopra il loft il muro del loft fino a 6,20
     f.rect(U(L - TP), Z(H_CINTA), U(TP), Z(0), fill="#f7f7f7", col=GRIGIO, sw=0.01)
     # muretti M4 (garage) e M1 (stenditoio) visti
-    f.rect(U(L - TP), Z(H_MURETTO), U(Y_MN[1]), Z(0), fill="#e2e2e2", col=GRIGIO, sw=0.012)
-    f.rect(U(Y_SUD[0]), Z(H_MURETTO), U(TP), Z(0), fill="#e2e2e2", col=GRIGIO, sw=0.012)
-    f.text((U(L - TP) + U(Y_MN[1])) / 2, Z(1.0), "muretto M4 h 2,00 (visto)", 0.17, col="#555")
-    f.text((U(Y_SUD[0]) + U(TP)) / 2, Z(1.0), "muretto M1 h 2,00 (visto)", 0.17, col="#555")
+    m4, m1 = MURETTI["M4"], MURETTI["M1"]
+    f.rect(U(m4[3]), Z(H_MURETTO), U(m4[1]), Z(0), fill="#e2e2e2", col=GRIGIO, sw=0.012)
+    f.rect(U(m1[3]), Z(H_MURETTO), U(m1[1]), Z(0), fill="#e2e2e2", col=GRIGIO, sw=0.012)
+    f.text((U(m4[3]) + U(m4[1])) / 2 + 0.3, Z(1.0), "muretto M4 h 2,00 (visto)", 0.16, col="#555")
+    f.text((U(m1[3]) + U(m1[1])) / 2 + 0.3, Z(1.0), "muretto M1 h 2,00 (visto)", 0.16, col="#555")
+    f.text(U(m4[1]) + 0.62, Z(0.3), "pass. 0,80", 0.12, col=ROSSO, rot=-90)
+    f.text((U(m1[1]) + U(Y_SUD[0])) / 2, Z(0.3), "pass. 0,80", 0.12, col=ROSSO, rot=-90)
     # dentro il soggiorno: muro 0,27 sotto il loft (faccia a x 5,83) con il passaggio
     f.rect(U(Y_SOG[1]), Z(H_INT), U(Y_SOG[0]), Z(0), fill="#f1f1f1", col=GRIGIO, sw=0.01)
     f.rect(U(8.30), Z(H_INT), U(Y_SOG[0]), Z(0), fill="#cfcfcf", col=GRIGIO, sw=0.01)
@@ -857,7 +877,7 @@ def fig_sezione_A():
     qv(-0.5, H_AP, H_CINTA, "1,50", side=-1)
     qv(-1.1, 0, H_CINTA, "3,50 recinto", side=-1)
     qv(0.9, 0, H_MURETTO, "2,00 muretto", side=1)
-    qv(13.5, 0, H_MURETTO, "2,00 muretto", side=1)
+    qv(14.0, 0, H_MURETTO, "2,00 muretto", side=1)
     qv(4.9, 0, H_INT, "2,80")
     qv(4.9, H_INT, Z_LOFT, "0,20", size=0.13)
     qv(4.9, Z_LOFT, Z_SOFF, "3,00 studio")
@@ -1037,7 +1057,7 @@ def scena(spaccato):
     for m in MURETTI.values():
         bx(m[0], m[1], 0, m[2], m[3], H_MURETTO, tint=mur, vicino="no-cut" if spaccato else "muretto")
     # blocco basso (camera 1, bagno, cucina) con il suo tetto a +3,50
-    bx(0, Y_SUD[0], 0, X_CW[1], Y_MS[0], H_BASSO, vicino="no-cut-top")
+    bx(0, Y_SUD[0], 0, X_CW[1], Y_MS[0], H_BASSO, vicino="no-cut" if spaccato else "no-cut-top")
     if not spaccato:
         bx(0, Y_MS[0], 0, X_EST[1], Y_MP[1], Z_TETTO)
         bx(X_M27[0], Y_MP[1], 0, X_EST[1], Y_MN[1], Z_TETTO)
@@ -1223,7 +1243,7 @@ def pdf_1_100():
     for i in range(6):
         S.text(bx + i * 10, by + 6.5, "%d" % i, 2.6)
     S.text(bx + 55, by + 2.5, "5 m (= 5 cm sul foglio: controlla col righello)", 2.6, anchor="start")
-    S.text(bx, 274, "Muri neri tagliati a 1,20 · grigi = muretti h 2,00 · fondo beige = pieno a terra (casa + portico) 108,18 m² · vuoto 215,82 m²",
+    S.text(bx, 274, "Muri neri tagliati a 1,20 · grigi = muretti h 2,00 con passaggi da 0,80 · fondo beige = pieno a terra (casa + portico) 108,18 m² · vuoto 215,82 m²",
            2.3, anchor="start")
     S.text(bx, 278.5, "Scala: intera sotto il taglio, tratteggiata sopra; 17 alzate da 17,6 cm · rosso = tracce delle sezioni A-A e B-B",
            2.3, anchor="start")
