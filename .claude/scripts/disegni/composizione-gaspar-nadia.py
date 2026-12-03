@@ -23,7 +23,8 @@ BASE = "/Users/nadia/Documents/GitHub/nadia-secondbrain/anno-1/semestre-1/compos
 OUT = BASE + "img/"
 SCR = "/private/tmp/claude-501/-Users-nadia-Documents-GitHub-nadia-secondbrain/f069a493-3b2f-415b-97ce-144b7709d29f/scratchpad/nadia/"
 # Obsidian non ricarica un SVG rifatto con lo stesso nome: a ogni modifica alzare VER e aggiornare la nota
-VER = "v2"
+VER = "v3"
+# v3 (3/12) = aggiunti i tre limoni (uno nel patio privato, due nel patio d'ingresso)
 # v1 = muretti fino alla casa e al recinto; v2 (3/12, richiesta di Nadia) = muretti accorciati con passaggi da 0,80
 PRE = "gaspar-nadia-%s-" % VER
 
@@ -96,6 +97,11 @@ PASS = 0.80                               # passaggio tra la testa del muretto e
 MURETTI = {"M1": (4.12, TP, 4.39, Y_SUD[0] - PASS), "M3": (8.28, TP, 8.55, Y_SUD[0] - PASS),     # dal recinto sud
            "M4": (4.12, Y_MN[1] + PASS, 4.39, L - TP),                                            # dal recinto nord
            "M2": (8.28, Y_MN[1], 8.55, L - TP - PASS)}                                            # dalla casa
+# limoni come nella casa originale: fossa quadrata 0,60, chioma di raggio 1,05, alti circa 2,50
+FOSSA, R_CHIOMA, H_ALBERO = 0.60, 1.05, 2.50
+ALBERI = [(9.27, 3.05),      # patio privato: sull'asse della finestra della cucina, alla quota del centro della vasca
+          (10.78, 15.35),    # patio d'ingresso: sui fili esterni delle due vetrate nord, a 2,70 dalla casa (come l'originale)
+          (15.28, 15.35)]
 PASSAGGI = [(4.12, Y_SUD[0] - PASS, 4.39, Y_SUD[0]), (8.28, Y_SUD[0] - PASS, 8.55, Y_SUD[0]),
             (4.12, Y_MN[1], 4.39, Y_MN[1] + PASS), (8.28, L - TP - PASS, 8.55, L - TP)]
 
@@ -479,6 +485,21 @@ def disegna_pianta(f, stampa=False):
     f.line((X_M27[0] + X_M27[1]) / 2, 7.48, (X_M27[0] + X_M27[1]) / 2, 8.30, w=0.012, dash=(0.08, 0.05))
     # scala
     disegna_scala_terra(f, sz)
+    # limoni
+    for (cx, cy) in ALBERI:
+        f.rect(cx - FOSSA / 2, cy - FOSSA / 2, cx + FOSSA / 2, cy + FOSSA / 2, fill="#efe6d6", col=BLU, sw=0.015)
+        f.s.add('<circle cx="%.2f" cy="%.2f" r="%.2f" fill="none" stroke="%s" stroke-width="%.3f" stroke-dasharray="%.2f %.2f"/>'
+                % (f.X(cx), f.Y(cy), R_CHIOMA * k, VERDE, 0.014 * k, 0.06 * k, 0.05 * k))
+        f.s.add('<circle cx="%.2f" cy="%.2f" r="%.2f" fill="%s"/>' % (f.X(cx), f.Y(cy), 0.06 * k, VERDE))
+        f.text(cx, cy - R_CHIOMA - 0.08, "limone", sz * 0.8, col=VERDE, italic=True, halo=True)
+    # quote dei limoni
+    a1 = ALBERI[0]
+    f.quota(8.55, a1[0], 1.6, "0,72", size=sz * 0.8, ext=(1.7, a1[1]))
+    f.catena([TP, a1[1], Y_SUD[0]], ["2,78", "2,03"], 10.6, vert=True, size=sz * 0.8, side=1, ext=(a1[0], 10.7))
+    f.text(a1[0], a1[1] + 0.6, "asse finestra cucina", sz * 0.62, col=VERDE, halo=True)
+    a2, a3 = ALBERI[1], ALBERI[2]
+    f.catena([8.55, a2[0], a3[0], L - TP], ["2,23", "4,50", "2,45"], 17.05, size=sz * 0.8, ext=(a2[1], 17.15))
+    f.catena([Y_MN[1], a2[1], L - TP], ["2,70", "2,38"], 17.0, vert=True, size=sz * 0.8, side=1, ext=(a3[0], 17.1))
     # bordo del loft sopra (tratteggio) e trave del portico
     f.line(TP, Y_MN[0], X_M27[0], Y_MN[0], w=0.012, dash=(0.15, 0.06))
     f.line(TP, Y_MN[1], X_M27[0], Y_MN[1], w=0.012, dash=(0.15, 0.06))
@@ -533,7 +554,7 @@ def disegna_pianta(f, stampa=False):
     f.text(17.22, 9.9, "da decidere", 0.15, rot=-90, col=ROSSO, halo=True)
     stanza(2.2, 15.6, "Patio camera 2", "3,85 × 5,08", "19,56 m²", s=0.2)
     stanza(6.33, 15.9, "Garage", "a cielo aperto", "3,89 × 5,08 = 19,76 m²", s=0.2)
-    stanza(13.1, 15.75, "Patio d'ingresso", "9,18 × 5,08", "46,63 m²", s=0.24)
+    stanza(13.03, 14.6, "Patio d'ingresso", "9,18 × 5,08", "46,63 m²", s=0.22)
     # muretti
     for nome, (a, b, c, d) in MURETTI.items():
         f.text((a + c) / 2 + 0.06, (b + d) / 2, "%s muretto %s × 0,27 h 2,00" % (nome, num(d - b)), 0.13, rot=-90, col="white")
@@ -553,7 +574,7 @@ def disegna_pianta(f, stampa=False):
     f.livello(10.0, 8.6, "±0,00")
     f.livello(13.4, 4.4, "±0,00 terreno")
     f.livello(2.71, 7.55, "±0,00")
-    f.livello(10.6, 14.5, "±0,00")
+    f.livello(12.6, 16.6, "±0,00")
     f.livello(6.70, 11.75, "+%s" % num(Z_PIAN), size=0.14)
 
     # ---- QUOTE ESTERNE
@@ -685,6 +706,10 @@ def fig_pianta_loft():
     vx1, vy1, vx2, vy2 = VASCA
     f.rect(vx1, vy1, vx2, vy2, fill="#e6f2fa", col="#7fb0d6", sw=0.015)
     f.text((vx1 + vx2) / 2, (vy1 + vy2) / 2 + 0.07, "vasca", sz * 0.9, col=BLU, italic=True)
+    for (cx, cy) in ALBERI:      # limoni visti dall'alto
+        f.s.add('<circle cx="%.2f" cy="%.2f" r="%.2f" fill="#dcebd3" stroke="%s" stroke-width="%.3f"/>'
+                % (f.X(cx), f.Y(cy), R_CHIOMA * k, "#7fae6c", 0.012 * k))
+        f.text(cx, cy + 0.07, "limone", 0.16, col=VERDE, italic=True)
     # copertura piana del blocco basso a +3,50
     f.rect(0, Y_SUD[0], X_CW[1], Y_MS[0], fill="#e4e4e4", col=NERO, sw=0.015)
     for i in range(1, 60):
@@ -1056,6 +1081,11 @@ def scena(spaccato):
         bx(0, Y_MN[1], 0, TP, L - TP, H_CINTA, op=0.22, vicino="t")
     for m in MURETTI.values():
         bx(m[0], m[1], 0, m[2], m[3], H_MURETTO, tint=mur, vicino="no-cut" if spaccato else "muretto")
+    tronco = {"top": "#6b4f2a", "l": "#7a5a31", "r": "#5c4224"}
+    for (cx, cy) in ALBERI:      # limoni: tronco e chioma (due dischi)
+        bx(cx - 0.08, cy - 0.08, 0, cx + 0.08, cy + 0.08, 1.4, tint=tronco, vicino="no-cut")
+        for (zc, rc, col) in ((1.6, 0.95, "#8dbb78"), (2.1, R_CHIOMA, "#7fb36a"), (2.5, 0.6, "#94c47f")):
+            V.append(([(cx + rc * math.cos(t * math.pi / 8), cy + rc * math.sin(t * math.pi / 8), zc) for t in range(16)], col, 0.92))
     # blocco basso (camera 1, bagno, cucina) con il suo tetto a +3,50
     bx(0, Y_SUD[0], 0, X_CW[1], Y_MS[0], H_BASSO, vicino="no-cut" if spaccato else "no-cut-top")
     if not spaccato:
@@ -1158,6 +1188,8 @@ def disegna_3d(S, ox, oy, k, A_deg, EL_deg, spaccato):
         cz = sum(p[2] for p in pts) / len(pts)
         if op in (0.951, 0.9, 1):      # vetri e porte sulle facciate: sopra la loro parete
             facce.append((max(depth(*q) for q in pts) + 0.05, pts, col, op))
+        elif op == 0.92:               # chiome dei limoni
+            facce.append((depth(cx, cy, cz), pts, col, op))
         else:                          # parapetti in vetro dentro la casa
             facce.append((depth(cx, cy, cz) + 0.35, pts, col, op))
     facce.sort(key=lambda t: t[0])
@@ -1200,7 +1232,7 @@ def fig_3d():
     S.text(30, 40, "1. I volumi visti da sud-est (dall'angolo in alto a sinistra della pianta): patii a sud davanti", 18, anchor="start", weight="bold")
     etich(T, 10.0, 9.8, Z_TETTO + 0.1, "soggiorno + studio, tetto +6,20", dy=-10)
     etich(T, 5.0, 6.1, H_BASSO + 0.1, "camera 1, bagno, cucina (+3,50)", dy=-4)
-    etich(T, 12.6, 2.0, 0.2, "patio privato con la vasca")
+    etich(T, 14.6, 1.2, 0.2, "patio privato con la vasca")
     etich(T, 6.33, 2.6, 0.2, "stenditoio")
     etich(T, 2.2, 2.6, 0.2, "patio cam. 1", size=12)
     # 2) spaccato da nord-est
