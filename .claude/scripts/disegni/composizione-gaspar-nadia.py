@@ -23,7 +23,8 @@ BASE = "/Users/nadia/Documents/GitHub/nadia-secondbrain/anno-1/semestre-1/compos
 OUT = BASE + "img/"
 SCR = "/private/tmp/claude-501/-Users-nadia-Documents-GitHub-nadia-secondbrain/f069a493-3b2f-415b-97ce-144b7709d29f/scratchpad/nadia/"
 # Obsidian non ricarica un SVG rifatto con lo stesso nome: a ogni modifica alzare VER e aggiornare la nota
-VER = "v4"
+VER = "v5"
+# v5 (4/12) = il tetto del blocco basso diventa un terrazzo a +3,00 con accesso dallo studio
 # v4 (3/12) = limone del patio privato spostato sul filo esterno della cucina (chioma staccata da M3)
 # v3 (3/12) = aggiunti i tre limoni (uno nel patio privato, due nel patio d'ingresso)
 # v1 = muretti fino alla casa e al recinto; v2 (3/12, richiesta di Nadia) = muretti accorciati con passaggi da 0,80
@@ -43,7 +44,11 @@ H_MURETTO = 2.00
 H_INT = 2.80         # altezza interna delle stanze basse e sotto il loft
 SOL = 0.20           # solaio del loft
 Z_LOFT = H_INT + SOL             # 3,00 pavimento del loft
-H_BASSO = 3.50                   # tetto piano del blocco basso (bagno, cucina, camera 1)
+H_BASSO = 3.50                   # muro pieno del blocco basso (bagno, cucina, camera 1), alto come il recinto
+# terrazzo sul blocco basso: pavimento a +3,00 (come lo studio), muro pieno fino a +3,50 e vetro fino a +4,00
+Z_TERR = 3.00
+H_PAR_TERR = 4.00
+TERRAZZO = (0.27, 5.38, 9.98, 7.18)   # netto: dal recinto est al muro della cucina, dal muro sud al muro dello studio
 Z_SOFF = 6.00                    # soffitto di soggiorno e loft
 Z_TETTO = 6.20                   # tetto piano di soggiorno e loft
 H_PARAP = 1.00                   # parapetti in vetro
@@ -151,7 +156,7 @@ AP = [
     (("x",) + Y_T5, 4.695, 5.495, 0, H_PORTA, "p", "porta wc 0,80 × 2,10"),
     (("y",) + X_M27, 7.48, 8.30, 0, H_INT, "varco", "passaggio disimpegno → soggiorno 0,82, alto 2,80 (sotto il loft)"),
     # studio
-    (("x",) + Y_MS, 1.78, 3.78, 4.00, 5.50, "f", "studio → sud (sopra il tetto a +3,50): finestra 2,00 × 1,50, davanzale +4,00"),
+    (("x",) + Y_MS, 1.78, 3.78, 3.00, 5.40, "pft", "studio → terrazzo: portafinestra 2,00 × 2,40 (due ante), da +3,00"),
     (("x",) + Y_MN, 1.78, 3.78, 4.00, 5.50, "f", "studio → nord: finestra 2,00 × 1,50, davanzale +4,00"),
     # recinto
     (("x", L - TP, L), 4.94, 7.74, 0, H_AP, "canc", "cancello del garage 2,80 (due ante)"),
@@ -711,15 +716,29 @@ def fig_pianta_loft():
         f.s.add('<circle cx="%.2f" cy="%.2f" r="%.2f" fill="#dcebd3" stroke="%s" stroke-width="%.3f"/>'
                 % (f.X(cx), f.Y(cy), R_CHIOMA * k, "#7fae6c", 0.012 * k))
         f.text(cx, cy + 0.07, "limone", 0.16, col=VERDE, italic=True)
-    # copertura piana del blocco basso a +3,50
-    f.rect(0, Y_SUD[0], X_CW[1], Y_MS[0], fill="#e4e4e4", col=NERO, sw=0.015)
-    for i in range(1, 60):
-        x = i * 0.35
-        if x - 2.1 < X_CW[1]:
-            x1, x2 = max(0, x - 2.1), min(X_CW[1], x)
-            f.line(x1, Y_MS[0] - (x1 - (x - 2.1)), x2, Y_MS[0] - (x2 - (x - 2.1)), col="#c4c4c4", w=0.008)
-    f.text(5.0, 6.0, "COPERTURA PIANA DEL BLOCCO BASSO +3,50", 0.19, weight="bold", halo=True)
-    f.text(5.0, 6.3, "(camera 1, bagno, cucina: sotto, stanze alte 2,80)", 0.16, halo=True)
+    # terrazzo sul blocco basso a +3,00: pavimento a quadrotti, muri pieni fino a +3,50 (visti) e vetro fino a +4,00
+    tx1, ty1, tx2, ty2 = TERRAZZO
+    f.rect(tx1, ty1, tx2, ty2, fill="#f3ead6")
+    xq = tx1 + 0.6
+    while xq < tx2:
+        f.line(xq, ty1, xq, ty2, col="#e0d3b5", w=0.006)
+        xq += 0.6
+    yq = ty1 + 0.6
+    while yq < ty2:
+        f.line(tx1, yq, tx2, yq, col="#e0d3b5", w=0.006)
+        yq += 0.6
+    for m in [(0, Y_SUD[0], X_CW[1], Y_SUD[1]), (X_CW[0], Y_SUD[1], X_CW[1], Y_MS[0]), (0, Y_SUD[1], TP, Y_MS[0])]:
+        f.rect(*m, fill="#9a9a9a", col=NERO, sw=0.01)
+    gv = dict(col=VETRO, w=0.035)
+    f.line(0.02, (Y_SUD[0] + Y_SUD[1]) / 2, X_CW[1] - 0.15, (Y_SUD[0] + Y_SUD[1]) / 2, **gv)
+    f.line((X_CW[0] + X_CW[1]) / 2, (Y_SUD[0] + Y_SUD[1]) / 2, (X_CW[0] + X_CW[1]) / 2, Y_MS[0], **gv)
+    f.line(TP / 2, (Y_SUD[0] + Y_SUD[1]) / 2, TP / 2, Y_MS[0], **gv)
+    f.text(6.4, 6.05, "TERRAZZO +3,00", 0.22, weight="bold", halo=True)
+    f.text(6.4, 6.35, "9,71 × 1,80 = 17,48 m² · sopra camera 1, bagno e cucina", 0.16, halo=True)
+    f.text(6.4, 6.62, "parapetto: muro pieno fino a +3,50 + vetro fino a +4,00 (h 1,00)", 0.15, col=BLU, halo=True)
+    # portafinestra dello studio: due ante che si aprono verso lo studio
+    f.catena([tx1, tx2], ["9,71"], 5.75, size=0.16)
+    f.catena([ty1, ty2], ["1,80"], 9.6, vert=True, size=0.16, side=-1)
     # muri tagliati a +4,20
     for m in [(0, Y_MS[0], X_EST[1], Y_MS[1]), (0, Y_MN[0], X_EST[1], Y_MN[1]), (0, Y_MS[1], TP, Y_MN[0]),
               (X_EST[0], Y_MS[1], X_EST[1], Y_MN[0])]:
@@ -729,6 +748,8 @@ def fig_pianta_loft():
     # pavimento del loft
     f.rect(*LOFT, fill="#fbf6ea")
     f.rect(R2[0], Y_ARR[0], R2[1], Y_ARR[1], fill="#fbf6ea")
+    porta(f, 1.78, Y_MS[1], 1.00, (0, 1, 1, 0))
+    porta(f, 3.78, Y_MS[1], 1.00, (0, 1, -1, 0))
     # vuoto sul soggiorno
     vx = (X_SOG[0], Y_SOG[0], X_SOG[1], Y_SOG[1])
     f.line(vx[0], vx[1], vx[2], vx[3], col="#9a9a9a", w=0.012, dash=(0.25, 0.12))
@@ -774,11 +795,11 @@ def fig_pianta_loft():
     f.text(11.4, 10.25, "(il soggiorno 9,70 × 4,87 è sotto, a ±0,00)", 0.16, halo=True)
     f.text(3.2, 11.25, "parapetto in vetro h 1,00 lungo il bordo verso il soggiorno", 0.15, col=BLU, halo=True)
     f.text(6.28, 8.2, "arrivo +3,00", 0.13, halo=True)
-    f.livello(2.0, 8.2, "+3,00", size=0.16)
+    f.livello(4.8, 8.25, "+3,00", size=0.16)
     f.livello(6.28, 9.05, "+3,00", size=0.13)
     f.livello(6.95, 12.25, "+%s" % num(Z_PIAN), size=0.13)
     f.livello(10.0, 11.9, "±0,00 (sotto)", size=0.15)
-    f.livello(8.0, 6.95, "+3,50", size=0.15)
+    f.livello(8.6, 5.95, "+3,00", size=0.15)
     # patii (sotto)
     for (x, y, s) in ((2.2, 2.4, "patio camera 1"), (6.33, 2.4, "stenditoio"), (12.6, 1.35, "patio privato"),
                       (2.2, 15.2, "patio camera 2"), (6.33, 15.2, "garage"), (13.1, 15.2, "patio d'ingresso")):
@@ -787,10 +808,10 @@ def fig_pianta_loft():
     # quote
     f.catena([0, TP, 5.82], ["0,27", "5,55"], -0.6, size=sz, ext=(-0.7, -0.1))
     f.quota(TP, 5.82, 11.7, "5,55 (studio netto)", size=0.17, side=1)
-    f.catena([TP, 1.78, 3.78, X_M27[0]], ["1,51", "2,00 finestra", "1,78"], 6.75, size=sz * 0.8, ext=(6.85, Y_MS[0]))
+    f.catena([TP, 1.78, 3.78, X_M27[0]], ["1,51", "2,00 portafinestra", "1,78"], 6.95, size=sz * 0.75, ext=(7.0, Y_MS[0]))
     f.catena([TP, 1.78, 3.78, X_M27[0]], ["1,51", "2,00 finestra", "1,78"], 12.95, size=sz * 0.8, side=1,
              ext=(Y_MN[1], 13.05))
-    f.text(2.9, 13.55, "finestre dello studio: davanzale +4,00, alte 1,50", 0.15, halo=True)
+    f.text(2.9, 13.55, "finestra nord dello studio: davanzale +4,00, alta 1,50 · portafinestra sud 2,00 × 2,40", 0.15, halo=True)
     f.catena([Y_SOG[0], Y_SOG[1]], ["4,87"], -0.6, vert=True, size=sz, ext=(-0.7, -0.1))
     f.catena([Y_SOG[0], Y_ARR[0], Y_ARR[1], Y_R2[1], Y_PIAN[1]],
              ["0,91", "1,00", "1,96", "1,00"], 8.1, vert=True, size=0.15, side=1, ext=(R1[1] + 0.05, 8.2))
@@ -876,8 +897,19 @@ def fig_sezione_A():
     taglio(Y_MS[0], Y_MN[1], Z_SOFF, Z_TETTO)   # tetto piano
     taglio(Y_SUD[0], Y_SUD[1], 0, H_BASSO)      # muro sud del bagno
     taglio(Y_SUD[0], Y_MS[0], H_INT, Z_LOFT)    # solaio del bagno
-    f.rect(U(Y_MS[0]), Z(H_BASSO - 0.15), U(Y_SUD[1]), Z(Z_LOFT), fill="#cfcfcf", col=GRIGIO, sw=0.01)
-    f.text(11.85, Z(3.12), "isolante e parapetto", 0.12, col="#444")
+    # terrazzo: vetro del parapetto (tagliato sul muro sud, visto sul recinto est) e una persona in piedi
+    f.rect(U(Y_MS[0]), Z(H_PAR_TERR), U(Y_SUD[1]), Z(H_BASSO), fill="#d4e8f6", col=VETRO, sw=0.01, extra='fill-opacity="0.6"')
+    f.rect(U((Y_SUD[0] + Y_SUD[1]) / 2) - 0.02, Z(H_PAR_TERR), U((Y_SUD[0] + Y_SUD[1]) / 2) + 0.02, Z(H_BASSO), fill=VETRO)
+    pu, pz = U(6.15), Z_TERR
+    f.s.add('<circle cx="%.2f" cy="%.2f" r="%.2f" fill="none" stroke="%s" stroke-width="%.2f"/>'
+            % (f.X(pu), f.Y(Z(pz + 1.58)), 0.11 * f.k, "#444", 0.02 * f.k))
+    f.line(pu, Z(pz + 1.47), pu, Z(pz + 0.85), col="#444", w=0.025)
+    f.line(pu, Z(pz + 0.85), pu - 0.15, Z(pz), col="#444", w=0.025)
+    f.line(pu, Z(pz + 0.85), pu + 0.15, Z(pz), col="#444", w=0.025)
+    f.line(pu - 0.22, Z(pz + 0.95), pu, Z(pz + 1.35), col="#444", w=0.025)
+    f.line(pu + 0.22, Z(pz + 0.95), pu, Z(pz + 1.35), col="#444", w=0.025)
+    f.text(11.72, Z(4.95), "TERRAZZO +3,00", 0.15, weight="bold", halo=True)
+    f.livello(11.3, Z(Z_TERR), "+3,00", size=0.12)
     # scala: pianerottolo intermedio, seconda rampa (tagliata), pianerottolo d'arrivo
     taglio(Y_PIAN[0], Y_PIAN[1], Z_PIAN - 0.18, Z_PIAN)
     gradini(f, Z, U(Y_PIAN[0]), None, Z_PIAN, N_ALZ - N1 - 1, +1)
@@ -913,11 +945,14 @@ def fig_sezione_A():
     qv(10.95, 0, H_INT, "2,80")
     qv(10.95, H_INT, Z_LOFT, "", size=0.13)
     qv(10.95, Z_LOFT, H_BASSO, "0,50", size=0.13)
+    qv(10.95, H_BASSO, H_PAR_TERR, "0,50", size=0.13)
+    qv(12.45, Z_TERR, Z_TERR + 1.70, "1,70", side=-1, size=0.12)
     # livelli
     f.livello(U(9.2), Z(Z_TETTO), "+6,20", size=0.15)
     f.livello_sotto(U(9.2), Z(Z_SOFF), "+6,00", size=0.15)
     f.livello(U(10.4), Z(Z_LOFT), "+3,00", size=0.15)
-    f.livello(U(6.6), Z(H_BASSO), "+3,50", size=0.15)
+    f.livello(13.05, Z(H_BASSO), "+3,50", size=0.13)
+    f.livello(13.05, Z(H_PAR_TERR), "+4,00 vetro", size=0.13)
     f.livello_sotto(U(6.6), Z(H_INT), "+2,80", size=0.15)
     f.livello(U(15.2), 0 + Z(0), "±0,00", size=0.15)
     f.livello(U(1.2), Z(H_CINTA), "+3,50", size=0.15)
@@ -958,8 +993,10 @@ def fig_sezione_B():
     f.text(5.095, Z(1.0), "porta wc", 0.12, rot=-90)
     # loft: parete sud con la finestra
     f.rect(TP, Z(Z_SOFF), 5.82, Z(Z_LOFT), fill="#fbf6ea", col=GRIGIO, sw=0.01)
-    f.rect(1.78, Z(5.50), 3.78, Z(4.00), fill="#d4e8f6", col=VETRO, sw=0.015)
-    f.text(2.78, Z(4.75), "finestra sud", 0.14)
+    f.rect(1.78, Z(5.40), 3.78, Z(3.00), fill="#d4e8f6", col=VETRO, sw=0.015)
+    f.line(2.78, Z(5.40), 2.78, Z(3.00), col=VETRO, w=0.015)
+    f.text(2.78, Z(4.95), "portafinestra", 0.14)
+    f.text(2.78, Z(4.72), "sul terrazzo", 0.14)
     # soggiorno: parete sud con varco della cucina e vetrate
     f.rect(X_SOG[0], Z(Z_SOFF), X_SOG[1], Z(0), fill="#f7f7f7", col=GRIGIO, sw=0.01)
     f.rect(7.49, Z(2.40), 9.49, Z(0), fill="#dcdcdc", col=GRIGIO, sw=0.012)
@@ -1004,7 +1041,7 @@ def fig_sezione_B():
     # nomi
     f.text(2.71, Z(1.5), "CAMERA 2", 0.2, weight="bold")
     f.text(5.095, Z(2.45), "WC", 0.15, weight="bold")
-    f.text(2.9, Z(3.5), "STUDIO (loft) +3,00", 0.2, weight="bold")
+    f.text(2.9, Z(5.65), "STUDIO (loft) +3,00", 0.2, weight="bold")
     f.text(12.7, Z(4.5), "SOGGIORNO E PRANZO (doppia altezza)", 0.22, weight="bold")
     f.text(16.78, Z(2.7), "striscia", 0.15)
     f.text(16.78, Z(2.45), "libera", 0.15)
@@ -1026,8 +1063,7 @@ def fig_sezione_B():
     qv(9.75, Z_SOFF, Z_TETTO, "0,20", side=-1, size=0.13)
     qv(L + 0.55, 0, H_CINTA, "3,50 recinto")
     qv(13.0, 0, H_AP, "2,00", side=-1)
-    qv(1.4, 4.00, 5.50, "1,50", side=-1, size=0.13)
-    qv(1.4, Z_LOFT, 4.00, "1,00", side=-1, size=0.13)
+    qv(1.4, 3.00, 5.40, "2,40", side=-1, size=0.13)
     qv(9.35, 0, 2.40, "2,40", side=-1, size=0.13)
     f.livello(10.15, Z(Z_TETTO), "+6,20", size=0.15)
     f.livello_sotto(10.15, Z(Z_SOFF), "+6,00", size=0.15)
@@ -1088,7 +1124,17 @@ def scena(spaccato):
         for (zc, rc, col) in ((1.6, 0.95, "#8dbb78"), (2.1, R_CHIOMA, "#7fb36a"), (2.5, 0.6, "#94c47f")):
             V.append(([(cx + rc * math.cos(t * math.pi / 8), cy + rc * math.sin(t * math.pi / 8), zc) for t in range(16)], col, 0.92))
     # blocco basso (camera 1, bagno, cucina) con il suo tetto a +3,50
-    bx(0, Y_SUD[0], 0, X_CW[1], Y_MS[0], H_BASSO, vicino="no-cut" if spaccato else "no-cut-top")
+    ter = {"top": "#efe3c8", "l": "#d9d9d9", "r": "#b8b8b8"}
+    bx(0, Y_SUD[0], 0, X_CW[1], Y_MS[0], Z_TERR, tint=ter, vicino="no-cut")      # blocco basso: sopra il terrazzo
+    bx(TP, Y_SUD[0], Z_TERR, X_CW[1], Y_SUD[1], H_BASSO, vicino="no-cut")         # parapetti pieni fino a +3,50
+    bx(X_CW[0], Y_SUD[1], Z_TERR, X_CW[1], Y_MS[0], H_BASSO, vicino="no-cut")
+    bx(0, Y_SUD[0], Z_TERR, TP, Y_MS[0], H_BASSO, vicino="no-cut")
+    gt = "#8fc1e6"                                                                # vetri da +3,50 a +4,00
+    yv = (Y_SUD[0] + Y_SUD[1]) / 2
+    xw = (X_CW[0] + X_CW[1]) / 2
+    V.append(([(0, yv, H_BASSO), (X_CW[1], yv, H_BASSO), (X_CW[1], yv, H_PAR_TERR), (0, yv, H_PAR_TERR)], gt, 0.45))
+    V.append(([(xw, yv, H_BASSO), (xw, Y_MS[0], H_BASSO), (xw, Y_MS[0], H_PAR_TERR), (xw, yv, H_PAR_TERR)], gt, 0.45))
+    V.append(([(TP / 2, yv, H_BASSO), (TP / 2, Y_MS[0], H_BASSO), (TP / 2, Y_MS[0], H_PAR_TERR), (TP / 2, yv, H_PAR_TERR)], gt, 0.45))
     if not spaccato:
         bx(0, Y_MS[0], 0, X_EST[1], Y_MP[1], Z_TETTO)
         bx(X_M27[0], Y_MP[1], 0, X_EST[1], Y_MN[1], Z_TETTO)
@@ -1099,7 +1145,7 @@ def scena(spaccato):
         # vetri sulle facce verso sud-est (y = 5,08 e 7,18; x = 0 non ha aperture)
         for (a, b2, z1, z2, yf) in ((2.11, 3.31, 0, H_AP, Y_SUD[0]), (5.25, 6.25, 1.6, 2.2, Y_SUD[0]), (7.24, 8.04, 0, H_AP, Y_SUD[0]),
                                     (8.77, 9.77, 1.0, 2.2, Y_SUD[0]), (10.78, 12.78, 0, H_AP, Y_MS[0]), (13.28, 15.28, 0, H_AP, Y_MS[0]),
-                                    (1.78, 3.78, 4.0, 5.5, Y_MS[0])):
+                                    (1.78, 3.78, 3.0, 5.4, Y_MS[0])):
             V.append(([(a, yf - 0.02, z1), (b2, yf - 0.02, z1), (b2, yf - 0.02, z2), (a, yf - 0.02, z2)], "#9cc7e6", 0.951))
         return B, V
     # spaccato: muri della parte alta tagliati a +4,20, senza tetto
@@ -1232,7 +1278,7 @@ def fig_3d():
     T = disegna_3d(S, 700, 400, k, 215, 48, False)
     S.text(30, 40, "1. I volumi visti da sud-est (dall'angolo in alto a sinistra della pianta): patii a sud davanti", 18, anchor="start", weight="bold")
     etich(T, 10.0, 9.8, Z_TETTO + 0.1, "soggiorno + studio, tetto +6,20", dy=-10)
-    etich(T, 5.0, 6.1, H_BASSO + 0.1, "camera 1, bagno, cucina (+3,50)", dy=-4)
+    etich(T, 5.0, 6.1, Z_TERR + 0.1, "terrazzo +3,00 (sopra camera 1, bagno, cucina)", dy=-4)
     etich(T, 14.6, 1.2, 0.2, "patio privato con la vasca")
     etich(T, 6.33, 2.6, 0.2, "stenditoio")
     etich(T, 2.2, 2.6, 0.2, "patio cam. 1", size=12)
@@ -1246,7 +1292,7 @@ def fig_3d():
     etich(T2, 13.0, 15.4, 0.2, "patio d'ingresso")
     etich(T2, 6.33, 15.6, 0.2, "garage")
     etich(T2, 2.2, 15.6, 0.2, "patio cam. 2", size=12)
-    etich(T2, 5.0, 6.2, H_BASSO + 0.1, "tetto +3,50", size=12)
+    etich(T2, 5.0, 6.2, Z_TERR + 0.1, "terrazzo +3,00", size=12)
     S.text(30, 1500, "Muri di cinta verso chi guarda resi trasparenti (tratteggio). Azzurro = vetri e parapetti in vetro h 1,00. Altezze: recinto 3,50, muretti 2,00.",
            14, anchor="start")
     S.save(OUT + PRE + "5-vista-3d.svg")

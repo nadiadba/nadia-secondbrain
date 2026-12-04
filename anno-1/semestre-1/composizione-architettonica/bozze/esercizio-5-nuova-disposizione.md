@@ -260,27 +260,27 @@ Questa è la casa che hai scelto tu, ridisegnata con tutte le misure. La casa st
 
 ### Pianta del piano terra
 
-![[gaspar-nadia-v4-1-pianta-piano-terra.svg|1000]]
+![[gaspar-nadia-v5-1-pianta-piano-terra.svg|1000]]
 
 ### Pianta del livello +3,00 (lo studio)
 
-![[gaspar-nadia-v4-2-pianta-studio.svg|1000]]
+![[gaspar-nadia-v5-2-pianta-studio.svg|1000]]
 
 ### Sezione A-A (per il plastico 1:50)
 
-![[gaspar-nadia-v4-3-sezione-AA.svg|1000]]
+![[gaspar-nadia-v5-3-sezione-AA.svg|1000]]
 
 La sezione A-A taglia la seconda rampa, i due pianerottoli, il bagno e il cancello del garage, e guarda verso lo studio. Si vede come dal soggiorno si sale allo studio: pianerottolo a metà a +1,59, arrivo a +3,00, e il loft affacciato sulla doppia altezza dietro il parapetto in vetro.
 
 ### Sezione B-B
 
-![[gaspar-nadia-v4-4-sezione-BB.svg|1000]]
+![[gaspar-nadia-v5-4-sezione-BB.svg|1000]]
 
 La sezione B-B taglia lo studio e le stanze sotto (camera 2 e wc), le due rampe e il soggiorno. È quella che mostra meglio lo studio «appoggiato» sulla casa bassa e aperto sul soggiorno alto.
 
 ### Vista 3D
 
-![[gaspar-nadia-v4-5-vista-3d.svg|1000]]
+![[gaspar-nadia-v5-5-vista-3d.svg|1000]]
 
 ### Come sono stati ricavati i muri
 
@@ -308,6 +308,15 @@ Con i passaggi e la striscia a ovest si può fare tutto il giro della casa senza
 
 Come nella casa originale ci sono tre limoni (fossa quadrata 0,60, chioma di circa 2,10 di diametro, alti circa 2,50). Uno è nel **patio privato**, vicino all'angolo della cucina: sta sul filo esterno del muro della cucina (x 10,28, a 1,73 dal muretto M3) e alla stessa quota del centro della vasca (2,78 dal recinto sud, 2,03 dalla casa). La chioma resta staccata di 0,68 dal muretto e di 1,20 dalla vasca, e non arriva né al passaggio da 0,80 né alla finestra della cucina né alle vetrate del soggiorno. Gli altri due sono nel **patio d'ingresso**, a 2,70 dalla casa (come nell'originale), sui fili esterni delle due vetrate nord (x 10,78 e 15,28): sono simmetrici rispetto al pilastro tra le vetrate, e il percorso dalla porta pedonale alla porta di casa passa in mezzo, libero.
 
+### Il terrazzo
+
+Il tetto del blocco basso (la parte di camera 1 fuori dallo studio, il bagno e la cucina) diventa un **terrazzo praticabile**, lungo tutta la facciata sud. Misura 9,71 × 1,80 = **17,48 m²** netti, dal muro di cinta est al muro della cucina e dal muro sud della casa al muro dello studio.
+
+- **Quota**: pavimento a **+3,00**, la stessa del pavimento dello studio (soffitto delle stanze sotto a +2,80 + solaio 0,20). Si esce dallo studio senza gradini: sotto la portafinestra c'è solo una soglia di 2-5 cm per non far entrare l'acqua (nei disegni non si vede).
+- **Accesso**: la finestra sud dello studio diventa una **portafinestra a due ante 2,00 × 2,40** (da +3,00 a +5,40), nella stessa posizione (a 1,51 dal recinto est).
+- **Parapetto**: il muro del blocco basso resta pieno fino a **+3,50** (alla linea del recinto) e sopra c'è un **vetro fino a +4,00**, quindi il parapetto è alto 1,00 dal pavimento del terrazzo. Il vetro sta su tutti i lati liberi: a sud sullo stenditoio e sul patio della camera 1, a ovest sul patio privato e a est sopra il muro di cinta. Verso il volume alto (il muro sud di studio e soggiorno) il parapetto non serve.
+- **Pieno e vuoto non cambiano**: il terrazzo sta sopra la casa, quindi il pieno a terra resta 108,18 m² e il vuoto 215,82 m².
+
 ### Gli ambienti
 
 | Ambiente | Misure nette | Superficie | Le tue misure |
@@ -332,7 +341,7 @@ Patii (misurati fino alla linea dei muretti; i passaggi da 0,80 sono contati a p
 - **Pieno a terra** (casa con i muri + portico coperto): la sagoma è un rettangolo 15,83 × 7,57 (da x 0 a 15,83, da y 5,08 a 12,65) = 119,83 m², meno l'angolo libero sopra il soggiorno, dove non c'è la cucina: (15,83 − 10,28) × (7,18 − 5,08) = 5,55 × 2,10 = 11,66 m². **Pieno = 119,83 − 11,66 = 108,18 m²** (portico compreso, 8,36 m²).
 - **Vuoto = 324 − 108,18 = 215,82 m²**. L'obiettivo del prof è 216 m² (due terzi): manca 0,18 m², quindi torna. Controllo al contrario: patii 193,38 + passaggi 0,86 + muretti 4,48 (0,27 × (4,01 + 4,01 + 4,28 + 4,28) = 0,27 × 16,58) + muri di cinta attorno ai patii 17,10 = 215,82 m². Accorciare i muretti non cambia il vuoto: cambia solo come è diviso.
 - **Studio**: 5,55 × 4,87 = **27,03 m² netti** (più il pianerottolo d'arrivo 0,90 × 1,00, che fa parte del pavimento del loft).
-- **Altezze**: terreno e pavimento ±0,00 · muretti 2,00 · recinto 3,50 · stanze basse alte 2,80 (soffitto +2,80, solaio 0,20) · tetto del blocco basso +3,50 (solaio, isolante e parapetto) · pavimento dello studio +3,00 · soffitto di studio e soggiorno +6,00 · tetto piano +6,20 · niente falde.
+- **Altezze**: terreno e pavimento ±0,00 · muretti 2,00 · recinto 3,50 · stanze basse alte 2,80 (soffitto +2,80, solaio 0,20) · terrazzo sul blocco basso: pavimento +3,00, muro pieno fino a +3,50 e vetro fino a +4,00 (parapetto 1,00) · pavimento dello studio +3,00 · soffitto di studio e soggiorno +6,00 · tetto piano +6,20 · niente falde.
 - **Scala**: 3,00 ÷ 17 = **17 alzate da 17,6 cm**, pedata 28; controllo 2 × 17,6 + 28 = 63,3 cm (va bene: 62-64). Prima rampa 9 alzate e 8 pedate (8 × 0,28 = 2,24 m), pianerottolo intermedio 2,00 × 1,00 a **+1,59** (9 × 17,6), seconda rampa 8 alzate e 7 pedate (1,96 m), arrivo a +3,00. Rampe larghe 0,90 con 0,20 tra le due; ingombro 2,00 × 3,24 più il pianerottolo d'arrivo.
 
 ### Porte e finestre
@@ -348,12 +357,13 @@ Porte interne 0,80 × 2,10; aperture verso fuori alte 2,00 (come le vetrate 2 ×
 - **Camera 2**: portafinestra a due ante 1,20 × 2,00 sul portico; porta sul disimpegno.
 - **Wc**: finestra alta 0,60 × 0,60 (davanzale 1,60) sul portico; porta sul disimpegno.
 - **Disimpegno → soggiorno**: passaggio senza porta largo 0,82 e alto 2,80 (sotto il solaio dello studio), accanto all'arrivo della scala.
-- **Studio**: due finestre 2,00 × 1,50 con davanzale a +4,00, una a sud (sopra il tetto del blocco basso) e una a nord.
+- **Studio**: portafinestra a due ante 2,00 × 2,40 (da +3,00) sul terrazzo a sud; finestra 2,00 × 1,50 con davanzale a +4,00 a nord.
 - **Recinto**: cancello del garage a due ante largo 2,80 al centro del garage; porta pedonale larga 1,00 sul muro nord del patio d'ingresso (da 14,20 a 15,20). La porta che avevi messo sul muro destro (ovest) è stata tolta.
 
 ### Da decidere o da chiedere al prof
 
 > [!question] Punti aperti
+> - **Il terrazzo**: chiedere se conta come superficie (sta sopra il pieno, quindi non cambia pieno e vuoto, ma è uno spazio in più all'aperto). E se va bene una casa più aperta verso fuori: la casa Gaspar di Campo Baeza è un *hortus conclusus*, chiusa dentro il recinto, mentre dal terrazzo a +3,00 si guarda oltre il muro di cinta (il parapetto pieno arriva solo a +3,50, poi c'è il vetro).
 > - **I passaggi da 0,80** aprono i patii delle camere: dallo stenditoio e dal garage si arriva davanti alle portefinestre delle camere. Se vuoi più privacy, si può chiudere un passaggio con un cancelletto basso.
 > - **La striscia a ovest** (1,90 × 5,47, tra il soggiorno e il recinto) è aperta: collega il patio privato con il patio d'ingresso, quindi chi entra dalla porta pedonale può arrivare fino alla vasca. Si può chiudere con un muretto o un cancelletto, oppure lasciare così se ti piace il passaggio.
 > - **Il muro di cinta a est** fa anche da muro dello studio: lì sale da 3,50 a 6,20 per 5,47 m. Chiedere se va bene, o se lo studio deve staccarsi dal recinto (ma perderebbe superficie).
