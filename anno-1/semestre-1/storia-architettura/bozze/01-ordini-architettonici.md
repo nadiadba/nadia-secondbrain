@@ -12,7 +12,7 @@ tags: [storia-architettura, bozza]
 > [!info] Note collegate
 > Sbobina: [[01-tempio-e-ordini]]
 >
-> Lezione: [[01 - Il tempio e gli ordini.pdf|Il tempio e gli ordini (PDF)]]
+> Appunti: [[01 - La Grecia.pdf|La Grecia (PDF, lezioni 01-02)]]
 >
 > Argomenti collegati: [[02-acropoli-e-partenone]] · [[05-costruzione-nel-mondo-antico]]
 

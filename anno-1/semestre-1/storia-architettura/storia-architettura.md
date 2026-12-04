@@ -12,7 +12,9 @@ Corso del primo semestre. Le lezioni frontali vengono registrate e trascritte; d
 
 ## Appunti (i tuoi PDF finiti)
 
-1. [[01 - Il tempio e gli ordini.pdf|Il tempio e gli ordini]]
+Un PDF per ogni argomento, che raccoglie più lezioni.
+
+1. [[01 - La Grecia.pdf|La Grecia]]: gli ordini architettonici e il tempio greco; l'Acropoli di Atene e il Partenone (lezioni 01-02)
 
 ## Sbobine
 

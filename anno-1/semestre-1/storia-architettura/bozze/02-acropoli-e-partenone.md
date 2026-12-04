@@ -10,7 +10,7 @@ tags: [storia-architettura, bozza]
 # La Grecia classica: l'Acropoli di Atene e il Partenone
 
 > [!info] Note collegate
-> Sbobina: [[02-grecia-antica-partenone]]
+> Sbobina: [[02-grecia-antica-partenone]] · Appunti: [[01 - La Grecia.pdf|La Grecia (PDF, lezioni 01-02)]]
 >
 > Argomenti collegati: [[01-ordini-architettonici]] · [[03-roma-foro-e-fori-imperiali]] · [[10-pantheon-da-agrippa-ad-adriano]]
 
