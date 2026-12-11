@@ -56,6 +56,18 @@ La facciata è documentata in un disegno di Bernardino della Volpaia, contenuto 
 
 <div style="clear: both;"></div>
 
+### Due angoli a confronto: il cortile della Cancelleria e quello di Palazzo Venezia
+
+Alla visita è stato proposto un confronto tra gli angoli dei cortili di Palazzo Venezia e della Cancelleria. Il punto in cui due lati di un portico si incontrano è infatti quello in cui si vede meglio come l'architetto ha messo insieme l'arco e l'ordine architettonico, perché lì il sistema scelto per tutto il cortile deve risolvere un caso particolare.
+
+![[26-angolo-cortile-palazzo-venezia.jpg|300]] ![[26-angolo-cortile-cancelleria.jpg|300]]
+
+Nel cortile di Palazzo Venezia gli archi poggiano su pilastri e le semicolonne addossate ai pilastri sorreggono la trabeazione: è il motivo del teatro di Marcello, ripetuto su due ordini sovrapposti. In questo sistema l'arco è portato dalla muratura del pilastro, mentre l'ordine è applicato davanti a essa, e per questo l'angolo non richiede una soluzione diversa da quella delle altre campate: il pilastro d'angolo diventa più massiccio, riceve su ciascuno dei due lati la propria semicolonna, e la trabeazione gira l'angolo senza interrompersi. Il sistema antico, nato per le grandi facciate curve e diritte dei teatri, regge da solo anche il cambio di direzione.
+
+Nel cortile della Cancelleria, invece, il portico è fatto di archi che poggiano direttamente su colonne, con i tondi con la rosa dei Riario nei pennacchi tra un arco e l'altro. È il tipo di portico leggero che a Firenze aveva aperto la stagione rinascimentale con l'[[20-brunelleschi-e-alberti|Ospedale degli Innocenti]] di Brunelleschi. All'angolo, però, una colonna sola non basta: dovrebbe ricevere due archi che arrivano da direzioni diverse, e il suo capitello rotondo non saprebbe accoglierli. Per questo nell'angolo la colonna è sostituita da un pilastro, in pietra grigia come le colonne e con capitello e fasce decorate alla stessa altezza dei loro capitelli, sul quale si appoggiano gli archi dei due lati. L'angolo è un'eccezione dichiarata all'interno di un sistema che, lungo i lati, resta quello della colonna e dell'arco.
+
+Il confronto mette così di fronte due modi di intendere il rapporto tra arco e ordine. A Palazzo Venezia l'ordine è un rivestimento della struttura muraria, secondo il modello del teatro di Marcello che, come si è visto con [[20-brunelleschi-e-alberti|Alberti]], è la lettura corretta dell'architettura antica, e proprio per questo risolve l'angolo senza sforzo. Alla Cancelleria la colonna è un elemento portante vero, più leggero ed elegante, ma che proprio nell'angolo mostra il suo limite e obbliga a introdurre il pilastro. Osservare come un cortile gira l'angolo è dunque un modo semplice per riconoscere quale dei due sistemi un architetto ha scelto.
+
 ## PALAZZO FARNESE
 
 ### Il palazzo nella sequenza urbana
