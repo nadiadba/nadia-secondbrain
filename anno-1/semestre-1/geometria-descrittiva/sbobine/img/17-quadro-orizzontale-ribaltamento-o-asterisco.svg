@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 506" width="820" height="506">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="12" y="24" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#333">Sul foglio: si ribalta la squadretta e si trova L′, la cima dello spigolo per B</text>
+<g transform="translate(0,36)">
+<path d="M 530.0 230.0 L 529.5 216.7 L 527.9 203.4 L 525.3 190.3 L 521.7 177.5 L 517.1 164.9 L 511.5 152.8 L 504.9 141.2 L 497.5 130.1 L 489.3 119.6 L 480.2 109.8 L 470.4 100.7 L 459.9 92.5 L 448.8 85.1 L 437.2 78.5 L 425.1 72.9 L 412.5 68.3 L 399.7 64.7 L 386.6 62.1 L 373.3 60.5 L 360.0 60.0 L 346.7 60.5 L 333.4 62.1 L 320.3 64.7 L 307.5 68.3 L 294.9 72.9 L 282.8 78.5 L 271.2 85.1 L 260.1 92.5 L 249.6 100.7 L 239.8 109.8 L 230.7 119.6 L 222.5 130.1 L 215.1 141.2 L 208.5 152.8 L 202.9 164.9 L 198.3 177.5 L 194.7 190.3 L 192.1 203.4 L 190.5 216.7 L 190.0 230.0 L 190.5 243.3 L 192.1 256.6 L 194.7 269.7 L 198.3 282.5 L 202.9 295.1 L 208.5 307.2 L 215.1 318.8 L 222.5 329.9 L 230.7 340.4 L 239.8 350.2 L 249.6 359.3 L 260.1 367.5 L 271.2 374.9 L 282.8 381.5 L 294.9 387.1 L 307.5 391.7 L 320.3 395.3 L 333.4 397.9 L 346.7 399.5 L 360.0 400.0 L 373.3 399.5 L 386.6 397.9 L 399.7 395.3 L 412.5 391.7 L 425.1 387.1 L 437.2 381.5 L 448.8 374.9 L 459.9 367.5 L 470.4 359.3 L 480.2 350.2 L 489.3 340.4 L 497.5 329.9 L 504.9 318.8 L 511.5 307.2 L 517.1 295.1 L 521.7 282.5 L 525.3 269.7 L 527.9 256.6 L 529.5 243.3 L 530.0 230.0" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="117.6" y="103.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a8a8a">cerchio di distanza</text>
+<line x1="360.0" y1="230.0" x2="517.1" y2="133.9" stroke="#1f1f1f" stroke-width="1.0" stroke-linecap="round"/>
+<polygon points="360.0,230.0 445.0,178.0 448.7,375.0" fill="#d9a441" fill-opacity="0.18" stroke="#b07d1a" stroke-width="1.2"/>
+<line x1="368.5" y1="224.8" x2="373.7" y2="233.3" stroke="#1f1f1f" stroke-width="1" stroke-linecap="round"/>
+<line x1="373.7" y1="233.3" x2="365.2" y2="238.5" stroke="#1f1f1f" stroke-width="1" stroke-linecap="round"/>
+<line x1="436.5" y1="183.2" x2="441.7" y2="191.7" stroke="#1f1f1f" stroke-width="1" stroke-linecap="round"/>
+<line x1="441.7" y1="191.7" x2="450.2" y2="186.5" stroke="#1f1f1f" stroke-width="1" stroke-linecap="round"/>
+<line x1="445.0" y1="178.0" x2="473.7" y2="224.9" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round"/>
+<text x="467.4" y="201.5" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-style="italic">h</text>
+<text x="388.4" y="306.5" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f1f1f" font-style="italic">d</text>
+<line x1="448.7" y1="375.0" x2="485.7" y2="153.1" stroke="#2e8b57" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="360.0" cy="230.0" r="2.8" fill="#1f1f1f"/>
+<text x="332.0" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f1f1f" font-style="italic">O<tspan dy="4" font-size="70%">0</tspan><tspan dy="-4"></tspan></text>
+<circle cx="445.0" cy="178.0" r="2.8" fill="#1f1f1f"/>
+<text x="429.0" y="172.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f1f1f" font-style="italic">B</text>
+<circle cx="448.7" cy="375.0" r="2.8" fill="#d97706"/>
+<text x="456.7" y="387.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d97706" font-style="italic">O*</text>
+<circle cx="473.7" cy="224.9" r="2.8" fill="#c0392b"/>
+<text x="481.7" y="234.9" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-style="italic">L*</text>
+<circle cx="485.7" cy="153.1" r="2.8" fill="#2e8b57"/>
+<text x="459.7" y="147.1" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e8b57" font-style="italic">L′</text>
+<text x="16" y="418" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#444">1. Retta O₀B. 2. In O₀ la perpendicolare a O₀B, lunga d: O* (sta sul cerchio di distanza). 3. In B la perpendicolare,</text>
+<text x="16" y="436" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#444">dalla stessa parte, lunga h: L*. 4. Il raggio O*L* incontra il prolungamento di O₀B in L′: la cima dello spigolo è più lontana da O₀.</text>
+</g>
+</svg>

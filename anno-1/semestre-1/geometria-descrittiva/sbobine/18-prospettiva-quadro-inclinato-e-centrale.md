@@ -12,9 +12,9 @@ tags: [geometria-descrittiva, sbobina]
 > Trascrizione sistemata della lezione, dalla registrazione di Nadia in due audio (trascrizione automatica con Whisper), uniti qui uno dopo l'altro. Il primo audio dura circa 49 minuti ma contiene solo circa 5 minuti di parlato: è la fine dell'esercitazione sulla prospettiva a quadro inclinato (le altezze con il punto di misura Mz), poi la docente rimprovera la classe perché chiacchiera invece di ascoltare, dice che «la spiegazione per oggi finisce» e saluta. Il secondo audio (circa 1 ora e 5 minuti, con circa 41 minuti di parlato) comincia proprio con «Grazie a tutti. No, prima era tutta una battuta»: la docente ritira la chiusura appena detta e passa alla prospettiva centrale. Per questo le due parti sono messe in quest'ordine, come due momenti di seguito della stessa mattina. La spiegazione iniziale della prospettiva a quadro inclinato non è nella registrazione. L'audio era di qualità molto bassa: sono stati corretti gli errori evidenti di trascrizione e tolte le parti incomprensibili o fuori tema, senza aggiungere contenuti; le parole tra parentesi quadre servono solo a rendere leggibile la frase e, dove la trascrizione era troppo rovinata, sono una ricostruzione da controllare sugli appunti. La docente dice «A primo», «M di r», «A di r», «O con zero», «O asterisco», «M z», «F z»: qui si scrive A′, Mᵣ, Aᵣ, O₀, O*, Mz, Fz. I titoli servono per ritrovare gli argomenti a colpo d'occhio. I riquadri «Il disegno» ricostruiscono le costruzioni con schemi e passaggi (le figure e le misure sono scelte per lo schema; per il quadro inclinato lo schema segue l'impostazione dell'esercizio della docente «PRO_q inclinato_alto_parallelepipedo2_base»): non sono parole della docente.
 
 > [!info] Note collegate
-> Bozza: [[17-prospettiva-a-quadro-inclinato-e-centrale]]
+> Bozza: [[18-prospettiva-a-quadro-inclinato-e-centrale]]
 >
-> Sbobina precedente: [[16-prospettiva-occhio-di-formica]]
+> Sbobina precedente: [[17-prospettiva-quadro-orizzontale]]
 >
 > Argomenti collegati: [[14-prospettiva-altezze-e-punto-di-misura]] (le altezze sulla traccia del piano e il punto di misura) · [[13-prospettiva-metodo-della-pianta]] (la prospettiva con la pianta: O₀, O* e cerchio di distanza)
 
@@ -25,7 +25,7 @@ tags: [geometria-descrittiva, sbobina]
 Voi che avete fatto? Avete preso A′ dal punto di misura? L'avete portato sulla fondamentale? L'avete scritto Aᵣ? Avete staccato la misura? L'avete riproiettato da Mᵣ, giusto, sulla retta in prospettiva? Qui faccio la stessa cosa: prendo A′, lo proietto da Mz sulla traccia del piano, stacco l'altezza di 5 cm, la riproietto da Mz sulla retta in prospettiva verticale; [e] verticale in questo caso significa che va in fuga in [Fz]. Quindi [questo è] lo spigolo in prospettiva. Naturalmente adesso io non ho la pianta qui sotto, però dovremmo [disegnare] l'edificio: a questo punto vado [...] dove c'ho la pianta, [...] e si chiude il parallelepipedo, il vostro edificio nella prospettiva a quadro inclinato. [...] Alla fine basta semplicemente seguire la logica, perché, diciamo, le operazioni [sono quelle] che avete fatto in pianta [...]. È la stessa identica cosa, è la stessa identica cosa, lo stesso identico procedimento per le altezze.
 
 > [!example] Il disegno alla lavagna: l'altezza dello spigolo con il punto di misura Mz
-> ![[17-quadro-inclinato-altezza-con-mz.svg|620]]
+> ![[18-quadro-inclinato-altezza-con-mz.svg|620]]
 >
 > 1. Nella prospettiva a quadro inclinato dall'alto (come nell'esercizio della docente) l'orizzonte sta in alto con le fughe Fx e Fy; le rette verticali non restano verticali nel disegno, ma concorrono tutte in Fz, sotto la fondamentale.
 > 2. La pianta si disegna come sempre: la retta r, su cui sta il lato AB, va da Tᵣ′ (sulla fondamentale) a Fx; A′ e B′ si trovano con il punto di misura Mᵣ, staccando le misure sulla fondamentale.
@@ -65,7 +65,7 @@ Quindi [faccio] un disegno: qua facciamo la pianta. Allora, disegniamo la pianta
 Quindi [...] volete soltanto lo schema: potete scegliere le misure che volete. Considerate che comunque questo disegno [sta in mezzo] foglio [...]. Questa è la porta, questa è la finestra; [...] [poi metto] qui anche [...] una specie di [cassa], messa qua. Allora adesso vediamo un po' quali sono le misure. Allora, posiziono il piano di quadro, [lo] tiro qua. Questo è il piano di quadro. E [il punto di vista] a una certa distanza, più o meno al centro [della stanza]. A quale distanza? [Bisogna] mettere una distanza tale che poi [nel cerchio] di distanza almeno ci viene la porta [...]. Questo è [O*] e questo è il piano di quadro, π greco.
 
 > [!example] Il disegno alla lavagna: la pianta con il quadro sulla parete di fondo
-> ![[17-prospettiva-centrale-pianta-stanza.svg|620]]
+> ![[18-prospettiva-centrale-pianta-stanza.svg|620]]
 >
 > 1. Si disegna la pianta della stanza con i muri, la porta sulla parete di fondo (punti 3 e 4) e la finestra sulla parete di sinistra (punti 1 e 2).
 > 2. Il quadro π si mette sulla parete di fondo: tutto quello che sta sulla parete di fondo verrà in vera grandezza.
@@ -104,7 +104,7 @@ La traccia di questo piano verticale, che passa dalla traccia della retta di bas
 Quindi che cosa faccio in pratica? Da O₀ mando, da questo punto qui che è la misura [del davanzale], [una retta], faccio così; per la parte superiore [...] faccio così; e sulla verticale del punto 1 e del punto 2 ho trovato infatti la dimensione [di] questa finestra, solo il bordo esterno [...]. [Ma] non è sufficiente: quella è la sagoma della finestra, la sagoma della finestra. Chi ha dubbi su questo, [si avvicini], così lo vediamo.
 
 > [!example] Il disegno alla lavagna: la profondità con Ms e le altezze sulla traccia del piano α
-> ![[17-prospettiva-centrale-finestra-ms-altezze.svg|620]]
+> ![[18-prospettiva-centrale-finestra-ms-altezze.svg|620]]
 >
 > 1. La parete di fondo sta sul quadro e si disegna in vera grandezza (per esempio 5 × 3, in scala 1:100), con la porta. L'orizzonte sta a 1,5 sopra la fondamentale; O₀ è al centro, sull'orizzonte.
 > 2. Il cerchio di distanza ha centro O₀ e raggio d (la distanza O₀O*). Dove taglia l'orizzonte ci sono i punti di distanza, che sono anche i punti di misura delle rette perpendicolari al quadro: Ms a sinistra, Md a destra.
@@ -138,7 +138,7 @@ Per vedere quanto [è] profondo il muro uso il punto di misura sinistro, e dal p
 Se la porta fosse al centro, le vedrei [entrambe]. [...] Se avessi la porta esattamente [al centro] dell'ambiente, vedrei invece tutto. [...] Quindi è evidente che io [stacco] sempre sulla fondamentale la misura, però la proiezione una volta a sinistra, una volta a destra del punto, a seconda di dove sono [...]: le cose devono andare verso l'interno, e quindi segno la misura da questa parte; questa qui è la profondità e va per qua. E quindi in questo caso vedrei anche [l'imbotte] superiore. [...] In questo caso vedrei [...] la porta che va in profondità [da tutte e due le parti]. Quindi, a seconda di [dove ho] posizionato [la porta]: in questo caso invece io vedo solo un lato. Quindi mi raccomando: qua vedo solo un lato della porta, e lì vedo l'imbotte di tutto, anche quello superiore; dipende sempre da dove è il punto di vista.
 
 > [!example] Il disegno alla lavagna: lo spessore del muro nella finestra e nella porta
-> ![[17-prospettiva-centrale-spessore-muro.svg|620]]
+> ![[18-prospettiva-centrale-spessore-muro.svg|620]]
 >
 > 1. Finestra: lo spessore del muro si disegna prima in pianta, cioè a terra. Il filo esterno del muro parte dalla fondamentale, spostato dello spessore verso l'esterno, e va anche lui verso O₀.
 > 2. Dal punto 1 si manda la parallela al quadro, che nel disegno resta orizzontale, fino al filo esterno: è la pianta della spalla della finestra. Quella dal punto 2 non serve, perché la spalla dalla parte di 2 è coperta dal muro.

@@ -1,16 +1,14 @@
-"""Schemi per la bozza di geometria descrittiva del 3 dicembre (17-prospettiva-a-quadro-inclinato-e-centrale).
+"""Schemi per la bozza di geometria descrittiva del 1 dicembre (17-la-prospettiva-a-quadro-orizzontale).
 
-Gli schemi della sbobina (geometria-17.py) si riusano cosi' come sono; qui ci sono:
-- quadro inclinato: la vista nello spazio (perche' le verticali vanno in Fz) e i punti di misura Mx e Mz
-  trovati sul foglio a partire dal triangolo delle fughe Fx, Fy, Fz;
-- prospettiva centrale: la stanza nello spazio, perche' Ms misura la profondita' (in pianta),
-  la stanza passo per passo (finestra, spessore del muro, porta);
-- l'esercizio-tipo risolto: stanza con la porta al centro, la finestra a destra e una cassa per coordinate.
+Lo schema della squadretta nello spazio della sbobina (geometria-17.py) si riusa cosi' com'e'; qui ci sono:
+- b17-spazio-solido-quadro-orizzontale: nello spazio, un parallelepipedo sul quadro orizzontale, i raggi
+  visivi e la sua prospettiva sul quadro (le verticali vanno verso O0, la faccia in alto cresce);
+- b17-di-lato-perche-cresce: la squadretta vista di lato, cioe' in vera forma (triangoli simili);
+- b17-passo-1 ... b17-passo-4: la costruzione passo per passo (pianta e cerchio, O*, F*, omotetia);
+- b17-esercizio-parallelepipedo: l'esercizio-tipo risolto, in centimetri (1 cm = 20 px).
 
-Quadro inclinato: stesso modello di geometria-17.py (occhio E, quadro per G0 inclinato di t), ogni punto e'
-calcolato in 3D e proiettato; le costruzioni sul foglio sono controllate con assert.
-Prospettiva centrale: X lungo il quadro, Y profondita' (Y < 0 = davanti al quadro, verso chi guarda),
-Z quota. Occhio in (xe, -d, h). Il punto va in (xe + (X - xe) k, h + (Z - h) k) con k = d / (d + Y).
+Modello: il quadro e' orizzontale e coincide con il geometrale (z = 0); l'occhio sta alla distanza d sopra O0.
+Un punto P = (x, y, z) va in O0 + (P - O0) * d / (d - z). Le costruzioni sono controllate con assert.
 
 Ogni volta che si cambia un disegno alzare VER (Obsidian non ricarica le immagini con lo stesso nome),
 cancellare i vecchi SVG e aggiornare gli embed nella bozza.
@@ -35,7 +33,7 @@ def vicino(p, q, tol=0.01):
     return math.dist(p, q) < tol
 
 
-def arco(f, c, r, a0, a1, colore="grigio", spessore=1, tratteggio="4,3", n=80):
+def arco(f, c, r, a0, a1, colore="grigio", spessore=1, tratteggio="4,3", n=90):
     pts = []
     for i in range(n + 1):
         a = math.radians(a0 + (a1 - a0) * i / n)
@@ -46,10 +44,6 @@ def arco(f, c, r, a0, a1, colore="grigio", spessore=1, tratteggio="4,3", n=80):
                    f'stroke-width="{spessore}"{dash}/>')
 
 
-def gradi(c, p):
-    return math.degrees(math.atan2(p[1] - c[1], p[0] - c[0]))
-
-
 def poligono(f, punti, colore, opacita=0.15, bordo=None, spessore=1.2):
     pts = " ".join("{:.1f},{:.1f}".format(*f._s(p)) for p in punti)
     c = COLORI.get(colore, colore)
@@ -57,19 +51,16 @@ def poligono(f, punti, colore, opacita=0.15, bordo=None, spessore=1.2):
     f.parti.append(f'<polygon points="{pts}" fill="{c}" fill-opacity="{opacita}"{b}/>')
 
 
-def ang_retto(f, V, P, Q, lato=11):
+def ang_retto(f, V, P, Q, lato=10):
     u = ((P[0] - V[0]) / math.dist(P, V), (P[1] - V[1]) / math.dist(P, V))
     w = ((Q[0] - V[0]) / math.dist(Q, V), (Q[1] - V[1]) / math.dist(Q, V))
     f.angolo_retto(V, u, w, lato)
 
 
-# ---------- vettori 3D ----------
 def sub(a, b): return tuple(x - y for x, y in zip(a, b))
 def add(a, b): return tuple(x + y for x, y in zip(a, b))
 def mul(a, k): return tuple(x * k for x in a)
 def dot(a, b): return sum(x * y for x, y in zip(a, b))
-def cross(a, b): return (a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0])
-def unit(a): return mul(a, 1 / math.sqrt(dot(a, a)))
 
 
 class Spazio:
@@ -101,526 +92,248 @@ class Spazio:
         self.f.testo(self.p(P), t, dx, dy, colore, dimensione, corsivo)
 
 
-# =============================================================================================
-# QUADRO INCLINATO (stesso modello della sbobina, geometria-17.py)
-# =============================================================================================
-S = 1.2
-hE, Dq, t = 150.0 * S, 100.0 * S, math.radians(40)
-E = (0, 0, hE)
-G0 = (0, Dq, 0.0)
-ex = (1, 0, 0.0)
-w = (0, math.sin(t), math.cos(t))
-nq = cross(ex, w)
+O0 = (0.0, 0.0)
 
 
-def q2(X):
-    return (dot(sub(X, G0), ex), dot(sub(X, G0), w))
+def prosp(P, d):
+    k = d / (d - P[2])
+    return (O0[0] + (P[0] - O0[0]) * k, O0[1] + (P[1] - O0[1]) * k)
 
 
-def fuga3(v):
-    lam = dot(nq, sub(G0, E)) / dot(nq, v)
-    return add(E, mul(v, lam))
+def ribalta(B, d, h, verso=1):
+    u = ((B[0] - O0[0]) / math.dist(O0, B), (B[1] - O0[1]) / math.dist(O0, B))
+    n = (u[1] * verso, -u[0] * verso)
+    Os = (O0[0] + n[0] * d, O0[1] + n[1] * d)
+    Ls = (B[0] + n[0] * h, B[1] + n[1] * h)
+    return Os, Ls, interseca(Os, Ls, O0, B)
 
 
-th = math.radians(42)
-ux = (math.cos(th), math.sin(th), 0)
-uy = (-math.sin(th), math.cos(th), 0)
-Fx3, Fy3, Fz3 = fuga3(ux), fuga3(uy), fuga3((0, 0, 1))
-Fx, Fy, Fz = q2(Fx3), q2(Fy3), q2(Fz3)
-O03 = sub(E, mul(nq, dot(sub(E, G0), nq)))
-O0 = q2(O03)
-yo = Fx[1]
+def facce_viste(base):
+    c = (sum(p[0] for p in base) / 4, sum(p[1] for p in base) / 4)
+    out = []
+    for i in range(4):
+        a, b = base[i], base[(i + 1) % 4]
+        cr = lambda p: (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0])
+        out.append(cr(O0) * cr(c) < 0)
+    return out
 
-# O0 e' l'ortocentro del triangolo delle fughe
-assert abs(dot(sub(O0, Fz), sub(Fx, Fy))) < 1e-6
-assert abs((O0[0] - Fy[0]) * (Fx[0] - Fz[0]) + (O0[1] - Fy[1]) * (Fx[1] - Fz[1])) < 1e-6
 
-# O* = O ribaltato intorno all'orizzonte (sulla verticale di O0, sotto l'orizzonte)
-H03 = add(G0, mul(w, yo))                       # punto dell'orizzonte sotto/sopra O0 (x = 0)
-Os = (0.0, yo - math.dist(E, H03))
-# l'angolo Fx O* Fy e' retto: O* sta sulla semicirconferenza di diametro FxFy
-assert abs((Fx[0] - Os[0]) * (Fy[0] - Os[0]) + (Fx[1] - Os[1]) * (Fy[1] - Os[1])) < 1e-6
-# punto di misura di r (fuga Fx), Mr: centro Fx, raggio FxO*, sull'orizzonte verso Fy
-Mx = (Fx[0] - math.dist(Fx, Os), yo)
-assert abs(math.dist(Fx, Mx) - math.dist(Fx3, E)) < 1e-6
+def fuori(P, r, verso=1):
+    ux, uy = (P[0] - O0[0]) / math.dist(P, O0), (P[1] - O0[1]) / math.dist(P, O0)
+    return (verso * r * ux - 6, -verso * r * uy + 5)
 
-# (O)beta = O ribaltato intorno alla fuga di beta (retta FxFz): sta sulla perpendicolare da O0 a FxFz
-dfz = unit((Fx[0] - Fz[0], Fx[1] - Fz[1], 0))[:2]
-Kb = interseca(Fx, Fz, O0, (O0[0] - dfz[1], O0[1] + dfz[0]))   # piede da O0 su FxFz
-K3 = add(G0, add(mul(ex, Kb[0]), mul(w, Kb[1])))
-rb = math.dist(E, K3)
-nb = (dfz[1], -dfz[0])                                          # perpendicolare a FxFz, verso l'esterno (destra)
-if nb[0] < 0:
-    nb = (-nb[0], -nb[1])
-Ob = (Kb[0] + nb[0] * rb, Kb[1] + nb[1] * rb)
-assert abs(math.dist(Ob, Fz) - math.dist(E, Fz3)) < 1e-6      # distanza vera occhio-Fz
-assert abs((Fx[0] - Ob[0]) * (Fz[0] - Ob[0]) + (Fx[1] - Ob[1]) * (Fz[1] - Ob[1])) < 1e-6  # angolo retto in (O)
-Mz = (Fz[0] + dfz[0] * math.dist(Ob, Fz), Fz[1] + dfz[1] * math.dist(Ob, Fz))
-print("Mz", Mz, "Mx", Mx, "Os", Os, "Ob", Ob)
 
-# --- 17.1 Nello spazio: il quadro inclinato, le verticali vanno in Fz --------------------------
-f = Figura(800, 560, 300, "Nello spazio: con il quadro inclinato le verticali hanno la fuga in Fz", x0=300)
-Sp = Spazio(f, (1.0, -0.42, 0.28), 1.0)
-xa, xb = -150, 150
-bmin, bmax = q2(Fz3)[1] - 12, yo + 40
-Q = lambda x, b: add(G0, add(mul(ex, x), mul(w, b)))
-# geometrale
-Sp.poligono([(xa, -40, 0), (xb, -40, 0), (xb, 300, 0), (xa, 300, 0)], "#c9b98f", 0.18, "#b5a77f")
-Sp.testo((xb, -40, 0), "geometrale", dx=-10, dy=18, colore="#8a7a4f", dimensione=13, corsivo=False)
-# quadro: sopra e sotto il geometrale
-Sp.poligono([Q(xa, 0), Q(xb, 0), Q(xb, bmax), Q(xa, bmax)], "#7fa6c9", 0.22, "#5d88b0", 1.2)
-Sp.poligono([Q(xa, bmin), Q(xb, bmin), Q(xb, 0), Q(xa, 0)], "#7fa6c9", 0.08, "#5d88b0", 0.8)
-Sp.testo(Q(xa, bmax), "quadro inclinato", dx=-60, dy=-8, colore="#3f6b94", dimensione=13, corsivo=False)
-Sp.linea(Q(xa, 0), Q(xb, 0), "nero", 2.2)
-Sp.testo(Q(xa, 0), "fondamentale", dx=-96, dy=6, dimensione=13, corsivo=False)
-Sp.linea(Q(xa, yo), Q(xb, yo), "nero", 2.2)
-Sp.testo(Q(xa, yo), "orizzonte", dx=-70, dy=4, dimensione=13, corsivo=False)
-# il piano orizzontale per l'occhio (solo il contorno)
-Sp.poligono([(xa, 0, hE), (xb, 0, hE), Q(xb, yo), Q(xa, yo)], "#d9a441", 0.07, "#d9a441")
-# occhio, perpendicolare al quadro, verticale per l'occhio fino a Fz
-Sp.punto(E, "O", dx=-20, dy=-6)
-Sp.linea(E, O03, "nero", 1.2, "6,4")
-Sp.punto(O03, "O_0", dx=6, dy=-6)
-Sp.linea((0, 0, 0), E, "grigio", 3)
-Sp.linea((0, 0, 0), Fz3, "viola", 1.6, "6,3")
-Sp.punto(Fz3, "F_z", dx=8, dy=6, colore="viola")
-Sp.testo((0, 0, -60), "verticale per O", dx=-112, dy=4, colore="viola", dimensione=12, corsivo=False)
-# un solido dietro il quadro: lo spigolo verticale e il suo prolungamento verso il quadro
-bx = [(-40, 200, 0), (70, 200, 0), (70, 260, 0), (-40, 260, 0)]
-Hs = 70
+# =====================================================================
+# Nello spazio: il parallelepipedo sul quadro orizzontale e la sua prospettiva
+# =====================================================================
+d3, H3 = 200.0, 45.0
+base3 = [(-110.0, -80.0), (-40.0, -80.0), (-40.0, -30.0), (-110.0, -30.0)]
+top3 = [prosp((x, y, H3), d3) for x, y in base3]
+E = (0.0, 0.0, d3)
+for (x, y), q in zip(base3, top3):
+    # il raggio visivo dall'occhio per la cima arriva proprio nel punto calcolato
+    t = d3 / (d3 - H3)
+    assert vicino(add(E, mul(sub((x, y, H3), E), t))[:2], q, 1e-6)
+
+f = Figura(820, 440, 250, "Nello spazio: il solido sul quadro orizzontale e la sua prospettiva", x0=470)
+Sp = Spazio(f, (0.42, -1.0, 0.85), 1.25)
+xa, xb, ya, yb = -230, 90, -170, 80
+Sp.poligono([(xa, ya, 0), (xb, ya, 0), (xb, yb, 0), (xa, yb, 0)], "#7fa6c9", 0.18, "#5d88b0", 1.2)
+Sp.testo((xa, ya, 0), "quadro orizzontale = geometrale", dx=0, dy=22, colore="#3f6b94", dimensione=13,
+         corsivo=False)
+# la prospettiva sul quadro: base (coincide con la pianta), cima ingrandita, spigoli verso O0
+viste3 = facce_viste(base3)
+Q = lambda p: (p[0], p[1], 0.0)
 for i in range(4):
-    a, b = bx[i], bx[(i + 1) % 4]
-    Sp.linea(a, b, "rosso", 1.6)
-    Sp.linea(add(a, (0, 0, Hs)), add(b, (0, 0, Hs)), "rosso", 1.6)
-    Sp.linea(a, add(a, (0, 0, Hs)), "rosso", 1.6)
-Sp.testo(bx[1], "solido", dx=8, dy=14, colore="rosso", dimensione=12, corsivo=False)
-f.nota(16, 520, "La verticale per l'occhio O non è parallela al quadro: lo incontra in Fz, sotto la fondamentale. Tutte le verticali,", 13)
-f.nota(16, 538, "parallele a lei, nel disegno vanno in Fz. L'orizzonte sta in alto, dove il piano orizzontale per O taglia il quadro.", 13)
-f.salva(nome("b17-spazio-quadro-inclinato"))
+    a, b = base3[i], base3[(i + 1) % 4]
+    p, q = top3[i], top3[(i + 1) % 4]
+    if viste3[i]:
+        Sp.poligono([Q(a), Q(b), Q(q), Q(p)], "#c0392b", 0.18)
+    Sp.linea(Q(p), Q(q), "rosso", 2.0)
+for i in range(4):
+    Sp.linea(Q(base3[i]), Q(top3[i]), "rosso", 1.6)
+    Sp.linea(Q(O0), Q(base3[i]), "grigio", 0.8, "3,3")
+# raggi visivi dall'occhio per le cime
+for (x, y), q in zip(base3, top3):
+    Sp.linea(E, Q(q), "verde", 0.9, "5,3")
+# il solido vero
+for i in range(4):
+    a, b = base3[i], base3[(i + 1) % 4]
+    Sp.linea((a[0], a[1], 0), (b[0], b[1], 0), "nero", 1.8)
+    Sp.linea((a[0], a[1], H3), (b[0], b[1], H3), "nero", 1.8)
+    Sp.linea((a[0], a[1], 0), (a[0], a[1], H3), "nero", 1.8)
+Sp.poligono([(x, y, H3) for x, y in base3], "#555555", 0.10)
+Sp.linea(E, Q(O0), "nero", 1.2, "6,4")
+Sp.punto(E, "O", dx=8, dy=-4)
+Sp.punto(Q(O0), "O_0", dx=8, dy=14)
+Sp.testo((0, 0, d3 * 0.5), "d", dx=6, dy=0)
+Sp.testo((base3[3][0], base3[3][1], H3), "solido", dx=-40, dy=-10, dimensione=12, corsivo=False)
+Sp.testo(Q(top3[0]), "prospettiva", dx=-30, dy=20, colore="rosso", dimensione=12, corsivo=False)
+f.nota(16, 404, "Il solido (nero) sta sul quadro. I raggi dall'occhio O per le cime arrivano sul quadro più lontano da O₀: la faccia in alto", 13)
+f.nota(16, 422, "in prospettiva (rosso) è più grande della pianta, e gli spigoli verticali sono segmenti sulle rette che escono da O₀.", 13)
+f.salva(nome("b17-spazio-solido-quadro-orizzontale"))
 
-# --- 17.2 Sul foglio: dalle tre fughe a O*, (O)beta, Mx e Mz -------------------------------------
-KZ = 0.78                                   # riduzione del disegno sul foglio
-z = lambda p: (p[0] * KZ, p[1] * KZ)
-f = Figura(820, 520, 220, "Quadro inclinato: O* e il punto di misura Mᵣ, (O)β e il punto di misura Mz", x0=370)
-f._linea(z((-460, yo)), z((560, yo)), "nero", 1.4)
-f.testo(z((560, yo)), "orizzonte", dx=-62, dy=-8, dimensione=12, corsivo=False)
-f._linea(z((-460, 0)), z((560, 0)), "nero", 1.0)
-f.testo(z((-460, 0)), "fondamentale", dx=2, dy=16, dimensione=12, corsivo=False)
-f._linea(z(Fx), z(Fz), "viola", 1.4)
-f._linea(z(Fy), z(Fz), "grigio", 1.0)
-f.testo(z((Fx[0] * 0.3 + Fz[0] * 0.7, Fx[1] * 0.3 + Fz[1] * 0.7)), "fuga di β", dx=10, dy=12, colore="viola",
-        dimensione=12, corsivo=False)
-# altezze del triangolo (O0 ortocentro)
-f._linea(z(Fz), z((0, yo)), "grigio", 0.8, "3,3")
-f._linea(z(Fy), z(Kb), "grigio", 0.8, "3,3")
-f.punto(z(O0), "O_0", dx=-24, dy=-6)
-# semicirconferenza su FxFy e O*
-c1 = ((Fx[0] + Fy[0]) / 2, yo)
-arco(f, z(c1), KZ * math.dist(Fx, Fy) / 2, 180, 360, "arancio", 1, "5,3")
-f._linea(z(Fx), z(Os), "arancio", 1.2)
-f._linea(z(Fy), z(Os), "arancio", 1.2)
-ang_retto(f, z(Os), z(Fx), z(Fy))
-f.punto(z(Os), "O*", dx=-30, dy=6, colore="arancio")
-# Mx con il compasso: centro Fx, raggio FxO*, fino all'orizzonte
-arco(f, z(Fx), KZ * math.dist(Fx, Os), gradi(Fx, Os), -180, "verde", 1.2, "5,3")
-f.punto(z(Mx), "M_r", dx=-10, dy=-10, colore="verde")
-# (O)beta: sulla semicirconferenza di diametro FxFz (se ne disegna un tratto) e sulla perpendicolare da O0
-c2 = ((Fx[0] + Fz[0]) / 2, (Fx[1] + Fz[1]) / 2)
-ab = gradi(c2, Ob)
-arco(f, z(c2), KZ * math.dist(Fx, Fz) / 2, ab - 35, ab + 35, "arancio", 1, "5,3")
-f._linea(z(O0), z(Ob), "grigio", 0.8, "3,3")
-f._linea(z(Fx), z(Ob), "arancio", 1.2)
-f._linea(z(Fz), z(Ob), "arancio", 1.2)
-ang_retto(f, z(Ob), z(Fx), z(Fz))
-f.punto(z(Ob), "(O)_β", dx=8, dy=14, colore="arancio")
-# Mz con il compasso: centro Fz, raggio Fz(O)beta, sulla fuga di beta
-arco(f, z(Fz), KZ * math.dist(Fz, Ob), gradi(Fz, Ob), gradi(Fz, Mz), "verde", 1.2, "5,3")
-f.punto(z(Mz), "M_z", dx=-30, dy=0, colore="verde")
-f.punto(z(Fx), "F_x", dx=-4, dy=-10)
-f.punto(z(Fy), "F_y", dx=-6, dy=-10)
-f.punto(z(Fz), "F_z", dx=10, dy=10, colore="viola")
-f.nota(16, 484, "O₀ è l'ortocentro del triangolo FxFyFz. O* sta sulla semicirconferenza di diametro FxFy, sulla verticale di O₀: arco da Fx → Mᵣ.", 13)
-f.nota(16, 502, "(O)β sta sulla semicirconferenza di diametro FxFz, sulla perpendicolare da O₀ a FxFz: arco da Fz → Mz, sulla fuga di β.", 13)
-f.salva(nome("b17-quadro-inclinato-o-ribaltato-e-punti-di-misura"))
+# =====================================================================
+# Di lato: la squadretta in vera forma (perche' la cima cresce)
+# =====================================================================
+d, h, b = 210.0, 75.0, 190.0
+Lp_x = b * d / (d - h)
+f = Figura(820, 320, 240, "Di lato: la squadretta O O₀ B vista nel suo piano, cioè in vera forma", x0=150)
+f._linea((-120, 0), (640, 0), "nero", 1.8)
+f.testo((640, 0), "quadro (= geometrale)", dx=-150, dy=-8, dimensione=12, corsivo=False)
+poligono(f, [(0, 0), (0, d), (b, 0)], "#d9a441", 0.18, "#b07d1a", 1.2)
+f._linea((0, 0), (0, d), "nero", 1.6)
+f._linea((b, 0), (b, h), "rosso", 3)
+f._linea((0, d), (Lp_x, 0), "verde", 1.6)
+ang_retto(f, (0, 0), (1, 0), (0, 1))
+ang_retto(f, (b, 0), (0, 0), (b, 1))
+f.punto((0, d), "O", dx=-20, dy=0)
+f.punto((0, 0), "O_0", dx=-26, dy=18)
+f.punto((b, 0), "B", dx=-6, dy=18)
+f.punto((b, h), "L", dx=8, dy=-4, colore="rosso")
+f.punto((Lp_x, 0), "L′", dx=-4, dy=18, colore="verde")
+f.testo((0, d / 2), "d", dx=-16, dy=4)
+f.testo((b, h / 2), "h", dx=8, dy=4, colore="rosso")
+f.testo((b / 2, 0), "O₀B", dx=-14, dy=18, dimensione=13)
+f.nota(16, 290, "Il raggio da O per L arriva sul quadro in L′, oltre B: la cima dello spigolo in prospettiva è più lontana da O₀ del piede.", 13)
+f.nota(16, 308, "Ribaltare la squadretta sul foglio vuol dire disegnarla così, in vera forma: O diventa O*, L diventa L*.", 13)
+f.salva(nome("b17-di-lato-perche-cresce"))
 
+# =====================================================================
+# Passo per passo
+# =====================================================================
+dP, hP = 170.0, 38.0
+baseP = [(-105.0, -72.0), (-40.0, -72.0), (-40.0, -25.0), (-105.0, -25.0)]   # A B C D
+topP = [prosp((x, y, hP), dP) for x, y in baseP]                            # E F G H
+for p in topP:
+    assert math.dist(O0, p) < dP
+OsP, FsP, FpP = ribalta(baseP[1], dP, hP, -1)
+assert vicino(FpP, topP[1], 1e-6)
+# costruzione con le parallele
+Ep = interseca(FpP, (FpP[0] + 1, FpP[1]), O0, baseP[0])
+Gp = interseca(FpP, (FpP[0], FpP[1] + 1), O0, baseP[2])
+Hp = interseca(Ep, (Ep[0], Ep[1] + 1), O0, baseP[3])
+assert vicino(Ep, topP[0], 1e-6) and vicino(Gp, topP[2], 1e-6) and vicino(Hp, topP[3], 1e-6)
+vistaP = facce_viste(baseP)
 
-# =============================================================================================
-# PROSPETTIVA CENTRALE: la stanza (stessi dati della sbobina)
-# =============================================================================================
-W, HR, L = 5.0, 3.0, 3.0
-d, h, xe = 6.0, 1.5, 2.5
-a1, a2 = 0.8, 2.0
-dav, hf = 1.0, 2.2
-x3, x4, hp = 1.3, 2.3, 2.4
-sp = 0.4
-spp = 0.8
+TITOLI = {
+    1: "Passo 1 · La pianta in scala, O₀ e il cerchio di distanza",
+    2: "Passo 2 · La squadretta ribaltata: O* sulla perpendicolare a O₀B",
+    3: "Passo 3 · L'altezza ribaltata in B: F*, e il raggio O*F* che dà F′",
+    4: "Passo 4 · L'omotetia di centro O₀: E′, G′, H′ con le parallele",
+}
+NOTE = {
+    1: ("La pianta ABCD si disegna in scala, così com'è: sta sul quadro. Si fissa O₀, il piede della perpendicolare dall'occhio,",
+        "e si traccia il cerchio di distanza, di centro O₀ e raggio d. Il disegno deve restare dentro il cerchio."),
+    2: ("Si sceglie uno spigolo, quello per B, e si traccia la retta O₀B. In O₀ si manda la perpendicolare a O₀B e si stacca d:",
+        "è O*, sul cerchio di distanza. Il triangolo O₀ B O* è la squadretta ribaltata sul foglio."),
+    3: ("In B si manda la perpendicolare a O₀B, dalla stessa parte di O*, e si stacca l'altezza vera h: è F*. Il raggio O*F*",
+        "incontra il prolungamento di O₀B in F′: è la cima dello spigolo per B in prospettiva."),
+    4: ("Da F′ le parallele ad AB e a BC fino alle rette O₀A e O₀C: E′ e G′. Da E′ la parallela a BC fino a O₀D: H′.",
+        "Si ripassano gli spigoli visti; quelli nascosti (dietro la faccia superiore) si tratteggiano."),
+}
+for passo in (1, 2, 3, 4):
+    f = Figura(820, 450, 215, TITOLI[passo], x0=400)
+    arco(f, O0, dP, 0, 360, "grigio", 1, "4,3")
+    f.punto(O0, "O_0", dx=8, dy=-8)
+    if passo == 1:
+        f.testo((dP * 0.7, dP * 0.72), "cerchio di distanza", dx=6, dy=-4, colore="grigio", dimensione=12,
+                corsivo=False)
+        f._linea(O0, (dP, 0), "grigio", 0.9)
+        f.testo((dP / 2, 0), "d", dx=-4, dy=-6)
+    if passo >= 2:
+        f._linea(O0, (FpP[0] * 1.15, FpP[1] * 1.15), "nero" if passo < 4 else "grigio", 1.0 if passo < 4 else 0.8,
+                 None if passo < 4 else "3,3")
+        poligono(f, [O0, baseP[1], OsP], "#d9a441", 0.20 if passo == 2 else 0.08, "#b07d1a", 1.2 if passo == 2 else 0.8)
+        if passo == 2:
+            ang_retto(f, O0, baseP[1], OsP)
+            f.testo(((O0[0] + OsP[0]) / 2, (O0[1] + OsP[1]) / 2), "d", dx=-4, dy=-8)
+        f.punto(OsP, "O*", dx=8, dy=14, colore="arancio")
+    if passo >= 3:
+        f._linea(baseP[1], FsP, "rosso", 2.4 if passo == 3 else 1.2, None if passo == 3 else "4,3")
+        f._linea(OsP, FpP, "verde", 1.4 if passo == 3 else 1.0, None if passo == 3 else "4,3")
+        if passo == 3:
+            ang_retto(f, baseP[1], O0, FsP)
+            f.testo(((baseP[1][0] + FsP[0]) / 2, (baseP[1][1] + FsP[1]) / 2), "h", dx=-2, dy=18, colore="rosso")
+        f.punto(FsP, "F*", dx=6, dy=16, colore="rosso")
+        dx, dy = fuori(FpP, 16)
+        f.punto(FpP, "F′", dx=dx, dy=dy, colore="rosso")
+    if passo == 4:
+        for p in topP:
+            f._linea(O0, p, "grigio", 0.8, "3,3")
+        f._linea(FpP, Ep, "grigio", 0.8, "3,3")
+        for i in range(4):
+            a, bb = baseP[i], baseP[(i + 1) % 4]
+            p, q = topP[i], topP[(i + 1) % 4]
+            if vistaP[i]:
+                poligono(f, [a, bb, q, p], "#c0392b", 0.12)
+            f._linea(p, q, "rosso", 2.2)
+        for i in range(4):
+            v = vistaP[i] or vistaP[i - 1]
+            f._linea(baseP[i], topP[i], "rosso", 2.0 if v else 1.2, None if v else "5,4")
+        for P, n in zip(topP, ("E′", "F′", "G′", "H′")):
+            if n != "F′":
+                dx, dy = fuori(P, 16)
+                f.punto(P, n, dx=dx, dy=dy, colore="rosso")
+    for i in range(4):
+        a, bb = baseP[i], baseP[(i + 1) % 4]
+        if passo == 4 and not vistaP[i]:
+            f._linea(a, bb, "nero", 1.2, "5,4")
+        else:
+            f._linea(a, bb, "nero", 2.0)
+    for P, n in zip(baseP, "ABCD"):
+        dx, dy = fuori(P, 14, -1)
+        f.punto(P, n, dx=dx, dy=dy)
+    f.nota(16, 414, NOTE[passo][0], 13)
+    f.nota(16, 432, NOTE[passo][1], 13)
+    f.salva(nome(f"b17-passo-{passo}"))
 
-
-def P(X, Y, Z=0.0):
-    k = d / (d + Y)
-    return (xe + (X - xe) * k, h + (Z - h) * k)
-
-
-O0c = (xe, h)
-Ms, Md = (xe - d, h), (xe + d, h)
-
-# --- 17.3 Nello spazio: la stanza, il quadro sulla parete di fondo, l'occhio --------------------
-s3 = 44.0
-f = Figura(800, 470, 0, "Nello spazio: la stanza con il quadro sulla parete di fondo", x0=0)
-Sp = Spazio(f, (0.42, -1.0, 0.62), s3)
-# centra il disegno nel riquadro
-_pts = [Sp.p(q) for q in [(-2.6, 0, -0.2), (W + 2.6, 0, HR + 0.8), (xe, -d, 0), (xe, -d, h), (-2.6, 0, HR + 0.8),
-                          (W + 2.6, 0, -0.2), (0, -L, 0), (W, -L, 0)]]
-_x0, _x1 = min(p[0] for p in _pts), max(p[0] for p in _pts)
-_y0, _y1 = min(p[1] for p in _pts), max(p[1] for p in _pts)
-f.x0 = 400 - (_x0 + _x1) / 2
-f.y_lt = 215 + (_y0 + _y1) / 2
-# quadro (piu' grande della parete)
-Sp.poligono([(-2.6, 0, -0.2), (W + 2.6, 0, -0.2), (W + 2.6, 0, HR + 0.8), (-2.6, 0, HR + 0.8)],
-            "#7fa6c9", 0.10, "#5d88b0", 1)
-Sp.testo((W + 2.6, 0, HR + 0.8), "quadro π", dx=-60, dy=16, colore="#3f6b94", dimensione=13, corsivo=False)
-# pavimento e pareti
-Sp.poligono([(0, 0, 0), (W, 0, 0), (W, -L, 0), (0, -L, 0)], "#c9b98f", 0.25, "#b5a77f")
-Sp.poligono([(0, 0, 0), (0, -L, 0), (0, -L, HR), (0, 0, HR)], "#d97706", 0.10, "#d97706")
-Sp.poligono([(0, 0, 0), (W, 0, 0), (W, 0, HR), (0, 0, HR)], "#2563a8", 0.12, "#2563a8", 2)
-Sp.linea((W, 0, 0), (W, -L, 0), "rosso", 1.2)
-Sp.linea((W, 0, HR), (W, -L, HR), "rosso", 1.2, "4,3")
-Sp.linea((0, 0, HR), (0, -L, HR), "rosso", 1.2)
-Sp.linea((W, 0, HR), (W, 0, 0), "rosso", 1.2)
-# finestra nella parete sinistra, porta nella parete di fondo
-Sp.poligono([(0, -a1, dav), (0, -a2, dav), (0, -a2, hf), (0, -a1, hf)], "#ffffff", 0.9, "rosso", 1.6)
-Sp.poligono([(x3, 0, 0), (x4, 0, 0), (x4, 0, hp), (x3, 0, hp)], "#ffffff", 0.9, "blu", 1.6)
-Sp.testo((0, -a2, dav), "finestra", dx=-56, dy=14, colore="rosso", dimensione=12, corsivo=False)
-Sp.testo((x3, 0, hp), "porta", dx=2, dy=-6, colore="blu", dimensione=12, corsivo=False)
-Sp.testo((x4 + 0.3, 0, 0.5), "parete di fondo = quadro", dx=0, dy=0, colore="blu", dimensione=12, corsivo=False)
-# fondamentale, orizzonte, traccia del piano alfa (parete sinistra)
-Sp.linea((-2.6, 0, 0), (W + 2.6, 0, 0), "nero", 2)
-Sp.testo((W + 2.6, 0, 0), "fondamentale", dx=6, dy=6, dimensione=12, corsivo=False)
-Sp.linea((-2.6, 0, h), (W + 2.6, 0, h), "nero", 1.2)
-Sp.testo((W + 2.6, 0, h), "orizzonte", dx=6, dy=4, dimensione=12, corsivo=False)
-Sp.linea((0, 0, -0.2), (0, 0, HR + 0.8), "nero", 2.6)
-Sp.testo((0, 0, HR + 0.8), "t_α", dx=-22, dy=4)
-Sp.testo((0, -L, HR * 0.85), "α", dx=-22, dy=0, colore="arancio", dimensione=16)
-# occhio e O0
-Eo = (xe, -d, h)
-Sp.linea((xe, -d, 0), Eo, "grigio", 3)
-Sp.punto(Eo, "O", dx=-20, dy=-4)
-Sp.linea(Eo, (xe, 0, h), "nero", 1.1, "6,4")
-Sp.punto((xe, 0, h), "O_0", dx=6, dy=-6)
-Sp.testo((xe, -d * 0.78, h), "d", dx=8, dy=0)
-# la retta di base della parete sinistra, prolungata verso chi guarda, e la parallela per O (va in O0)
-Sp.linea((0, -L, 0), (0, -d + 0.5, 0), "rosso", 1, "4,3")
-f.nota(16, 434, "La parete di fondo sta sul quadro: è in vera grandezza. Gli spigoli della stanza sono perpendicolari al quadro, come OO₀:", 13)
-f.nota(16, 452, "per questo nel disegno vanno tutti in O₀. La parete sinistra sta nel piano verticale α, che taglia il quadro lungo tα.", 13)
-f.salva(nome("b17-spazio-stanza-quadro-sulla-parete-di-fondo"))
-
-# --- 17.4 In pianta: perche' Ms misura la profondita' ------------------------------------------
-s4 = 50.0
-pp = lambda X, Y: (X * s4, Y * s4)
-f = Figura(800, 450, 50, "In pianta: perché il punto di distanza Ms misura le profondità", x0=300)
-f._linea(pp(-5.4, 0), pp(9.4, 0), "nero", 1.8)
-f.testo(pp(9.4, 0), "quadro (in pianta)", dx=-126, dy=-8, dimensione=12, corsivo=False)
-# pareti della stanza (filo interno)
-f._linea(pp(0, 0), pp(0, -L), "rosso", 2.2)
-f._linea(pp(W, 0), pp(W, -L), "rosso", 1.2)
-f._linea(pp(0, 0), pp(W, 0), "blu", 3)
-f.testo(pp(0, -L), "parete sinistra", dx=-50, dy=18, colore="rosso", dimensione=12, corsivo=False)
-f.testo(pp(W / 2, 0), "parete di fondo", dx=-40, dy=-8, colore="blu", dimensione=12, corsivo=False)
-Opl = pp(xe, -d)
-f.punto(Opl, "O", dx=8, dy=4)
-f.costruzione(Opl, pp(xe, 0))
-f.testo(pp(xe, -d * 0.7), "d", dx=6, dy=4)
-Msp = pp(xe - d, 0)
-f._linea(Opl, Msp, "verde", 1.6)
-f.punto(Msp, "M_s", dx=-10, dy=-10, colore="verde")
-arco(f, Opl, 34, 90, 135, "nero", 1, None)
-f.testo(Opl, "45°", dx=-30, dy=-38, dimensione=12, corsivo=False)
-# i punti 1 e 2 sulla parete e le parallele a OMs: arrivano sul quadro alla distanza a e b dall'angolo
-for (aa, nn, ll) in [(a1, "1", "a"), (a2, "2", "b")]:
-    Pk, Tk = pp(0, -aa), pp(-aa, 0)
-    assert abs((Pk[0] - Tk[0]) * (Opl[1] - Msp[1]) - (Pk[1] - Tk[1]) * (Opl[0] - Msp[0])) < 1e-6
-    f._linea(Pk, Tk, "verde", 1.4, "6,3")
-    f.punto(Pk, nn, dx=8, dy=6)
-    f.punto(Tk, None, colore="verde")
-    f.testo(Tk, ll, dx=-4, dy=-8, colore="verde")
-f._linea(pp(-a2, 0), pp(0, 0), "verde", 4)
-f.punto(pp(0, 0), "T", dx=4, dy=-8)
-ang_retto(f, pp(0, 0), pp(0, -1), pp(-1, 0), 9)
-f.nota(16, 400, "La retta OMs forma 45° con il quadro (Ms è il punto di distanza). Le parallele per i punti 1 e 2 formano con la parete", 13)
-f.nota(16, 418, "e con il quadro triangoli rettangoli isosceli: arrivano sul quadro alle distanze a e b dall'angolo T, uguali alle profondità vere.", 13)
-f.nota(16, 436, "Quindi sul foglio 1 sta sulla retta che va da Ms al punto a della fondamentale: Ms è il punto di misura di quelle rette.", 13)
-f.salva(nome("b17-pianta-perche-ms-misura-la-profondita"))
-
-
-# --- 17.5 La stanza passo per passo --------------------------------------------------------------
-s = 48.0
-
-
-def sc(p):
-    return (p[0] * s, p[1] * s)
-
-
-p1, p2 = P(0, -a1), P(0, -a2)
-m1, m2 = (-a1, 0), (-a2, 0)
-assert vicino(interseca(Ms, m1, (0, 0), O0c), p1, 1e-6) and vicino(interseca(Ms, m2, (0, 0), O0c), p2, 1e-6)
-for z in (dav, hf):
-    assert vicino(interseca(O0c, (0, z), p1, (p1[0], 0)), P(0, -a1, z), 1e-6)
-q1 = P(-sp, -a1)
-assert abs(q1[1] - p1[1]) < 1e-9
-r3 = P(x3, spp)
-assert vicino(interseca(Ms, (x3 + spp, 0), (x3, 0), O0c), r3, 1e-6)
-
-passi = [
-    "Passo 1 · la parete di fondo in vera grandezza, orizzonte, O₀, cerchio di distanza, Ms e Md",
-    "Passo 2 · gli spigoli della stanza partono dagli angoli e vanno verso O₀ (si prolungano)",
-    "Passo 3 · le profondità a e b sulla fondamentale, proiettate da Ms: i punti 1 e 2",
-    "Passo 4 · le altezze vere sulla traccia tα, verso O₀: la sagoma della finestra",
-    "Passo 5 · lo spessore del muro in pianta: filo esterno e parallela al quadro da 1",
-    "Passo 6 · la spalla si porta su; davanzale e architrave verso O₀: l'imbotte",
-    "Passo 7 · la porta: lo spessore con Ms, staccato a destra di 3; la spalla di sinistra",
-]
-didascalie = [
-    ("La parete di fondo sta sul quadro: 5 × 3 in scala, con la porta. Orizzonte a 1,5 dalla fondamentale; O₀ al centro.",
-     "Il cerchio di distanza ha centro O₀ e raggio d: dove taglia l'orizzonte ci sono Ms e Md."),
-    ("Gli spigoli di pavimento e soffitto sono perpendicolari al quadro: stanno sulle rette che uniscono gli angoli con O₀.",
-     "Si disegnano verso chi guarda e si prolungano anche oltre il cerchio di distanza: non è un limite fisico."),
-    ("Dall'angolo T (traccia della base della parete sinistra) si staccano sulla fondamentale le profondità vere a e b.",
-     "Si proiettano da Ms sulla base della parete: si trovano 1 e 2. Con Md si staccherebbero dall'altra parte."),
-    ("La traccia tα della parete sinistra è la verticale per T. Su tα si misurano davanzale e cima, in vera grandezza.",
-     "Da lì si va verso O₀; sulle verticali per 1 e 2 ci sono i quattro angoli della finestra: è solo la sagoma."),
-    ("Il filo esterno del muro parte dalla fondamentale, spostato dello spessore, e va verso O₀.",
-     "Dal punto 1 la parallela al quadro resta orizzontale fino al filo esterno: è la pianta della spalla."),
-    ("La spalla si porta su in verticale fino al davanzale e alla cima; da lì le rette perpendicolari al quadro vanno verso O₀.",
-     "Si vedono la spalla dalla parte di 1, il davanzale e l'architrave. La spalla dalla parte di 2 è coperta."),
-    ("I punti 3 e 4 sono sulla fondamentale. Lo spessore del muro (esagerato) si stacca a destra di 3 e si proietta da Ms",
-     "sulla retta 3-O₀. Poi si sale in verticale e si va verso O₀. La porta è a sinistra di O₀: si vede la spalla di sinistra."),
-]
-
-
-def base_stanza(f, spigoli=True):
-    xmin, xmax = -4.0, 9.8
-    f._linea(sc((xmin, 0)), sc((xmax, 0)), "nero", 1.4)
-    f.testo(sc((xmax, 0)), "fondamentale", dx=-84, dy=16, dimensione=12, corsivo=False)
-    f._linea(sc((xmin, h)), sc((xmax, h)), "nero", 1.0)
-    f.testo(sc((xmax, h)), "orizzonte", dx=-60, dy=15, dimensione=12, corsivo=False)
-    arco(f, sc(O0c), d * s, 0, 360)
-    f.punto(sc(O0c), "O_0", dx=6, dy=-8)
-    f.punto(sc(Ms), "M_s", dx=-26, dy=-8, colore="verde")
-    f.punto(sc(Md), "M_d", dx=8, dy=-8, colore="verde")
-    poligono(f, [sc(q) for q in [(0, 0), (W, 0), (W, HR), (0, HR)]], "blu", 0.08, "blu", 2)
-    f.parti.append('<polyline points="' + " ".join("{:.1f},{:.1f}".format(*f._s(sc(q))) for q in
-                   [(x3, 0), (x3, hp), (x4, hp), (x4, 0)]) + '" fill="none" stroke="#2563a8" stroke-width="1.6"/>')
-    if spigoli:
-        for q in [(0, 0), (W, 0), (W, HR), (0, HR)]:
-            far = (O0c[0] + (q[0] - O0c[0]) * 2.25, O0c[1] + (q[1] - O0c[1]) * 2.25)
-            f._linea(sc(q), sc(far), "rosso", 1.6)
-
-
-for i, titolo in enumerate(passi):
-    n = i + 1
-    f = Figura(820, 640, 380, titolo, x0=230)
-    base_stanza(f, spigoli=n >= 2)
-    if n == 2:
-        for q in [(0, 0), (W, 0), (W, HR), (0, HR)]:
-            f._linea(sc(O0c), sc(q), "grigio", 0.8, "2,4")
-    if n >= 3:
-        f.punto(sc((0, 0)), "T", dx=4, dy=16)
-    if n == 3:
-        f._linea(sc(m2), sc((0, 0)), "verde", 3)
-        f.punto(sc(m1), "a", dx=-4, dy=-8, colore="verde")
-        f.punto(sc(m2), "b", dx=-4, dy=-8, colore="verde")
-        f.costruzione(sc(Ms), sc(p1))
-        f.costruzione(sc(Ms), sc(p2))
-    if n >= 3:
-        f.punto(sc(p1), "1", dx=6, dy=16)
-        f.punto(sc(p2), "2", dx=6, dy=16)
-    win = [P(0, -a1, dav), P(0, -a2, dav), P(0, -a2, hf), P(0, -a1, hf)]
-    if n == 4:
-        f._linea(sc((0, -0.5)), sc((0, HR + 0.9)), "nero", 2.2)
-        f.testo(sc((0, HR + 0.9)), "t_α", dx=-22, dy=6)
-        f._linea(sc((0, dav)), sc((0, hf)), "verde", 4)
-        f.testo(sc((0, dav)), "davanzale", dx=6, dy=14, dimensione=11, colore="verde", corsivo=False)
-        f.testo(sc((0, hf)), "cima", dx=6, dy=-5, dimensione=11, colore="verde", corsivo=False)
-        for z in (dav, hf):
-            f.costruzione(sc(O0c), sc(P(0, -a2, z)))
-        for p, a in ((p1, a1), (p2, a2)):
-            f.richiamo(sc(p)[0], sc(p)[1], sc(P(0, -a, hf))[1])
-    if n >= 4:
-        f.figura([sc(q) for q in win], "rosso")
-    if n >= 5:
-        f._linea(sc((-sp, 0)), sc(P(-sp, -a2 - 0.5)), "grigio", 1, "5,3")
-        f.testo(sc(P(-sp, -a2 - 0.5)), "filo esterno", dx=-74, dy=8, dimensione=11, colore="grigio", corsivo=False)
-        f._linea(sc(p1), sc(q1), "verde", 2.5)
-    if n == 5:
-        f.punto(sc((-sp, 0)), None, colore="grigio")
-        f._linea(sc((-sp, 0)), sc((0, 0)), "verde", 3)
-        f.testo(sc((-sp / 2, 0)), "sp", dx=-8, dy=-6, colore="verde", dimensione=11)
-        f._linea(sc(p2), sc(P(-sp, -a2)), "grigio", 1, "3,3")
-    if n >= 6:
-        qa, qb = P(-sp, -a1, dav), P(-sp, -a1, hf)
-        f.richiamo(sc(q1)[0], sc(q1)[1], sc(qa)[1])
-        cd_ = interseca(qa, P(-sp, -a2, dav), p2, (p2[0], 1))
-        ca_ = interseca(qb, P(-sp, -a2, hf), p2, (p2[0], 1))
-        spalla = [P(0, -a1, dav), qa, qb, P(0, -a1, hf)]
-        for poly, op in [(spalla, 0.3), ([P(0, -a1, dav), qa, cd_], 0.15), ([P(0, -a1, hf), qb, ca_], 0.15)]:
-            poligono(f, [sc(q) for q in poly], "rosso", op)
-        for a, b in [(P(0, -a1, dav), qa), (qa, qb), (qb, P(0, -a1, hf)), (qa, cd_), (qb, ca_)]:
-            f._linea(sc(a), sc(b), "rosso", 1.6)
-        if n == 6:
-            f.costruzione(sc(qa), sc(O0c))
-            f.costruzione(sc(qb), sc(O0c))
-    if n == 7:
-        f._linea(sc((x3, 0)), sc((x3 + spp, 0)), "verde", 3)
-        f.punto(sc((x3 + spp, 0)), None, colore="verde")
-        f.costruzione(sc(Ms), sc((x3 + spp, 0)))
-        f.costruzione(sc((x3, 0)), sc(O0c))
-        r3t = P(x3, spp, hp)
-        r4t = interseca(r3t, P(x4, spp, hp), (x4, 0), (x4, 1))
-        poligono(f, [sc(q) for q in [(x3, 0), r3, r3t, (x3, hp)]], "blu", 0.3)
-        poligono(f, [sc(q) for q in [(x3, hp), r3t, r4t]], "blu", 0.15)
-        for a, b in [((x3, 0), r3), (r3, r3t), ((x3, hp), r3t), (r3t, r4t)]:
-            f._linea(sc(a), sc(b), "blu", 1.6)
-        f.punto(sc((x3, 0)), "3", dx=-12, dy=16)
-        f.punto(sc((x4, 0)), "4", dx=4, dy=16)
-    r1, r2 = didascalie[i]
-    f.nota(14, 612, r1, 13)
-    f.nota(14, 630, r2, 13)
-    f.salva(nome(f"b17-stanza-passo-{n}"))
-
-
-# =============================================================================================
-# ESERCIZIO-TIPO: stanza con la porta al centro, la finestra a destra, una cassa per coordinate
-# =============================================================================================
-W2, HR2, L2 = 6.0, 3.0, 4.0
-d2, h2, xe2 = 7.0, 1.5, 3.0
-xp3, xp4, hp2 = 2.3, 3.7, 2.2          # porta a due ante al centro della parete di fondo
-spm = 0.4                              # spessore del muro
-fa1, fa2, fdav, fcima = 1.0, 2.5, 0.9, 2.2   # finestra sulla parete destra
-cx1, cx2, cy1, cy2, cH = 0.8, 1.8, 0.6, 1.4, 0.8   # cassa: X da 0,8 a 1,8; davanti al fondo da 0,6 a 1,4; alta 0,8
-
-
-def P2(X, Y, Z=0.0):
-    k = d2 / (d2 + Y)
-    return (xe2 + (X - xe2) * k, h2 + (Z - h2) * k)
-
-
-O0e = (xe2, h2)
-Mse, Mde = (xe2 - d2, h2), (xe2 + d2, h2)
-# controlli: finestra con Md (a destra dell'angolo destro), porta con Ms e Md, cassa con Ms
-for a in (fa1, fa2):
-    assert vicino(interseca(Mde, (W2 + a, 0), (W2, 0), O0e), P2(W2, -a), 1e-6)
-for x in (xp3, xp4):
-    assert vicino(interseca(Mse, (x + spm, 0), (x, 0), O0e), P2(x, spm), 1e-6)
-assert vicino(interseca(Mde, (xp4 - spm, 0), (xp4, 0), O0e), P2(xp4, spm), 1e-6)
-for x in (cx1, cx2):
-    for y in (cy1, cy2):
-        assert vicino(interseca(Mse, (x - y, 0), (x, 0), O0e), P2(x, -y), 1e-6)
-for z in (fdav, fcima):
-    assert vicino(interseca(O0e, (W2, z), P2(W2, -fa1), (P2(W2, -fa1)[0], 0)), P2(W2, -fa1, z), 1e-6)
-assert vicino(interseca(O0e, (cx2, cH), P2(cx2, -cy2), (P2(cx2, -cy2)[0], 0)), P2(cx2, -cy2, cH), 1e-6)
-
-se = 36.0
-sce = lambda p: (p[0] * se, p[1] * se)
-f = Figura(820, 975, 330, "Esercizio: la stanza con la porta al centro, la finestra a destra e la cassa", x0=300)
-xmin, xmax = -7.2, 13.0
-f._linea(sce((xmin, 0)), sce((xmax, 0)), "nero", 1.4)
-f.testo(sce((xmin, 0)), "fondamentale", dx=2, dy=16, dimensione=12, corsivo=False)
-f._linea(sce((xmin, h2)), sce((xmax, h2)), "nero", 1.0)
-f.testo(sce((xmin, h2)), "orizzonte", dx=2, dy=-6, dimensione=12, corsivo=False)
-arco(f, sce(O0e), d2 * se, 0, 360)
-f.punto(sce(O0e), "O_0", dx=8, dy=18)
-f.punto(sce(Mse), "M_s", dx=-8, dy=-10, colore="verde")
-f.punto(sce(Mde), "M_d", dx=-14, dy=-10, colore="verde")
-# parete di fondo e spigoli fino alla profondita' L2
-poligono(f, [sce(q) for q in [(0, 0), (W2, 0), (W2, HR2), (0, HR2)]], "blu", 0.06, "blu", 2)
-for X, Z in [(0, 0), (W2, 0), (W2, HR2), (0, HR2)]:
-    f._linea(sce((X, Z)), sce(P2(X, -L2, Z)), "rosso", 1.6)
-# porta al centro: tutte e due le spalle e l'imbotte superiore (anche ingrandita in basso)
-pr3, pr4 = P2(xp3, spm), P2(xp4, spm)
-pt3, pt4 = P2(xp3, spm, hp2), P2(xp4, spm, hp2)
-
-
-def porta(tr, sp_=1.5):
-    poligono(f, [tr(q) for q in [(xp3, 0), pr3, pt3, (xp3, hp2)]], "blu", 0.35)
-    poligono(f, [tr(q) for q in [(xp4, 0), pr4, pt4, (xp4, hp2)]], "blu", 0.35)
-    poligono(f, [tr(q) for q in [(xp3, hp2), (xp4, hp2), pt4, pt3]], "blu", 0.18)
-    for a, b in [((xp3, 0), (xp3, hp2)), ((xp3, hp2), (xp4, hp2)), ((xp4, hp2), (xp4, 0)),
-                 ((xp3, 0), pr3), ((xp4, 0), pr4), (pr3, pt3), (pr4, pt4), ((xp3, hp2), pt3), ((xp4, hp2), pt4),
-                 (pt3, pt4), (pr3, pr4)]:
-        f._linea(tr(a), tr(b), "blu", sp_)
-
-
-porta(sce)
-f._linea(sce((xp3, 0)), sce((xp3 + spm, 0)), "verde", 3)
-f.costruzione(sce(Mse), sce(pr3))
-f.punto(sce((xp3, 0)), "3", dx=-12, dy=16)
-f.punto(sce((xp4, 0)), "4", dx=4, dy=16)
-# riquadro: la porta ingrandita
-ZI = 3.5 * se
-ins = lambda p: ((p[0] - xe2) * ZI + 110, p[1] * ZI + 330 - 890)
-poligono(f, [ins(q) for q in [(xp3 - 0.45, -0.12), (xp4 + 0.45, -0.12), (xp4 + 0.45, hp2 + 0.3), (xp3 - 0.45, hp2 + 0.3)]],
-         "#ffffff", 1, "grigio", 1)
-f._linea(ins((xp3 - 0.45, 0)), ins((xp4 + 0.45, 0)), "nero", 1.2)
-porta(ins, 1.8)
-for a in (xp3, xp4):
-    f.costruzione(ins((a, 0)), ins(O0e))
-    f.costruzione(ins((a, hp2)), ins(O0e))
-f.punto(ins(O0e), "O_0", dx=8, dy=-6)
-f.punto(ins((xp3, 0)), "3", dx=-12, dy=16)
-f.punto(ins((xp4, 0)), "4", dx=4, dy=16)
-f.testo(ins((xp3 - 0.45, hp2 + 0.3)), "La porta ingrandita (stessa costruzione)", dx=0, dy=-8, dimensione=12, corsivo=False)
-# finestra sulla parete destra, con Md
-w1, w2 = P2(W2, -fa1), P2(W2, -fa2)
-f._linea(sce((W2, 0)), sce((W2 + fa2, 0)), "verde", 3)
-f.punto(sce((W2 + fa1, 0)), None, colore="verde")
-f.punto(sce((W2 + fa2, 0)), None, colore="verde")
-f.costruzione(sce(Mde), sce(w1))
-f.costruzione(sce(Mde), sce(w2))
-f.punto(sce(w1), "5", dx=6, dy=16)
-f.punto(sce(w2), "6", dx=6, dy=16)
-f._linea(sce((W2, -0.3)), sce((W2, HR2 + 0.7)), "nero", 1.8)
-f.testo(sce((W2, HR2 + 0.7)), "t_γ", dx=4, dy=6)
-f._linea(sce((W2, fdav)), sce((W2, fcima)), "verde", 4)
-for z in (fdav, fcima):
-    f.costruzione(sce(O0e), sce(P2(W2, -fa2, z)))
-fw = [P2(W2, -fa1, fdav), P2(W2, -fa2, fdav), P2(W2, -fa2, fcima), P2(W2, -fa1, fcima)]
-# imbotte della finestra destra: spalla dalla parte di 5 (piu' vicina al quadro), davanzale e architrave
-g1 = P2(W2 + spm, -fa1)
-ga, gb = P2(W2 + spm, -fa1, fdav), P2(W2 + spm, -fa1, fcima)
-gcd = interseca(ga, P2(W2 + spm, -fa2, fdav), w2, (w2[0], 1))
-gca = interseca(gb, P2(W2 + spm, -fa2, fcima), w2, (w2[0], 1))
-f._linea(sce((W2 + spm, 0)), sce(P2(W2 + spm, -fa2 - 0.4)), "grigio", 1, "5,3")
-f._linea(sce(w1), sce(g1), "verde", 2.2)
-f.richiamo(sce(g1)[0], sce(g1)[1], sce(ga)[1])
-for poly, op in [([fw[0], ga, gb, fw[3]], 0.3), ([fw[0], ga, gcd], 0.15), ([fw[3], gb, gca], 0.15)]:
-    poligono(f, [sce(q) for q in poly], "rosso", op)
-f.figura([sce(q) for q in fw], "rosso")
-for a, b in [(fw[0], ga), (ga, gb), (gb, fw[3]), (ga, gcd), (gb, gca)]:
-    f._linea(sce(a), sce(b), "rosso", 1.5)
-# cassa per coordinate: larghezza sulla fondamentale, profondita' con Ms, altezza sulla traccia del piano
-for x in (cx1, cx2):
-    f._linea(sce((x, 0)), sce(P2(x, -cy2)), "grigio", 0.9, "2,3")
-for x, y in [(cx2, cy1), (cx2, cy2)]:
-    f.costruzione(sce(Mse), sce(P2(x, -y)))
-f._linea(sce((cx2 - cy2, 0)), sce((cx2, 0)), "verde", 2.2)
-f.punto(sce((cx2 - cy1, 0)), None, colore="verde")
-f.punto(sce((cx2 - cy2, 0)), None, colore="verde")
-f._linea(sce((cx2, 0)), sce((cx2, cH)), "verde", 3)
-f.costruzione(sce((cx2, cH)), sce(O0e))
-f.punto(sce((cx1, 0)), None)
-f.punto(sce((cx2, 0)), None)
-# la cassa: visibili la faccia davanti, la faccia destra e la faccia di sopra
-C = lambda x, y, z=0.0: P2(x, -y, z)
-fr = [C(cx1, cy2), C(cx2, cy2), C(cx2, cy2, cH), C(cx1, cy2, cH)]
-rt = [C(cx2, cy2), C(cx2, cy1), C(cx2, cy1, cH), C(cx2, cy2, cH)]
-tp = [C(cx1, cy2, cH), C(cx2, cy2, cH), C(cx2, cy1, cH), C(cx1, cy1, cH)]
-for poly, op in [(fr, 0.25), (rt, 0.15), (tp, 0.08)]:
-    poligono(f, [sce(q) for q in poly], "arancio", op, "arancio", 1.8)
-f._linea(sce(C(cx1, cy1)), sce(C(cx2, cy1)), "arancio", 1, "4,3")
-f._linea(sce(C(cx1, cy1)), sce(C(cx1, cy2)), "arancio", 1, "4,3")
-f._linea(sce(C(cx1, cy1)), sce(C(cx1, cy1, cH)), "arancio", 1, "4,3")
-f.testo(sce(C(cx1, cy2, cH)), "cassa", dx=-8, dy=-8, colore="arancio", dimensione=12, corsivo=False)
-f.nota(14, 940, "Porta al centro: si vedono tutte e due le spalle e l'imbotte superiore. Finestra a destra: profondità con Md, altezze su tγ.", 13)
-f.nota(14, 958, "Cassa: larghezza vera sulla fondamentale, profondità con Ms, altezza vera sulla verticale per il suo spigolo sul quadro.", 13)
-f.salva(nome("b17-esercizio-stanza-porta-al-centro"))
+# =====================================================================
+# Esercizio-tipo risolto (centimetri; 1 cm = 20 px)
+# =====================================================================
+K = 20.0
+dE, hE = 10.0, 2.0
+baseE = [(-6.0, -3.5), (-2.0, -3.5), (-2.0, -0.5), (-6.0, -0.5)]       # A B C D in cm, O0 nell'origine
+topE = [prosp((x, y, hE), dE) for x, y in baseE]
+k = dE / (dE - hE)
+assert abs(k - 1.25) < 1e-9
+assert abs(math.dist(topE[0], topE[1]) - 5.0) < 1e-9 and abs(math.dist(topE[1], topE[2]) - 3.75) < 1e-9
+for p in topE:
+    assert math.dist(O0, p) < dE
+OsE, FsE, FpE = ribalta(baseE[1], dE, hE, -1)
+assert vicino(FpE, topE[1], 1e-9)
+print("esercizio: k", k, "F'", FpE, "E'F'", math.dist(topE[0], topE[1]), "F'G'", math.dist(topE[1], topE[2]),
+      "O*", OsE)
+s = lambda p: (p[0] * K, p[1] * K)
+vistaE = facce_viste(baseE)
+f = Figura(820, 480, 236, "Esercizio · Il parallelepipedo a quadro orizzontale (d = 10 cm, h = 2 cm)", x0=420)
+arco(f, O0, dE * K, 0, 360, "grigio", 1, "4,3")
+f._linea(O0, s((FpE[0] * 1.12, FpE[1] * 1.12)), "grigio", 0.9)
+poligono(f, [O0, s(baseE[1]), s(OsE)], "#d9a441", 0.10, "#b07d1a", 0.8)
+f._linea(s(baseE[1]), s(FsE), "rosso", 1.2, "4,3")
+f._linea(s(OsE), s(FpE), "verde", 1.0, "4,3")
+for p in topE:
+    f._linea(O0, s(p), "grigio", 0.8, "3,3")
+for i in range(4):
+    a, bb = baseE[i], baseE[(i + 1) % 4]
+    p, q = topE[i], topE[(i + 1) % 4]
+    if vistaE[i]:
+        poligono(f, [s(a), s(bb), s(q), s(p)], "#c0392b", 0.12)
+    f._linea(s(a), s(bb), "nero", 2.0 if vistaE[i] else 1.2, None if vistaE[i] else "5,4")
+    f._linea(s(p), s(q), "rosso", 2.2)
+for i in range(4):
+    v = vistaE[i] or vistaE[i - 1]
+    f._linea(s(baseE[i]), s(topE[i]), "rosso", 2.0 if v else 1.2, None if v else "5,4")
+for P, n in zip(baseE, "ABCD"):
+    dx, dy = fuori(P, 14, -1)
+    f.punto(s(P), n, dx=dx, dy=dy)
+for P, n in zip(topE, ("E′", "F′", "G′", "H′")):
+    dx, dy = fuori(P, 16)
+    f.punto(s(P), n, dx=dx, dy=dy, colore="rosso")
+f.punto(O0, "O_0", dx=8, dy=-8)
+f.punto(s(OsE), "O*", dx=8, dy=14, colore="arancio")
+f.punto(s(FsE), "F*", dx=6, dy=16, colore="rosso")
+f.nota(16, 452, "Pianta ABCD 4 × 3 cm in scala; O₀ 2 cm a destra e 3,5 cm sopra B. Una sola squadretta (O₀, B, O*) dà F′; poi le parallele.", 13)
+f.nota(16, 470, "La faccia superiore E′F′G′H′ misura 5 × 3,75 cm: è la pianta ingrandita di 1,25 = 10 / (10 − 2) a partire da O₀.", 13)
+f.salva(nome("b17-esercizio-parallelepipedo"))
 print("ok")

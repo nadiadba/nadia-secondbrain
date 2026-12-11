@@ -1,18 +1,17 @@
-"""Schemi per la sbobina di geometria descrittiva del 3 dicembre (17-...):
-le altezze nella prospettiva a quadro inclinato e la prospettiva centrale di una stanza.
+"""Schemi per la sbobina di geometria descrittiva del 1 dicembre (17-prospettiva-quadro-orizzontale):
+la prospettiva a quadro orizzontale.
 
-17a. Quadro inclinato: l'altezza di uno spigolo con il punto di misura Mz delle verticali del piano beta.
-     Il quadro e' inclinato (guardo verso l'alto): le verticali concorrono in Fz. Ogni punto e' calcolato
-     proiettando dal punto di vista sul quadro inclinato (coordinate vere sul quadro), e la costruzione
-     grafica (Mz, traccia di beta) e' controllata con assert.
-17b. La pianta della stanza con il quadro sulla parete di fondo e il punto di vista.
-17c. La prospettiva centrale: parete di fondo in vera grandezza, O0, cerchio di distanza, Ms e Md,
-     la profondita' della finestra (punti 1 e 2) e le altezze sulla traccia del piano della parete.
-17d. Lo spessore del muro: l'imbotte della finestra e della porta.
+Modello: il quadro e' orizzontale e coincide con il geometrale (z = 0); l'occhio O sta alla distanza d sopra
+il quadro, sulla verticale di O0. Nel disegno si usano le coordinate (x, y) del quadro stesso (la pianta vista
+dall'alto, in scala). Un punto P = (x, y, z) va in O0 + (P - O0) * d / (d - z): i punti a terra restano dove
+sono, quelli in alto si allontanano da O0 (omotetia di centro O0).
 
-Prospettiva centrale: X lungo il quadro, Y profondita' (Y < 0 = davanti al quadro, verso chi guarda),
-Z quota. Occhio in (xe, -d, h). Il punto va in (xe + (X - xe) k, h + (Z - h) k) con k = d / (d + Y).
+17a. Nello spazio: la squadretta O O0 B in piedi sul quadro, con lo spigolo BL, e il suo ribaltamento.
+17b. Sul foglio: il ribaltamento della squadretta (O*, L*) e il raggio O*L* che da' L'.
+17c. La parete AB: L' con il ribaltamento, N' con l'omotetia (NL parallelo ad AB).
+17d. La pianta rettangolare: il solido con l'omotetia di centro O0.
 
+Le costruzioni grafiche sono controllate con assert sul calcolo esatto.
 Usa disegni_monge.py senza modificarlo.
 """
 import math
@@ -24,359 +23,277 @@ from disegni_monge import Figura, interseca, COLORI
 OUT = "/Users/nadia/Documents/GitHub/nadia-secondbrain/anno-1/semestre-1/geometria-descrittiva/sbobine/img/"
 
 
+def vicino(p, q, tol=0.01):
+    return math.dist(p, q) < tol
+
+
 def arco(f, c, r, a0, a1, colore="grigio", spessore=1, tratteggio="4,3", n=80):
     pts = []
     for i in range(n + 1):
         a = math.radians(a0 + (a1 - a0) * i / n)
         pts.append(f._s((c[0] + r * math.cos(a), c[1] + r * math.sin(a))))
-    d = "M " + " L ".join(f"{x:.1f} {y:.1f}" for x, y in pts)
+    dd = "M " + " L ".join(f"{x:.1f} {y:.1f}" for x, y in pts)
     dash = f' stroke-dasharray="{tratteggio}"' if tratteggio else ""
-    f.parti.append(f'<path d="{d}" fill="none" stroke="{COLORI.get(colore, colore)}" '
+    f.parti.append(f'<path d="{dd}" fill="none" stroke="{COLORI.get(colore, colore)}" '
                    f'stroke-width="{spessore}"{dash}/>')
 
 
-def bianco(f, y):
-    f.parti.append(f'<rect x="8" y="{y - 15}" width="804" height="22" fill="#ffffff"/>')
+def gradi(c, p):
+    return math.degrees(math.atan2(p[1] - c[1], p[0] - c[0]))
 
 
-def vicino(p, q, tol=0.01):
-    return math.dist(p, q) < tol
-
-
-def poligono(f, punti, colore, opacita=0.15):
+def poligono(f, punti, colore, opacita=0.15, bordo=None, spessore=1.2):
     pts = " ".join("{:.1f},{:.1f}".format(*f._s(p)) for p in punti)
     c = COLORI.get(colore, colore)
-    f.parti.append(f'<polygon points="{pts}" fill="{c}" fill-opacity="{opacita}" stroke="none"/>')
+    b = f' stroke="{COLORI.get(bordo, bordo)}" stroke-width="{spessore}"' if bordo else ' stroke="none"'
+    f.parti.append(f'<polygon points="{pts}" fill="{c}" fill-opacity="{opacita}"{b}/>')
 
 
-# ---------- vettori 3D ----------
+def ang_retto(f, V, P, Q, lato=10):
+    u = ((P[0] - V[0]) / math.dist(P, V), (P[1] - V[1]) / math.dist(P, V))
+    w = ((Q[0] - V[0]) / math.dist(Q, V), (Q[1] - V[1]) / math.dist(Q, V))
+    f.angolo_retto(V, u, w, lato)
+
+
 def sub(a, b): return tuple(x - y for x, y in zip(a, b))
 def add(a, b): return tuple(x + y for x, y in zip(a, b))
 def mul(a, k): return tuple(x * k for x in a)
 def dot(a, b): return sum(x * y for x, y in zip(a, b))
-def cross(a, b): return (a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0])
+
+
+class Spazio:
+    """Proiezione ortogonale vista da una camera in direzione w (dalla scena verso chi guarda)."""
+
+    def __init__(self, f, w, scala=1.0):
+        n = math.sqrt(sum(c * c for c in w))
+        fw = [-c / n for c in w]
+        r = (fw[1], -fw[0], 0.0)
+        rn = math.hypot(r[0], r[1])
+        self.r = (r[0] / rn, r[1] / rn, 0.0)
+        self.u = (self.r[1] * fw[2] - self.r[2] * fw[1], self.r[2] * fw[0] - self.r[0] * fw[2],
+                  self.r[0] * fw[1] - self.r[1] * fw[0])
+        self.f, self.k = f, scala
+
+    def p(self, P):
+        return (self.k * dot(P, self.r), self.k * dot(P, self.u))
+
+    def linea(self, a, b, colore="nero", spessore=1.4, tratteggio=None):
+        self.f._linea(self.p(a), self.p(b), colore, spessore, tratteggio)
+
+    def poligono(self, punti, colore, opacita=0.12, bordo=None, spessore=1):
+        poligono(self.f, [self.p(q) for q in punti], colore, opacita, bordo, spessore)
+
+    def punto(self, P, etichetta=None, dx=6, dy=-6, colore="nero"):
+        self.f.punto(self.p(P), etichetta, dx, dy, colore)
+
+    def testo(self, P, t, dx=6, dy=-6, colore="nero", dimensione=14, corsivo=True):
+        self.f.testo(self.p(P), t, dx, dy, colore, dimensione, corsivo)
+
+
+def prosp(P, O0, d):
+    """Prospettiva a quadro orizzontale: P = (x, y, z) -> punto del quadro."""
+    k = d / (d - P[2])
+    return (O0[0] + (P[0] - O0[0]) * k, O0[1] + (P[1] - O0[1]) * k)
+
+
+def ribalta(O0, B, d, h, verso=1):
+    """Ribaltamento della squadretta O O0 B (con lo spigolo BL alto h) sul quadro, intorno a O0B.
+    Restituisce O*, L* e L' (incontro del raggio O*L* con la retta O0B)."""
+    u = ((B[0] - O0[0]) / math.dist(O0, B), (B[1] - O0[1]) / math.dist(O0, B))
+    n = (u[1] * verso, -u[0] * verso)
+    Os = (O0[0] + n[0] * d, O0[1] + n[1] * d)
+    Ls = (B[0] + n[0] * h, B[1] + n[1] * h)
+    Lp = interseca(Os, Ls, O0, B)
+    return Os, Ls, Lp
 
 
 # =====================================================================
-# 17a. Prospettiva a quadro inclinato dall'alto: l'altezza con Mz
+# 17a. Nello spazio: la squadretta in piedi sul quadro orizzontale
 # =====================================================================
-# Come nell'esercizio della docente «PRO_q inclinato_alto_parallelepipedo2_base»: chi guarda sta in alto,
-# il quadro e' inclinato (la parte alta si allontana), l'orizzonte sta in alto con le fughe Fx e Fy,
-# le verticali concorrono in Fz, sotto la fondamentale.
-S = 1.2                                    # scala del disegno
-hE, Dq, t = 150.0 * S, 100.0 * S, math.radians(40)
-E = (0, 0, hE)                             # occhio
-G0 = (0, Dq, 0.0)                          # punto della fondamentale sotto O0
-ex = (1, 0, 0.0)
-w = (0, math.sin(t), math.cos(t))          # "su" del quadro
-nq = cross(ex, w)
+d3, h3 = 150.0, 60.0
+O03 = (0.0, 0.0, 0.0)
+E = (0.0, 0.0, d3)
+B3 = (150.0, 40.0, 0.0)
+L3 = (150.0, 40.0, h3)
+Lp3 = (*prosp(L3, (0, 0), d3), 0.0)
+# L' sta sulla retta O-L
+t = d3 / (d3 - h3)
+assert vicino(add(E, mul(sub(L3, E), t)), Lp3, 1e-6)
+# ribaltamento intorno a O0B (verso il basso del foglio, cioe' verso y negativo)
+u = (B3[0] / math.hypot(B3[0], B3[1]), B3[1] / math.hypot(B3[0], B3[1]))
+nrib = (u[1], -u[0])
+Os3 = (nrib[0] * d3, nrib[1] * d3, 0.0)
+Ls3 = (B3[0] + nrib[0] * h3, B3[1] + nrib[1] * h3, 0.0)
+assert vicino(interseca(Os3[:2], Ls3[:2], (0, 0), B3[:2]), Lp3[:2], 1e-6)
 
-
-def q2(X):
-    return (dot(sub(X, G0), ex), dot(sub(X, G0), w))
-
-
-def pr(P):
-    s = dot(nq, sub(G0, E)) / dot(nq, sub(P, E))
-    return q2(add(E, mul(sub(P, E), s)))
-
-
-def fuga3(v):
-    lam = dot(nq, sub(G0, E)) / dot(nq, v)
-    return add(E, mul(v, lam))
-
-
-Fz3 = fuga3((0, 0, 1))
-Fz = q2(Fz3)
-assert Fz[1] < 0                            # Fz sotto la fondamentale
-th = math.radians(42)
-ux = (math.cos(th), math.sin(th), 0)        # retta r (lato AB): fuga Fx
-uy = (-math.sin(th), math.cos(th), 0)       # lato AD: fuga Fy
-Fx, Fy = q2(fuga3(ux)), q2(fuga3(uy))
-yo = Fx[1]                                  # quota dell'orizzonte nel disegno
-O0 = q2(sub(E, mul(nq, dot(sub(E, G0), nq))))
-assert abs(Fy[1] - yo) < 1e-6 and abs(O0[0]) < 1e-9 and abs(Fz[0]) < 1e-9
-
-# il parallelepipedo: base ABCD sul geometrale, dietro il quadro; altezza H
-Tr3 = (-95.0 * S, Dq, 0)                    # traccia di r sulla fondamentale
-A3 = add(Tr3, mul(ux, 40 * S))
-B3 = add(A3, mul(ux, 100 * S))
-D3 = add(A3, mul(uy, 60 * S))
-C3 = add(B3, mul(uy, 60 * S))
-H = 95.0 * S
-Tr = q2(Tr3)
-Ap, Bp, Cp, Dp = pr(A3), pr(B3), pr(C3), pr(D3)
-up = lambda P: add(P, (0, 0, H))
-At, Bt, Ct, Dt = pr(up(A3)), pr(up(B3)), pr(up(C3)), pr(up(D3))
-# traccia del piano verticale beta (contiene r): parallela alla fuga Fx-Fz, per Tr
-dbeta = (Fx[0] - Fz[0], Fx[1] - Fz[1])
-lb = math.hypot(*dbeta)
-dbeta = (dbeta[0] / lb, dbeta[1] / lb)      # verso l'alto (da Fz verso Fx)
-s0 = -dot(nq, sub(A3, G0)) / dot(nq, (0, 0, 1))
-TA = q2(add(A3, (0, 0, s0)))                # dove la verticale per A buca il quadro
-assert abs((TA[0] - Tr[0]) * dbeta[1] - (TA[1] - Tr[1]) * dbeta[0]) < 1e-6
-# Mz: sulla fuga di beta, a distanza |occhio-Fz| da Fz; si sceglie il verso che fa tornare la costruzione
-dEF = math.dist(E, Fz3)
-scelta = None
-for sm in (-1, 1):
-    Mz = (Fz[0] + sm * dbeta[0] * dEF, Fz[1] + sm * dbeta[1] * dEF)
-    Ab = interseca(Mz, Ap, Tr, (Tr[0] + dbeta[0], Tr[1] + dbeta[1]))
-    for sh in (1, -1):
-        Hb = (Ab[0] + sh * dbeta[0] * H, Ab[1] + sh * dbeta[1] * H)
-        if vicino(interseca(Mz, Hb, Ap, Fz), At, 0.05):
-            scelta = (Mz, Ab, Hb)
-assert scelta
-Mz, Ab, Hb = scelta
-assert vicino(interseca(At, Fx, Bp, Fz), Bt, 0.05)
-assert vicino(interseca(Bt, Fy, Cp, Fz), Ct, 0.05)
-assert vicino(interseca(At, Fy, Dp, Fz), Dt, 0.05)
-print("17a", "Fz", Fz, "Fx", Fx, "Fy", Fy, "Mz", Mz, "Ab", Ab, "Hb", Hb, "At", At, "Tr", Tr)
-
-xs = [Fx[0], Fy[0], Mz[0]]
-f = Figura(820, 540, 290, "Quadro inclinato dall'alto: l'altezza dello spigolo per A′ con il punto di misura Mz", x0=410)
-f._linea((-400, 0), (400, 0), "nero", 1.6)
-f.testo((400, 0), "fondamentale", dx=-82, dy=16, dimensione=12, corsivo=False)
-f._linea((-400, yo), (400, yo), "nero", 1.2)
-f.testo((400, yo), "orizzonte", dx=-62, dy=-8, dimensione=12, corsivo=False)
-f.punto(O0, "O_0", dx=-12, dy=18)
-f.punto(Fz, "F_z", dx=10, dy=10, colore="viola")
-f.punto(Fx, "F_x", dx=-4, dy=-10)
-f.punto(Fy, "F_y", dx=-6, dy=-10)
-# fuga del piano beta (Fx-Fz) e Mz
-f._linea(Fx, Fz, "viola", 1, "6,4")
-f.testo((Fz[0] + (Fx[0] - Fz[0]) * 0.18, Fz[1] + (Fx[1] - Fz[1]) * 0.18), "fuga di β", dx=10, dy=4,
-        dimensione=12, colore="viola", corsivo=False)
-f.punto(Mz, "M_z", dx=10, dy=4, colore="verde")
-# traccia del piano beta: per Tr, parallela alla fuga
-L1, L2 = -150, 150
-f._linea((Tr[0] + dbeta[0] * L1, Tr[1] + dbeta[1] * L1), (Tr[0] + dbeta[0] * L2, Tr[1] + dbeta[1] * L2), "nero", 2)
-tb = (Tr[0] + dbeta[0] * L1, Tr[1] + dbeta[1] * L1)
-f.testo(tb, "traccia di β", dx=-84, dy=0, dimensione=12, corsivo=False)
-f.punto(Tr, "T_r′", dx=-30, dy=16, colore="rosso")
-# r' e la pianta
-f.retta(Tr, Fx, "rosso", 1.3)
-f.testo(((Tr[0] + Fx[0]) / 2, (Tr[1] + Fx[1]) / 2), "r′", dx=6, dy=14, colore="rosso")
-f._linea(Ap, Fy, "grigio", 0.9, "2,3")
-f._linea(Bp, Fy, "grigio", 0.9, "2,3")
-f._linea(Dp, Fx, "grigio", 0.9, "2,3")
-f.figura([Ap, Bp, Cp, Dp], "blu")
-# le verticali vanno in Fz
-for p in (Ap, Bp, Cp, Dp):
-    f._linea(p, Fz, "grigio", 0.8, "2,4")
-# costruzione dell'altezza
-f.costruzione(Mz, Ab)
-f.costruzione(Mz, Hb)
-f._linea(Ab, Hb, "verde", 4)
-f.punto(Ab, "A_β", dx=-30, dy=4, colore="verde")
-f.punto(Hb, None, colore="verde")
-f.testo(((Ab[0] + Hb[0]) / 2, (Ab[1] + Hb[1]) / 2), "H", dx=-22, dy=-2, colore="verde")
-f.costruzione(At, Fx)
-f._linea(Bt, Fy, "grigio", 0.9, "2,3")
-f._linea(At, Fy, "grigio", 0.9, "2,3")
-# il solido (visto dall'alto: si vede la faccia superiore; base nascosta dietro)
-for a, b in [(Ap, At), (Bp, Bt), (Dp, Dt), (At, Bt), (Bt, Ct), (Ct, Dt), (Dt, At), (Ap, Bp), (Ap, Dp)]:
-    f._linea(a, b, "rosso", 2)
-f._linea(Cp, Ct, "rosso", 1.1, "4,3")
-f._linea(Bp, Cp, "rosso", 1.1, "4,3")
-f._linea(Cp, Dp, "rosso", 1.1, "4,3")
-f.punto(Ap, "A′", 8, 16, "blu")
-f.punto(Bp, "B′", 8, 14, "blu")
-f.punto(At, None, colore="rosso")
-f.nota(14, 532, "A′ da Mz sulla traccia di β (Aβ), si stacca H, si riproietta da Mz sulla retta A′Fz (la verticale per A).", 13)
-f.salva(OUT + "17-quadro-inclinato-altezza-con-mz.svg")
-
+f = Figura(820, 420, 212, "Nello spazio: la squadretta O O₀ B in piedi sul quadro orizzontale", x0=330)
+Sp = Spazio(f, (-0.55, -1.0, 0.62), 1.15)
+xa, xb, ya, yb = -120, 290, -190, 150
+Sp.poligono([(xa, ya, 0), (xb, ya, 0), (xb, yb, 0), (xa, yb, 0)], "#7fa6c9", 0.20, "#5d88b0", 1.2)
+Sp.testo((xb, ya, 0), "quadro orizzontale = geometrale", dx=-250, dy=118, colore="#3f6b94", dimensione=13,
+         corsivo=False)
+# cerchio di distanza sul quadro (centro O0, raggio d)
+pts = [(d3 * math.cos(math.radians(a)), d3 * math.sin(math.radians(a)), 0) for a in range(0, 361, 6)]
+for a, b in zip(pts, pts[1:]):
+    Sp.linea(a, b, "grigio", 0.9, "4,3")
+# la squadretta in piedi: O, O0, B
+Sp.poligono([E, O03, B3], "#d9a441", 0.30, "#b07d1a", 1.2)
+Sp.linea(E, O03, "nero", 1.4)
+Sp.testo((0, 0, d3 * 0.55), "d", dx=-16, dy=0)
+Sp.linea(B3, L3, "rosso", 3)
+Sp.testo((B3[0], B3[1], h3 * 0.5), "h", dx=8, dy=4, colore="rosso")
+# raggio visivo da O per L fino al quadro
+Sp.linea(E, Lp3, "verde", 1.4, "6,3")
+Sp.linea(O03, Lp3, "nero", 1.0)
+# la squadretta ribaltata sul quadro
+Sp.poligono([Os3, O03, B3], "#d9a441", 0.12, "#b07d1a", 1.0)
+Sp.linea(B3, Ls3, "rosso", 1.8, "5,3")
+Sp.linea(Os3, Lp3, "verde", 1.0, "3,3")
+# archi del ribaltamento (da O a O*, da L a L*)
+for P, Q, R in ((E, Os3, d3), (L3, Ls3, h3)):
+    c = O03 if P is E else B3
+    arc = []
+    for i in range(21):
+        a = math.radians(90 * i / 20)
+        arc.append(add(c, add(mul((0, 0, 1), R * math.cos(a)), mul((nrib[0], nrib[1], 0), R * math.sin(a)))))
+    for a, b in zip(arc, arc[1:]):
+        Sp.linea(a, b, "arancio", 1.0, "3,3")
+Sp.punto(E, "O", dx=-20, dy=-4)
+Sp.punto(O03, "O_0", dx=-26, dy=14)
+Sp.punto(B3, "B", dx=6, dy=16)
+Sp.punto(L3, "L", dx=8, dy=-4, colore="rosso")
+Sp.punto(Lp3, "L′", dx=8, dy=-2, colore="verde")
+Sp.punto(Os3, "O*", dx=-10, dy=18, colore="arancio")
+Sp.punto(Ls3, "L*", dx=8, dy=14, colore="rosso")
+f.nota(16, 384, "La squadretta O O₀ B è perpendicolare al quadro: un cateto è O₀B (sul quadro), l'altro è OO₀ (la distanza d). Contiene", 13)
+f.nota(16, 402, "lo spigolo BL. Ribaltandola sul quadro intorno a O₀B, O va in O* e L in L*: il raggio O*L* incontra O₀B in L′.", 13)
+f.salva(OUT + "17-quadro-orizzontale-spazio-squadretta.svg")
 
 # =====================================================================
-# Dati comuni della stanza (in metri)
+# 17b. Sul foglio: il ribaltamento della squadretta e L'
 # =====================================================================
-W, HR, L = 5.0, 3.0, 3.0           # larghezza, altezza, profondita' della stanza
-d, h, xe = 6.0, 1.5, 2.5           # distanza, altezza dell'occhio, punto di vista al centro
-a1, a2 = 0.8, 2.0                  # finestra sulla parete sinistra: punti 1 e 2 (distanza dalla parete di fondo)
-dav, hf = 1.0, 2.2                 # davanzale e cima della finestra
-x3, x4, hp = 1.3, 2.3, 2.4         # porta sulla parete di fondo: punti 3 e 4, altezza
-sp = 0.4                           # spessore del muro (esagerato, come alla lavagna)
-spp = 0.8                          # profondita' del muro della porta, ancora piu' esagerata per vederla
+d, h = 170.0, 55.0
+O0 = (0.0, 0.0)
+B = (85.0, 52.0)
+Os, Ls, Lp = ribalta(O0, B, d, h, 1)
+assert vicino(Lp, prosp((B[0], B[1], h), O0, d), 1e-6)
+assert math.dist(O0, Lp) < d                     # dentro il cerchio di distanza
+print("17b", "O*", Os, "L*", Ls, "L'", Lp)
 
-
-def P(X, Y, Z=0.0):
-    k = d / (d + Y)
-    return (xe + (X - xe) * k, h + (Z - h) * k)
-
-
-O0c = (xe, h)
-Ms, Md = (xe - d, h), (xe + d, h)
-Osc = (xe, h - d)
-
-
-# =====================================================================
-# 17b. La pianta della stanza
-# =====================================================================
-s = 40.0
-g = Figura(820, 330, 60, "La pianta della stanza: il quadro sulla parete di fondo", x0=310)
-
-
-def pp(X, Y):            # pianta: la parete di fondo in alto, chi guarda in basso
-    return (X * s, Y * s)
-
-
-# muri (spessore sp) tratteggiati come alla lavagna, interno pieno
-muro = [(-sp, sp), (W + sp, sp), (W + sp, -L), (W, -L), (W, 0), (0, 0), (0, -L), (-sp, -L)]
-g.parti.append('<polygon points="' + " ".join("{:.1f},{:.1f}".format(*g._s(pp(*q))) for q in muro) +
-               '" fill="#8a8a8a" fill-opacity="0.25" stroke="#1f1f1f" stroke-width="1.4"/>')
-# vani di porta e finestra (bianchi)
-for q in ([(x3, 0), (x4, 0), (x4, sp), (x3, sp)], [(-sp, -a1), (0, -a1), (0, -a2), (-sp, -a2)]):
-    g.parti.append('<polygon points="' + " ".join("{:.1f},{:.1f}".format(*g._s(pp(*r))) for r in q) +
-                   '" fill="#ffffff" stroke="#1f1f1f" stroke-width="1.2"/>')
-g.testo(pp((x3 + x4) / 2, sp), "porta", dx=-14, dy=-8, dimensione=12, corsivo=False)
-g.testo(pp(-sp, -(a1 + a2) / 2), "finestra", dx=-56, dy=4, dimensione=12, corsivo=False)
-g.punto(pp(x3, 0), "3", dx=-4, dy=16)
-g.punto(pp(x4, 0), "4", dx=-4, dy=16)
-g.punto(pp(0, -a1), "1", dx=8, dy=5)
-g.punto(pp(0, -a2), "2", dx=8, dy=5)
-# il quadro sulla parete di fondo
-g._linea(pp(-1.6, 0), pp(W + 1.6, 0), "blu", 2.2)
-g.testo(pp(-1.6, 0), "quadro π", dx=-56, dy=4, dimensione=13, colore="blu", corsivo=False)
-# punto di vista e raggi verso gli spigoli
-Ov = pp(xe, -d)
-g.punto(Ov, "O*", dx=8, dy=4)
-for q in [(0, 0), (W, 0)]:
-    g.costruzione(Ov, pp(*q))
-g._linea(Ov, pp(xe, 0), "grigio", 0.9, "3,3")
-g.testo(pp(xe, -d / 2), "d", dx=6, dy=0)
-g.nota(14, 322, "Il quadro coincide con la parete di fondo; il punto di vista O* è al centro, alla distanza d.", 13)
-g.salva(OUT + "17-prospettiva-centrale-pianta-stanza.svg")
-
+f = Figura(820, 470, 230, "Sul foglio: si ribalta la squadretta e si trova L′, la cima dello spigolo per B", x0=360)
+arco(f, O0, d, 0, 360, "grigio", 1, "4,3")
+f.testo((-d * 0.72, d * 0.72), "cerchio di distanza", dx=-120, dy=-4, colore="grigio", dimensione=12, corsivo=False)
+# retta O0 B prolungata
+f._linea(O0, (Lp[0] * 1.25, Lp[1] * 1.25), "nero", 1.0)
+# la squadretta ribaltata
+poligono(f, [O0, B, Os], "#d9a441", 0.18, "#b07d1a", 1.2)
+ang_retto(f, O0, B, Os)
+ang_retto(f, B, O0, Ls)
+f._linea(B, Ls, "rosso", 2.4)
+f.testo(((B[0] + Ls[0]) / 2, (B[1] + Ls[1]) / 2), "h", dx=8, dy=0, colore="rosso")
+f.testo(((O0[0] + Os[0]) / 2, (O0[1] + Os[1]) / 2), "d", dx=-16, dy=4)
+f._linea(Os, Lp, "verde", 1.4)
+f.punto(O0, "O_0", dx=-28, dy=-4)
+f.punto(B, "B", dx=-16, dy=-6)
+f.punto(Os, "O*", dx=8, dy=12, colore="arancio")
+f.punto(Ls, "L*", dx=8, dy=10, colore="rosso")
+f.punto(Lp, "L′", dx=-26, dy=-6, colore="verde")
+f.nota(16, 418, "1. Retta O₀B. 2. In O₀ la perpendicolare a O₀B, lunga d: O* (sta sul cerchio di distanza). 3. In B la perpendicolare,", 13)
+f.nota(16, 436, "dalla stessa parte, lunga h: L*. 4. Il raggio O*L* incontra il prolungamento di O₀B in L′: la cima dello spigolo è più lontana da O₀.", 13)
+f.salva(OUT + "17-quadro-orizzontale-ribaltamento-o-asterisco.svg")
 
 # =====================================================================
-# 17c. La prospettiva centrale: profondita' e altezze della finestra
+# 17c. La parete AB: L' con il ribaltamento, N' con l'omotetia
 # =====================================================================
-s = 46.0
+A = (-70.0, 62.0)
+Np = prosp((A[0], A[1], h), O0, d)
+# costruzione: da L' la parallela ad AB, fino alla retta O0A
+Np_c = interseca(Lp, (Lp[0] + B[0] - A[0], Lp[1] + B[1] - A[1]), O0, A)
+assert vicino(Np, Np_c, 1e-6)
+assert math.dist(O0, Np) < d
 
-
-def sc(p):
-    return (p[0] * s, p[1] * s)
-
-
-# verifiche: Ms e Md sono i punti di misura delle rette perpendicolari al quadro
-p1, p2 = P(0, -a1), P(0, -a2)
-m1, m2 = (0 - a1, 0), (0 - a2, 0)        # misure staccate sulla fondamentale, verso sinistra
-assert vicino(interseca(Ms, m1, (0, 0), O0c), p1, 1e-6)
-assert vicino(interseca(Ms, m2, (0, 0), O0c), p2, 1e-6)
-assert vicino(interseca(Md, (a1, 0), (0, 0), O0c), p1, 1e-6)    # con Md si stacca dall'altra parte
-# altezze sulla traccia del piano alfa (parete sinistra): la verticale per l'angolo (0, 0)
-for z in (dav, hf):
-    assert vicino(interseca(O0c, (0, z), p1, (p1[0], 0)), P(0, -a1, z), 1e-6)
-    assert vicino(interseca(O0c, (0, z), p2, (p2[0], 0)), P(0, -a2, z), 1e-6)
-
-
-def stanza(f, xmin, xmax):
-    """Parete di fondo in vera grandezza, spigoli verso O0, fondamentale, orizzonte, cerchio, Ms, Md."""
-    f._linea(sc((xmin, 0)), sc((xmax, 0)), "nero", 1.4)
-    f.testo(sc((xmin, 0)), "fondamentale", dx=2, dy=16, dimensione=12, corsivo=False)
-    f._linea(sc((xmin, h)), sc((xmax, h)), "nero", 1.0)
-    f.testo(sc((xmin, h)), "orizzonte", dx=2, dy=-6, dimensione=12, corsivo=False)
-    arco(f, sc(O0c), d * s, 0, 360)
-    f.punto(sc(O0c), "O_0", dx=6, dy=-8)
-    f.punto(sc(Ms), "M_s", dx=-26, dy=-8, colore="verde")
-    f.punto(sc(Md), "M_d", dx=8, dy=-8, colore="verde")
-    # parete di fondo in vera grandezza
-    f.parti.append('<polygon points="' + " ".join("{:.1f},{:.1f}".format(*f._s(sc(q))) for q in
-                   [(0, 0), (W, 0), (W, HR), (0, HR)]) + '" fill="#2563a8" fill-opacity="0.08" '
-                   'stroke="#2563a8" stroke-width="2"/>')
-    # spigoli della stanza: dalla parete di fondo verso chi guarda (si allontanano da O0)
-    for q in [(0, 0), (W, 0), (W, HR), (0, HR)]:
-        far = (O0c[0] + (q[0] - O0c[0]) * 2.0, O0c[1] + (q[1] - O0c[1]) * 2.0)
-        f._linea(sc(q), sc(far), "rosso", 1.6)
-        f._linea(sc(O0c), sc(q), "grigio", 0.7, "2,4")
-
-
-f = Figura(820, 520, 360, "La prospettiva centrale: la finestra con Ms e con la traccia del piano α", x0=300)
-stanza(f, -5.6, 10.4)
-# porta (solo sagoma) sulla parete di fondo
-f.parti.append('<polyline points="' + " ".join("{:.1f},{:.1f}".format(*f._s(sc(q))) for q in
-               [(x3, 0), (x3, hp), (x4, hp), (x4, 0)]) + '" fill="none" stroke="#2563a8" stroke-width="1.6"/>')
-# profondita' dei punti 1 e 2 con Ms
-f._linea(sc(m2), sc((0, 0)), "verde", 3)
-f.punto(sc(m1), "a", dx=-4, dy=18, colore="verde")
-f.punto(sc(m2), "b", dx=-4, dy=18, colore="verde")
-for m, p in [(m1, p1), (m2, p2)]:
-    f.costruzione(sc(Ms), sc(p))
-f.punto(sc(p1), "1", dx=-8, dy=20)
-f.punto(sc(p2), "2", dx=-6, dy=20)
-# traccia del piano alfa (parete sinistra): la verticale per l'angolo, altezze vere
-f._linea(sc((0, -0.6)), sc((0, HR + 0.9)), "nero", 2.2)
-f.testo(sc((0, HR + 0.9)), "t_α", dx=-22, dy=6)
-f._linea(sc((0, dav)), sc((0, hf)), "verde", 4)
-f.testo(sc((0, dav)), "davanzale", dx=6, dy=14, dimensione=11, colore="verde", corsivo=False)
-f.testo(sc((0, hf)), "cima", dx=6, dy=-5, dimensione=11, colore="verde", corsivo=False)
-for z in (dav, hf):
-    f.costruzione(sc(O0c), sc(P(0, -a2, z)))
-for p in (p1, p2):
-    f.richiamo(sc(p)[0], sc(p)[1], sc(P(0, -a1 if p is p1 else -a2, hf))[1])
-win = [P(0, -a1, dav), P(0, -a2, dav), P(0, -a2, hf), P(0, -a1, hf)]
-f.figura([sc(q) for q in win], "rosso")
-f.testo(sc(win[2]), "finestra", dx=-6, dy=-8, dimensione=12, colore="rosso", corsivo=False)
-bianco(f, 512)
-f.nota(14, 512, "La profondità si stacca sulla fondamentale (a, b) e si proietta da Ms; le altezze si misurano su tα e vanno in O₀.", 13)
-f.salva(OUT + "17-prospettiva-centrale-finestra-ms-altezze.svg")
-
+f = Figura(820, 470, 230, "La parete AB: L′ con il ribaltamento, N′ con l'omotetia di centro O₀", x0=380)
+arco(f, O0, d, 0, 360, "grigio", 1, "4,3")
+f._linea(O0, (Lp[0] * 1.2, Lp[1] * 1.2), "grigio", 0.9, "5,4")
+f._linea(O0, (Np[0] * 1.2, Np[1] * 1.2), "grigio", 0.9, "5,4")
+poligono(f, [O0, B, Os], "#d9a441", 0.10, "#b07d1a", 0.8)
+f._linea(B, Ls, "rosso", 1.2, "4,3")
+f._linea(Os, Lp, "verde", 1.0, "4,3")
+# la parete in prospettiva: base AB (vera), cima N'L' (parallela), spigoli verticali verso O0
+poligono(f, [A, B, Lp, Np], "#c0392b", 0.12, None)
+f._linea(A, B, "nero", 2.4)
+f._linea(Np, Lp, "rosso", 2.4)
+f._linea(A, Np, "rosso", 2.0)
+f._linea(B, Lp, "rosso", 2.0)
+f.punto(O0, "O_0", dx=-28, dy=-4)
+f.punto(Os, "O*", dx=8, dy=12, colore="arancio")
+f.punto(Ls, "L*", dx=8, dy=10, colore="rosso")
+f.punto(A, "A", dx=-6, dy=18)
+f.punto(B, "B", dx=4, dy=18)
+f.punto(Lp, "L′", dx=-4, dy=-12, colore="rosso")
+f.punto(Np, "N′", dx=-26, dy=-6, colore="rosso")
+f.nota(16, 418, "La base AB sta sul quadro: resta in vera grandezza. L′ si trova con il ribaltamento della squadretta. N′ no: è un'omotetia di", 13)
+f.nota(16, 436, "centro O₀ e asse all'infinito, quindi N′L′ è parallelo ad AB. Da L′ la parallela ad AB fino alla retta O₀A: lì c'è N′.", 13)
+f.salva(OUT + "17-quadro-orizzontale-parete-omotetia.svg")
 
 # =====================================================================
-# 17d. Lo spessore del muro: finestra e porta
+# 17d. La pianta rettangolare e il solido
 # =====================================================================
-# finestra: la parallela al quadro dal punto 1 (in pianta) fino al filo esterno del muro
-q1 = P(-sp, -a1)
-assert abs(q1[1] - p1[1]) < 1e-9                                # resta orizzontale (parallela al quadro)
-assert vicino(interseca(p1, (p1[0] - 1, p1[1]), (-sp, 0), O0c), q1, 1e-6)
-# porta: profondita' del muro (dietro il quadro) con Ms: la misura si stacca a destra del punto 3
-r3 = P(x3, spp)
-assert vicino(interseca(Ms, (x3 + spp, 0), (x3, 0), O0c), r3, 1e-6)
+d, h = 170.0, 35.0
+base = [(-105.0, -80.0), (-35.0, -80.0), (-35.0, -25.0), (-105.0, -25.0)]   # A B C D
+top = [prosp((x, y, h), O0, d) for x, y in base]                             # E F G H
+for p in top:
+    assert math.dist(O0, p) < d
+# controllo omotetia: i lati in alto sono paralleli a quelli in basso
+for i in range(4):
+    a, b = base[i], base[(i + 1) % 4]
+    p, q = top[i], top[(i + 1) % 4]
+    assert abs((b[0] - a[0]) * (q[1] - p[1]) - (b[1] - a[1]) * (q[0] - p[0])) < 1e-6
+Os, Fs, Fp = ribalta(O0, base[1], d, h, -1)
+assert vicino(Fp, top[1], 1e-6)
 
-f = Figura(820, 520, 360, "Lo spessore del muro: l'imbotte della finestra e della porta", x0=300)
-stanza(f, -5.6, 10.4)
-# finestra: pianta del muro in prospettiva e imbotte
-f._linea(sc((-sp, 0)), sc(P(-sp, -a2 - 0.6)), "grigio", 1, "5,3")   # filo esterno del muro, verso O0
-f.testo(sc(P(-sp, -a2 - 0.6)), "filo esterno", dx=-70, dy=10, dimensione=11, colore="grigio", corsivo=False)
-f._linea(sc(p1), sc(q1), "verde", 2.5)
-f.punto(sc(p1), "1", dx=-8, dy=20)
-f.punto(sc(p2), "2", dx=-6, dy=20)
-f._linea(sc(p2), sc(P(-sp, -a2)), "grigio", 1, "3,3")
-qa, qb = P(-sp, -a1, dav), P(-sp, -a1, hf)
-f.richiamo(sc(q1)[0], sc(q1)[1], sc(qa)[1])
-win = [P(0, -a1, dav), P(0, -a2, dav), P(0, -a2, hf), P(0, -a1, hf)]
-# imbotte visibile: spalla dalla parte del punto 1, davanzale e architrave
-spalla = [P(0, -a1, dav), P(-sp, -a1, dav), P(-sp, -a1, hf), P(0, -a1, hf)]
-# oltre lo spigolo interno del punto 2 il davanzale e l'architrave sono nascosti dal muro
-cd_ = interseca(P(-sp, -a1, dav), P(-sp, -a2, dav), p2, (p2[0], 1))
-ca_ = interseca(P(-sp, -a1, hf), P(-sp, -a2, hf), p2, (p2[0], 1))
-dav_ = [P(0, -a1, dav), P(-sp, -a1, dav), cd_]
-arc_ = [P(0, -a1, hf), P(-sp, -a1, hf), ca_]
-for poly, op in [(spalla, 0.3), (dav_, 0.15), (arc_, 0.15)]:
-    poligono(f, [sc(q) for q in poly], "rosso", op)
-f.figura([sc(q) for q in win], "rosso")
-for a, b in [(P(0, -a1, dav), qa), (qa, qb), (qb, P(0, -a1, hf)), (qa, cd_), (qb, ca_)]:
-    f._linea(sc(a), sc(b), "rosso", 1.6)
-# porta: imbotte con la profondita' del muro dietro il quadro
-f._linea(sc((x3, 0)), sc((x3 + spp, 0)), "verde", 3)
-f.punto(sc((x3 + spp, 0)), None, colore="verde")
-f.costruzione(sc(Ms), sc((x3 + spp, 0)))
-r3t = P(x3, spp, hp)
-r4t = P(x4, spp, hp)
-# oltre la verticale per 4 il fondo del vano e' nascosto dal muro
-r4t = interseca(r3t, r4t, (x4, 0), (x4, 1))
-r4 = interseca(r3, P(x4, spp), (x4, 0), (x4, 1))
-porta_spalla = [(x3, 0), r3, r3t, (x3, hp)]
-porta_arch = [(x3, hp), r3t, r4t]
-poligono(f, [sc(q) for q in porta_spalla], "blu", 0.3)
-poligono(f, [sc(q) for q in porta_arch], "blu", 0.15)
-for a, b in [((x3, 0), (x3, hp)), ((x3, hp), (x4, hp)), ((x4, hp), (x4, 0)),
-             ((x3, 0), r3), (r3, r3t), ((x3, hp), r3t), (r3t, r4t)]:
-    f._linea(sc(a), sc(b), "blu", 1.6)
-f._linea(sc(r3), sc(r4), "blu", 1.2)
-f.punto(sc((x3, 0)), "3", dx=-12, dy=16)
-f.punto(sc((x4, 0)), "4", dx=4, dy=16)
-f.punto(sc(r3), None, colore="blu")
-bianco(f, 512)
-f.nota(14, 512, "Rette parallele al quadro restano orizzontali; quelle perpendicolari vanno in O₀. Lo spessore della porta si misura con Ms.", 13)
-f.salva(OUT + "17-prospettiva-centrale-spessore-muro.svg")
+
+def faccia_vista(i):
+    """La faccia laterale sul lato i-(i+1) si vede se O0 sta dalla parte esterna del lato."""
+    a, b = base[i], base[(i + 1) % 4]
+    c = (sum(p[0] for p in base) / 4, sum(p[1] for p in base) / 4)
+    cr = lambda p: (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0])
+    return cr(O0) * cr(c) < 0
+
+
+viste = [faccia_vista(i) for i in range(4)]
+f = Figura(820, 470, 222, "La pianta rettangolare: il solido con un solo ribaltamento e l'omotetia di centro O₀", x0=400)
+arco(f, O0, d, 0, 360, "grigio", 1, "4,3")
+for p in top:
+    f._linea(O0, p, "grigio", 0.8, "3,3")
+poligono(f, [O0, base[1], Os], "#d9a441", 0.10, "#b07d1a", 0.8)
+f._linea(base[1], Fs, "rosso", 1.2, "4,3")
+f._linea(Os, Fp, "verde", 1.0, "4,3")
+for i in range(4):
+    a, b = base[i], base[(i + 1) % 4]
+    p, q = top[i], top[(i + 1) % 4]
+    if viste[i]:
+        poligono(f, [a, b, q, p], "#c0392b", 0.10)
+    f._linea(a, b, "nero", 2.0 if viste[i] else 1.2, None if viste[i] else "5,4")
+    f._linea(p, q, "rosso", 2.2)
+for i in range(4):
+    vista = viste[i] or viste[i - 1]
+    f._linea(base[i], top[i], "rosso", 2.0 if vista else 1.2, None if vista else "5,4")
+def fuori(P, r, verso=1):
+    ux, uy = (P[0] - O0[0]) / math.dist(P, O0), (P[1] - O0[1]) / math.dist(P, O0)
+    return (verso * r * ux - 6, -verso * r * uy + 5)
+
+
+for P, n in zip(base, "ABCD"):
+    dx, dy = fuori(P, 14, -1)
+    f.punto(P, n, dx=dx, dy=dy)
+for P, n in zip(top, ("E′", "F′", "G′", "H′")):
+    dx, dy = fuori(P, 16)
+    f.punto(P, n, dx=dx, dy=dy, colore="rosso")
+f.punto(O0, "O_0", dx=8, dy=-6)
+f.punto(Os, "O*", dx=8, dy=14, colore="arancio")
+f.punto(Fs, "F*", dx=6, dy=16, colore="rosso")
+f.nota(16, 418, "La pianta ABCD è in scala, sul quadro. Il ribaltamento della squadretta O₀B dà F′; poi da F′ le parallele ai lati della pianta,", 13)
+f.nota(16, 436, "fino alle rette che escono da O₀, danno E′, G′, H′. La faccia superiore è più grande: l'occhio guarda dall'alto e la vede tutta.", 13)
+f.salva(OUT + "17-quadro-orizzontale-pianta-rettangolare.svg")
 print("ok")

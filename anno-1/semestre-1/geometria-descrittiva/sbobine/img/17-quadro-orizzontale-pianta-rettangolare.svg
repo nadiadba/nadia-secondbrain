@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 506" width="820" height="506">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="12" y="24" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#333">La pianta rettangolare: il solido con un solo ribaltamento e l'omotetia di centro O₀</text>
+<g transform="translate(0,36)">
+<path d="M 570.0 222.0 L 569.5 208.7 L 567.9 195.4 L 565.3 182.3 L 561.7 169.5 L 557.1 156.9 L 551.5 144.8 L 544.9 133.2 L 537.5 122.1 L 529.3 111.6 L 520.2 101.8 L 510.4 92.7 L 499.9 84.5 L 488.8 77.1 L 477.2 70.5 L 465.1 64.9 L 452.5 60.3 L 439.7 56.7 L 426.6 54.1 L 413.3 52.5 L 400.0 52.0 L 386.7 52.5 L 373.4 54.1 L 360.3 56.7 L 347.5 60.3 L 334.9 64.9 L 322.8 70.5 L 311.2 77.1 L 300.1 84.5 L 289.6 92.7 L 279.8 101.8 L 270.7 111.6 L 262.5 122.1 L 255.1 133.2 L 248.5 144.8 L 242.9 156.9 L 238.3 169.5 L 234.7 182.3 L 232.1 195.4 L 230.5 208.7 L 230.0 222.0 L 230.5 235.3 L 232.1 248.6 L 234.7 261.7 L 238.3 274.5 L 242.9 287.1 L 248.5 299.2 L 255.1 310.8 L 262.5 321.9 L 270.7 332.4 L 279.8 342.2 L 289.6 351.3 L 300.1 359.5 L 311.2 366.9 L 322.8 373.5 L 334.9 379.1 L 347.5 383.7 L 360.3 387.3 L 373.4 389.9 L 386.7 391.5 L 400.0 392.0 L 413.3 391.5 L 426.6 389.9 L 439.7 387.3 L 452.5 383.7 L 465.1 379.1 L 477.2 373.5 L 488.8 366.9 L 499.9 359.5 L 510.4 351.3 L 520.2 342.2 L 529.3 332.4 L 537.5 321.9 L 544.9 310.8 L 551.5 299.2 L 557.1 287.1 L 561.7 274.5 L 565.3 261.7 L 567.9 248.6 L 569.5 235.3 L 570.0 222.0" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="400.0" y1="222.0" x2="267.8" y2="322.7" stroke="#8a8a8a" stroke-width="0.8" stroke-dasharray="3,3" stroke-linecap="round"/>
+<line x1="400.0" y1="222.0" x2="355.9" y2="322.7" stroke="#8a8a8a" stroke-width="0.8" stroke-dasharray="3,3" stroke-linecap="round"/>
+<line x1="400.0" y1="222.0" x2="355.9" y2="253.5" stroke="#8a8a8a" stroke-width="0.8" stroke-dasharray="3,3" stroke-linecap="round"/>
+<line x1="400.0" y1="222.0" x2="267.8" y2="253.5" stroke="#8a8a8a" stroke-width="0.8" stroke-dasharray="3,3" stroke-linecap="round"/>
+<polygon points="400.0,222.0 365.0,302.0 555.7,290.1" fill="#d9a441" fill-opacity="0.1" stroke="#b07d1a" stroke-width="0.8"/>
+<line x1="365.0" y1="302.0" x2="397.1" y2="316.0" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="4,3" stroke-linecap="round"/>
+<line x1="555.7" y1="290.1" x2="355.9" y2="322.7" stroke="#2e8b57" stroke-width="1.0" stroke-dasharray="4,3" stroke-linecap="round"/>
+<line x1="295.0" y1="302.0" x2="365.0" y2="302.0" stroke="#1f1f1f" stroke-width="1.2" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="267.8" y1="322.7" x2="355.9" y2="322.7" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="365.0,302.0 365.0,247.0 355.9,253.5 355.9,322.7" fill="#c0392b" fill-opacity="0.1" stroke="none"/>
+<line x1="365.0" y1="302.0" x2="365.0" y2="247.0" stroke="#1f1f1f" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="355.9" y1="322.7" x2="355.9" y2="253.5" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="365.0,247.0 295.0,247.0 267.8,253.5 355.9,253.5" fill="#c0392b" fill-opacity="0.1" stroke="none"/>
+<line x1="365.0" y1="247.0" x2="295.0" y2="247.0" stroke="#1f1f1f" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="355.9" y1="253.5" x2="267.8" y2="253.5" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="295.0" y1="247.0" x2="295.0" y2="302.0" stroke="#1f1f1f" stroke-width="1.2" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="267.8" y1="253.5" x2="267.8" y2="322.7" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="295.0" y1="302.0" x2="267.8" y2="322.7" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="365.0" y1="302.0" x2="355.9" y2="322.7" stroke="#c0392b" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="365.0" y1="247.0" x2="355.9" y2="253.5" stroke="#c0392b" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="295.0" y1="247.0" x2="267.8" y2="253.5" stroke="#c0392b" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="295.0" cy="302.0" r="2.8" fill="#1f1f1f"/>
+<text x="300.1" y="298.5" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f1f1f" font-style="italic">A</text>
+<circle cx="365.0" cy="302.0" r="2.8" fill="#1f1f1f"/>
+<text x="364.6" y="294.2" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f1f1f" font-style="italic">B</text>
+<circle cx="365.0" cy="247.0" r="2.8" fill="#1f1f1f"/>
+<text x="370.4" y="243.9" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f1f1f" font-style="italic">C</text>
+<circle cx="295.0" cy="247.0" r="2.8" fill="#1f1f1f"/>
+<text x="302.6" y="248.8" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f1f1f" font-style="italic">D</text>
+<circle cx="267.8" cy="322.7" r="2.8" fill="#c0392b"/>
+<text x="249.1" y="337.4" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-style="italic">E′</text>
+<circle cx="355.9" cy="322.7" r="2.8" fill="#c0392b"/>
+<text x="343.5" y="342.4" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-style="italic">F′</text>
+<circle cx="355.9" cy="253.5" r="2.8" fill="#c0392b"/>
+<text x="336.9" y="267.8" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-style="italic">G′</text>
+<circle cx="267.8" cy="253.5" r="2.8" fill="#c0392b"/>
+<text x="246.2" y="262.2" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-style="italic">H′</text>
+<circle cx="400.0" cy="222.0" r="2.8" fill="#1f1f1f"/>
+<text x="408.0" y="216.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f1f1f" font-style="italic">O<tspan dy="4" font-size="70%">0</tspan><tspan dy="-4"></tspan></text>
+<circle cx="555.7" cy="290.1" r="2.8" fill="#d97706"/>
+<text x="563.7" y="304.1" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d97706" font-style="italic">O*</text>
+<circle cx="397.1" cy="316.0" r="2.8" fill="#c0392b"/>
+<text x="403.1" y="332.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-style="italic">F*</text>
+<text x="16" y="418" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#444">La pianta ABCD è in scala, sul quadro. Il ribaltamento della squadretta O₀B dà F′; poi da F′ le parallele ai lati della pianta,</text>
+<text x="16" y="436" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#444">fino alle rette che escono da O₀, danno E′, G′, H′. La faccia superiore è più grande: l'occhio guarda dall'alto e la vede tutta.</text>
+</g>
+</svg>

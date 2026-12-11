@@ -12,7 +12,7 @@ tags: [geometria-descrittiva, bozza]
 > [!info] Note collegate
 > Sbobina: [[16-prospettiva-occhio-di-formica]]
 >
-> Bozza precedente: [[15-sezioni-di-prisma-e-piramide-e-desargues]] · Bozza successiva: [[17-prospettiva-a-quadro-inclinato-e-centrale]] · Prospettiva, le lezioni prima: [[13-la-prospettiva-e-il-metodo-della-pianta]] · [[14-altezze-e-punto-di-misura-in-prospettiva]]
+> Bozza precedente: [[15-sezioni-di-prisma-e-piramide-e-desargues]] · Bozza successiva: [[17-la-prospettiva-a-quadro-orizzontale]] · Prospettiva, le lezioni prima: [[13-la-prospettiva-e-il-metodo-della-pianta]] · [[14-altezze-e-punto-di-misura-in-prospettiva]]
 >
 > Argomenti collegati: [[02-proiezioni-e-omologia-schema]] · [[12-errori-della-prova-1-e-quadro-verticale]] · [[studio-villa-tugendhat]]
 

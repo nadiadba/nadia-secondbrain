@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 506" width="820" height="506">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="12" y="24" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#333">La parete AB: L′ con il ribaltamento, N′ con l'omotetia di centro O₀</text>
+<g transform="translate(0,36)">
+<path d="M 550.0 230.0 L 549.5 216.7 L 547.9 203.4 L 545.3 190.3 L 541.7 177.5 L 537.1 164.9 L 531.5 152.8 L 524.9 141.2 L 517.5 130.1 L 509.3 119.6 L 500.2 109.8 L 490.4 100.7 L 479.9 92.5 L 468.8 85.1 L 457.2 78.5 L 445.1 72.9 L 432.5 68.3 L 419.7 64.7 L 406.6 62.1 L 393.3 60.5 L 380.0 60.0 L 366.7 60.5 L 353.4 62.1 L 340.3 64.7 L 327.5 68.3 L 314.9 72.9 L 302.8 78.5 L 291.2 85.1 L 280.1 92.5 L 269.6 100.7 L 259.8 109.8 L 250.7 119.6 L 242.5 130.1 L 235.1 141.2 L 228.5 152.8 L 222.9 164.9 L 218.3 177.5 L 214.7 190.3 L 212.1 203.4 L 210.5 216.7 L 210.0 230.0 L 210.5 243.3 L 212.1 256.6 L 214.7 269.7 L 218.3 282.5 L 222.9 295.1 L 228.5 307.2 L 235.1 318.8 L 242.5 329.9 L 250.7 340.4 L 259.8 350.2 L 269.6 359.3 L 280.1 367.5 L 291.2 374.9 L 302.8 381.5 L 314.9 387.1 L 327.5 391.7 L 340.3 395.3 L 353.4 397.9 L 366.7 399.5 L 380.0 400.0 L 393.3 399.5 L 406.6 397.9 L 419.7 395.3 L 432.5 391.7 L 445.1 387.1 L 457.2 381.5 L 468.8 374.9 L 479.9 367.5 L 490.4 359.3 L 500.2 350.2 L 509.3 340.4 L 517.5 329.9 L 524.9 318.8 L 531.5 307.2 L 537.1 295.1 L 541.7 282.5 L 545.3 269.7 L 547.9 256.6 L 549.5 243.3 L 550.0 230.0" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="380.0" y1="230.0" x2="530.8" y2="137.8" stroke="#8a8a8a" stroke-width="0.9" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="380.0" y1="230.0" x2="255.8" y2="120.0" stroke="#8a8a8a" stroke-width="0.9" stroke-dasharray="5,4" stroke-linecap="round"/>
+<polygon points="380.0,230.0 465.0,178.0 468.7,375.0" fill="#d9a441" fill-opacity="0.1" stroke="#b07d1a" stroke-width="0.8"/>
+<line x1="465.0" y1="178.0" x2="493.7" y2="224.9" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="4,3" stroke-linecap="round"/>
+<line x1="468.7" y1="375.0" x2="505.7" y2="153.1" stroke="#2e8b57" stroke-width="1.0" stroke-dasharray="4,3" stroke-linecap="round"/>
+<polygon points="310.0,168.0 465.0,178.0 505.7,153.1 276.5,138.3" fill="#c0392b" fill-opacity="0.12" stroke="none"/>
+<line x1="310.0" y1="168.0" x2="465.0" y2="178.0" stroke="#1f1f1f" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="276.5" y1="138.3" x2="505.7" y2="153.1" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310.0" y1="168.0" x2="276.5" y2="138.3" stroke="#c0392b" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="465.0" y1="178.0" x2="505.7" y2="153.1" stroke="#c0392b" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="380.0" cy="230.0" r="2.8" fill="#1f1f1f"/>
+<text x="352.0" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f1f1f" font-style="italic">O<tspan dy="4" font-size="70%">0</tspan><tspan dy="-4"></tspan></text>
+<circle cx="468.7" cy="375.0" r="2.8" fill="#d97706"/>
+<text x="476.7" y="387.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d97706" font-style="italic">O*</text>
+<circle cx="493.7" cy="224.9" r="2.8" fill="#c0392b"/>
+<text x="501.7" y="234.9" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-style="italic">L*</text>
+<circle cx="310.0" cy="168.0" r="2.8" fill="#1f1f1f"/>
+<text x="304.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f1f1f" font-style="italic">A</text>
+<circle cx="465.0" cy="178.0" r="2.8" fill="#1f1f1f"/>
+<text x="469.0" y="196.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f1f1f" font-style="italic">B</text>
+<circle cx="505.7" cy="153.1" r="2.8" fill="#c0392b"/>
+<text x="501.7" y="141.1" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-style="italic">L′</text>
+<circle cx="276.5" cy="138.3" r="2.8" fill="#c0392b"/>
+<text x="250.5" y="132.3" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-style="italic">N′</text>
+<text x="16" y="418" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#444">La base AB sta sul quadro: resta in vera grandezza. L′ si trova con il ribaltamento della squadretta. N′ no: è un'omotetia di</text>
+<text x="16" y="436" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#444">centro O₀ e asse all'infinito, quindi N′L′ è parallelo ad AB. Da L′ la parallela ad AB fino alla retta O₀A: lì c'è N′.</text>
+</g>
+</svg>

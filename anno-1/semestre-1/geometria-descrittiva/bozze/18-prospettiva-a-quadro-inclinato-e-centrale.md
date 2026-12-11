@@ -10,9 +10,9 @@ tags: [geometria-descrittiva, bozza]
 # La prospettiva a quadro inclinato e la prospettiva centrale di una stanza
 
 > [!info] Note collegate
-> Sbobina: [[17-prospettiva-quadro-inclinato-e-centrale]]
+> Sbobina: [[18-prospettiva-quadro-inclinato-e-centrale]]
 >
-> Bozza precedente: [[16-la-prospettiva-a-occhio-di-formica]] · Prospettiva, le lezioni prima: [[13-la-prospettiva-e-il-metodo-della-pianta]] · [[14-altezze-e-punto-di-misura-in-prospettiva]]
+> Bozza precedente: [[17-la-prospettiva-a-quadro-orizzontale]] · Prospettiva, le lezioni prima: [[13-la-prospettiva-e-il-metodo-della-pianta]] · [[14-altezze-e-punto-di-misura-in-prospettiva]]
 >
 > Argomenti collegati: [[07-il-ribaltamento]] · [[11-assonometria-cavaliera-e-sezioni-dei-solidi]] · [[12-errori-della-prova-1-e-quadro-verticale]] · [[studio-villa-tugendhat]]
 
@@ -45,7 +45,7 @@ Nella prospettiva a quadro inclinato dall'alto, come nell'esercizio della docent
 Quindi, come dice la docente, nella prospettiva a quadro inclinato «verticale significa che va in Fz». Gli spigoli verticali del solido non sono più verticali nel disegno: concorrono tutti in Fz.
 
 > [!example] Disegno 1 · Il disegno nello spazio: con il quadro inclinato le verticali hanno la fuga in Fz
-> ![[b17-spazio-quadro-inclinato.svg|620]]
+> ![[b18-spazio-quadro-inclinato.svg|620]]
 >
 > 1. Il quadro è inclinato: la parte alta si allontana dall'occhio O. O₀ è il piede della perpendicolare da O al quadro.
 > 2. Il piano orizzontale per O taglia il quadro lungo l'orizzonte, in alto.
@@ -71,7 +71,7 @@ I punti di misura si trovano poi con il compasso, come sempre:
 In questo modo Mz sta sulla fuga di β, a una distanza da Fz uguale alla distanza vera tra l'occhio e Fz.
 
 > [!example] Disegno 2 · Sul foglio: dalle tre fughe a O*, (O)β, Mᵣ e Mz
-> ![[b17-quadro-inclinato-o-ribaltato-e-punti-di-misura.svg|620]]
+> ![[b18-quadro-inclinato-o-ribaltato-e-punti-di-misura.svg|620]]
 >
 > 1. Le altezze del triangolo Fx Fy Fz si incontrano in O₀.
 > 2. Sulla verticale per O₀, dove taglia la semicirconferenza di diametro Fx Fy, c'è O*. L'arco di centro Fx da O* fino all'orizzonte dà Mᵣ.
@@ -105,7 +105,7 @@ La sequenza delle operazioni è la stessa della pianta. La docente la ripete fac
 Alla fine, dice la docente, basta seguire la logica: è lo stesso identico procedimento della pianta, applicato alle altezze.
 
 > [!example] Disegno 3 · Il disegno alla lavagna: l'altezza dello spigolo con il punto di misura Mz
-> ![[17-quadro-inclinato-altezza-con-mz.svg|620]]
+> ![[18-quadro-inclinato-altezza-con-mz.svg|620]]
 >
 > 1. L'orizzonte sta in alto con Fx e Fy; le verticali vanno in Fz, sotto la fondamentale.
 > 2. La faccia AB sta nel piano β: la fuga di β è la retta Fx Fz, la traccia passa per Tᵣ′ ed è parallela alla fuga.
@@ -143,10 +143,10 @@ Servono sempre la pianta della stanza e il prospetto. Nell'esempio della lezione
 3. si mette il punto di vista O* più o meno al centro, a una distanza tale che nel cerchio di distanza ci stia almeno la porta.
 
 > [!example] Disegno 4 · Il disegno alla lavagna: la pianta con il quadro sulla parete di fondo
-> ![[17-prospettiva-centrale-pianta-stanza.svg|620]]
+> ![[18-prospettiva-centrale-pianta-stanza.svg|620]]
 
 > [!example] Disegno 5 · Il disegno nello spazio: la stanza con il quadro sulla parete di fondo
-> ![[b17-spazio-stanza-quadro-sulla-parete-di-fondo.svg|620]]
+> ![[b18-spazio-stanza-quadro-sulla-parete-di-fondo.svg|620]]
 >
 > 1. La parete di fondo sta sul quadro π: è in vera grandezza, con la porta.
 > 2. L'occhio O sta davanti, alla distanza d dal quadro e all'altezza dell'orizzonte; O₀ è al centro della parete.
@@ -188,7 +188,7 @@ Le rette perpendicolari al quadro hanno quindi due punti di misura, e in questo 
 Perché funziona si vede in pianta (Disegno 6). La retta da O a Ms forma 45° con il quadro: Ms è il punto di distanza. La parallela a OMs condotta da un punto della parete forma con la parete e con il quadro un triangolo rettangolo isoscele, quindi arriva sul quadro a una distanza dall'angolo uguale alla profondità vera del punto. Sul foglio, allora, il punto sta sulla retta che va da Ms a quella misura staccata sulla fondamentale.
 
 > [!example] Disegno 6 · In pianta: perché il punto di distanza Ms misura le profondità
-> ![[b17-pianta-perche-ms-misura-la-profondita.svg|620]]
+> ![[b18-pianta-perche-ms-misura-la-profondita.svg|620]]
 >
 > 1. La retta OMs forma 45° con il quadro.
 > 2. Le parallele a OMs per i punti 1 e 2 della parete sinistra arrivano sul quadro alle distanze a e b dall'angolo T.
@@ -208,17 +208,17 @@ La misura va presa sulla traccia della retta di profondità. In questo caso la t
 Qui si usa Ms, ma è indifferente: con Md le misure si staccherebbero dall'altra parte.
 
 > [!example] Disegno 7 · Passo 1
-> ![[b17-stanza-passo-1.svg|620]]
+> ![[b18-stanza-passo-1.svg|620]]
 >
 > La parete di fondo in vera grandezza (5 × 3, in scala 1:100) con la porta. L'orizzonte a 1,5 dalla fondamentale; O₀ al centro; il cerchio di distanza di raggio d; Ms e Md dove il cerchio taglia l'orizzonte.
 
 > [!example] Disegno 8 · Passo 2
-> ![[b17-stanza-passo-2.svg|620]]
+> ![[b18-stanza-passo-2.svg|620]]
 >
 > Dagli angoli della parete di fondo partono gli spigoli di pavimento e soffitto, sulle rette che passano per O₀. Si prolungano verso chi guarda, anche oltre il cerchio di distanza.
 
 > [!example] Disegno 9 · Passo 3
-> ![[b17-stanza-passo-3.svg|620]]
+> ![[b18-stanza-passo-3.svg|620]]
 >
 > Da T si staccano sulla fondamentale le profondità a e b; proiettate da Ms sulla base della parete sinistra danno 1 e 2.
 
@@ -235,7 +235,7 @@ Le misure in altezza si prendono sempre sulla traccia del piano verticale. La pa
 Questo però non basta: è soltanto la sagoma della finestra, il suo bordo esterno.
 
 > [!example] Disegno 10 · Passo 4
-> ![[b17-stanza-passo-4.svg|620]]
+> ![[b18-stanza-passo-4.svg|620]]
 >
 > Su tα, la verticale per T, si misurano davanzale e cima in vera grandezza. Da lì si va verso O₀; sulle verticali per 1 e 2 ci sono gli angoli della finestra.
 
@@ -258,12 +258,12 @@ La regola essenziale è questa: si lavora sulla pianta, si disegna la pianta del
 Un'altra cosa importante: non si prende mai tutto lo spessore del muro, perché si arriva all'infisso. Si disegna dallo spigolo fino all'infisso; e si vede solo la parte non coperta.
 
 > [!example] Disegno 11 · Passo 5
-> ![[b17-stanza-passo-5.svg|620]]
+> ![[b18-stanza-passo-5.svg|620]]
 >
 > Il filo esterno del muro parte dalla fondamentale, spostato dello spessore, e va verso O₀. Dal punto 1 la parallela al quadro, orizzontale, arriva al filo esterno: è la pianta della spalla.
 
 > [!example] Disegno 12 · Passo 6
-> ![[b17-stanza-passo-6.svg|620]]
+> ![[b18-stanza-passo-6.svg|620]]
 >
 > La spalla si porta su in verticale; dal davanzale e dalla cima le rette perpendicolari al quadro vanno verso O₀. Si vedono la spalla dalla parte di 1, il davanzale e l'architrave.
 
@@ -281,7 +281,7 @@ Nell'esempio la porta è a sinistra del centro, quindi la spalla di destra non s
 Alla lavagna anche questa profondità è un po' esagerata.
 
 > [!example] Disegno 13 · Passo 7
-> ![[b17-stanza-passo-7.svg|620]]
+> ![[b18-stanza-passo-7.svg|620]]
 >
 > Lo spessore del muro della porta (esagerato) si stacca sulla fondamentale a destra di 3 e si proietta da Ms sulla retta 3-O₀. Poi si sale in verticale e si va verso O₀ dallo spigolo in alto. Si vede la spalla di sinistra.
 
@@ -294,7 +294,7 @@ La misura si stacca sempre sulla fondamentale, ma la proiezione si fa una volta 
 Lo schema della sbobina riassume la finestra e la porta in un solo disegno:
 
 > [!example] Disegno 14 · Il disegno alla lavagna: lo spessore del muro nella finestra e nella porta
-> ![[17-prospettiva-centrale-spessore-muro.svg|620]]
+> ![[18-prospettiva-centrale-spessore-muro.svg|620]]
 
 ### Un elemento in mezzo alla stanza: per coordinate
 
@@ -315,7 +315,7 @@ La registrazione finisce proprio mentre la docente avverte di stare attenti a do
 > - Finestra sulla parete destra: da 1 m a 2,5 m dalla parete di fondo, davanzale a 0,9 m, cima a 2,2 m.
 > - Cassa appoggiata sul pavimento: da 0,8 m a 1,8 m dalla parete sinistra, da 0,6 m a 1,4 m dalla parete di fondo, alta 0,8 m.
 >
-> ![[b17-esercizio-stanza-porta-al-centro.svg|620]]
+> ![[b18-esercizio-stanza-porta-al-centro.svg|620]]
 
 > [!success]- Soluzione
 > Risultato: la stanza del disegno. La parete di fondo è un rettangolo di 6 × 3 cm in vera grandezza; gli spigoli della stanza vanno in O₀. Della porta, che è al centro, si vedono tutte e due le spalle e l'imbotte superiore, molto sottili (nel riquadro in basso sono ingrandite). Della finestra a destra si vedono la spalla dalla parte del quadro, il davanzale e l'architrave. Della cassa si vedono la faccia davanti, la faccia destra e la faccia di sopra.
