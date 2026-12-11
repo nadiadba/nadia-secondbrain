@@ -14,7 +14,7 @@ tags: [geometria-descrittiva, sbobina]
 > [!info] Note collegate
 > Bozza: [[18-prospettiva-a-quadro-inclinato-e-centrale]]
 >
-> Sbobina precedente: [[17-prospettiva-quadro-orizzontale]]
+> Sbobina precedente: [[17-prospettiva-quadro-orizzontale]] · Successiva: [[19-quadro-inclinato-tavole-e-correzione-prova-2]]
 >
 > Argomenti collegati: [[14-prospettiva-altezze-e-punto-di-misura]] (le altezze sulla traccia del piano e il punto di misura) · [[13-prospettiva-metodo-della-pianta]] (la prospettiva con la pianta: O₀, O* e cerchio di distanza)
 

@@ -12,7 +12,7 @@ tags: [geometria-descrittiva, bozza]
 > [!info] Note collegate
 > Sbobina: [[18-prospettiva-quadro-inclinato-e-centrale]]
 >
-> Bozza precedente: [[17-la-prospettiva-a-quadro-orizzontale]] · Prospettiva, le lezioni prima: [[13-la-prospettiva-e-il-metodo-della-pianta]] · [[14-altezze-e-punto-di-misura-in-prospettiva]]
+> Bozza precedente: [[17-la-prospettiva-a-quadro-orizzontale]] · Bozza successiva: [[19-quadro-inclinato-dall-alto-tavole-ed-errori-della-prova-2]] · Prospettiva, le lezioni prima: [[13-la-prospettiva-e-il-metodo-della-pianta]] · [[14-altezze-e-punto-di-misura-in-prospettiva]]
 >
 > Argomenti collegati: [[07-il-ribaltamento]] · [[11-assonometria-cavaliera-e-sezioni-dei-solidi]] · [[12-errori-della-prova-1-e-quadro-verticale]] · [[studio-villa-tugendhat]]
 
