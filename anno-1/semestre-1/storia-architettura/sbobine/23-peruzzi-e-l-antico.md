@@ -12,7 +12,7 @@ tags: [storia-architettura, sbobina]
 > Trascrizione automatica con Whisper della registrazione di Nadia, in una sola parte. Il contenuto è fedele alle parole della professoressa: sono stati corretti gli errori di trascrizione (soprattutto i nomi propri, controllati sulle slide «25_Peruzzi.pdf») e tolte le parti fuori tema; dove la registrazione è incomprensibile il testo è stato lasciato più breve. I titoli servono per ritrovare gli argomenti a colpo d'occhio. La registrazione è parziale: manca la prima metà della lezione, che secondo le slide era dedicata a Peruzzi in cantiere con Raffaello, alla Villa Chigi presso Siena, alla Villa Farnesina e al suo committente Agostino Chigi (facciata verso il giardino, ordini architettonici, Sala di Galatea, Loggia di Amore e Psiche, Sala delle Prospettive), alla Rocca di Ostia e alla fortuna della Colonna Traiana, al taccuino di viaggio di Peruzzi e ai suoi disegni di Terracina, Ferento e Todi. La registrazione comincia alla fine del commento ai nicchioni di Todi.
 
 > [!info] Note collegate
-> Bozza: [[23-baldassarre-peruzzi]] · Sbobina precedente: [[22-raffaello-architetto]]
+> Bozza: [[23-baldassarre-peruzzi]] · Sbobina precedente: [[22-raffaello-architetto]] · Successiva: [[24-giulio-romano-e-la-casa-dell-artista]]
 >
 > Argomenti collegati: [[10-pantheon-da-agrippa-ad-adriano]] · [[06-potere-imperiale-spettacolo-pompei]] · [[03-roma-foro-e-fori-imperiali]] · [[07-residenza-romana-palatino-domus-aurea]] · [[17-romanico-in-italia-da-venezia-a-tuscania]] · [[04-via-appia-cecilia-metella-massenzio]]
 

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 576" width="820" height="576">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="12" y="24" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#333">Quadro inclinato dall'alto: l'altezza dello spigolo per A′ con il punto di misura Mz</text>
+<g transform="translate(0,36)">
+<line x1="10.0" y1="290.0" x2="810.0" y2="290.0" stroke="#1f1f1f" stroke-width="1.6" stroke-linecap="round"/>
+<text x="728.0" y="306.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f1f1f">fondamentale</text>
+<line x1="10.0" y1="55.0" x2="810.0" y2="55.0" stroke="#1f1f1f" stroke-width="1.2" stroke-linecap="round"/>
+<text x="748.0" y="47.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f1f1f">orizzonte</text>
+<circle cx="410.0" cy="229.2" r="2.8" fill="#1f1f1f"/>
+<text x="398.0" y="247.2" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f1f1f" font-style="italic">O<tspan dy="4" font-size="70%">0</tspan><tspan dy="-4"></tspan></text>
+<circle cx="410.0" cy="476.7" r="2.8" fill="#7b4fa0"/>
+<text x="420.0" y="486.7" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#7b4fa0" font-style="italic">F<tspan dy="4" font-size="70%">z</tspan><tspan dy="-4"></tspan></text>
+<circle cx="711.0" cy="55.0" r="2.8" fill="#1f1f1f"/>
+<text x="707.0" y="45.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f1f1f" font-style="italic">F<tspan dy="4" font-size="70%">x</tspan><tspan dy="-4"></tspan></text>
+<circle cx="166.0" cy="55.0" r="2.8" fill="#1f1f1f"/>
+<text x="160.0" y="45.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f1f1f" font-style="italic">F<tspan dy="4" font-size="70%">y</tspan><tspan dy="-4"></tspan></text>
+<line x1="711.0" y1="55.0" x2="410.0" y2="476.7" stroke="#7b4fa0" stroke-width="1" stroke-dasharray="6,4" stroke-linecap="round"/>
+<text x="474.2" y="404.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#7b4fa0">fuga di β</text>
+<circle cx="597.7" cy="213.8" r="2.8" fill="#2e8b57"/>
+<text x="607.7" y="217.8" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e8b57" font-style="italic">M<tspan dy="4" font-size="70%">z</tspan><tspan dy="-4"></tspan></text>
+<line x1="208.8" y1="412.1" x2="383.2" y2="167.9" stroke="#1f1f1f" stroke-width="2" stroke-linecap="round"/>
+<text x="124.8" y="412.1" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f1f1f">traccia di β</text>
+<circle cx="296.0" cy="290.0" r="2.8" fill="#c0392b"/>
+<text x="266.0" y="306.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-style="italic">T<tspan dy="4" font-size="70%">r</tspan><tspan dy="-4"></tspan>′</text>
+<line x1="296.0" y1="290.0" x2="711.0" y2="55.0" stroke="#c0392b" stroke-width="1.3" stroke-linecap="round"/>
+<text x="509.5" y="186.5" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-style="italic">r′</text>
+<line x1="340.0" y1="265.1" x2="166.0" y2="55.0" stroke="#8a8a8a" stroke-width="0.9" stroke-dasharray="2,3" stroke-linecap="round"/>
+<line x1="417.7" y1="221.1" x2="166.0" y2="55.0" stroke="#8a8a8a" stroke-width="0.9" stroke-dasharray="2,3" stroke-linecap="round"/>
+<line x1="313.9" y1="233.6" x2="711.0" y2="55.0" stroke="#8a8a8a" stroke-width="0.9" stroke-dasharray="2,3" stroke-linecap="round"/>
+<polygon points="340.0,265.1 417.7,221.1 386.8,200.8 313.9,233.6" fill="#2563a8" fill-opacity="0.12" stroke="#2563a8" stroke-width="1.8"/>
+<line x1="340.0" y1="265.1" x2="410.0" y2="476.7" stroke="#8a8a8a" stroke-width="0.8" stroke-dasharray="2,4" stroke-linecap="round"/>
+<line x1="417.7" y1="221.1" x2="410.0" y2="476.7" stroke="#8a8a8a" stroke-width="0.8" stroke-dasharray="2,4" stroke-linecap="round"/>
+<line x1="386.8" y1="200.8" x2="410.0" y2="476.7" stroke="#8a8a8a" stroke-width="0.8" stroke-dasharray="2,4" stroke-linecap="round"/>
+<line x1="313.9" y1="233.6" x2="410.0" y2="476.7" stroke="#8a8a8a" stroke-width="0.8" stroke-dasharray="2,4" stroke-linecap="round"/>
+<line x1="597.7" y1="213.8" x2="309.4" y2="271.2" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="597.7" y1="213.8" x2="375.7" y2="178.4" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="309.4" y1="271.2" x2="375.7" y2="178.4" stroke="#2e8b57" stroke-width="4" stroke-linecap="round"/>
+<circle cx="309.4" cy="271.2" r="2.8" fill="#2e8b57"/>
+<text x="279.4" y="275.2" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e8b57" font-style="italic">A<tspan dy="4" font-size="70%">β</tspan><tspan dy="-4"></tspan></text>
+<circle cx="375.7" cy="178.4" r="2.8" fill="#2e8b57"/>
+<text x="320.5" y="222.8" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e8b57" font-style="italic">H</text>
+<line x1="307.7" y1="167.6" x2="711.0" y2="55.0" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="420.2" y1="136.2" x2="166.0" y2="55.0" stroke="#8a8a8a" stroke-width="0.9" stroke-dasharray="2,3" stroke-linecap="round"/>
+<line x1="307.7" y1="167.6" x2="166.0" y2="55.0" stroke="#8a8a8a" stroke-width="0.9" stroke-dasharray="2,3" stroke-linecap="round"/>
+<line x1="340.0" y1="265.1" x2="307.7" y2="167.6" stroke="#c0392b" stroke-width="2" stroke-linecap="round"/>
+<line x1="417.7" y1="221.1" x2="420.2" y2="136.2" stroke="#c0392b" stroke-width="2" stroke-linecap="round"/>
+<line x1="313.9" y1="233.6" x2="278.6" y2="144.5" stroke="#c0392b" stroke-width="2" stroke-linecap="round"/>
+<line x1="307.7" y1="167.6" x2="420.2" y2="136.2" stroke="#c0392b" stroke-width="2" stroke-linecap="round"/>
+<line x1="420.2" y1="136.2" x2="380.4" y2="123.4" stroke="#c0392b" stroke-width="2" stroke-linecap="round"/>
+<line x1="380.4" y1="123.4" x2="278.6" y2="144.5" stroke="#c0392b" stroke-width="2" stroke-linecap="round"/>
+<line x1="278.6" y1="144.5" x2="307.7" y2="167.6" stroke="#c0392b" stroke-width="2" stroke-linecap="round"/>
+<line x1="340.0" y1="265.1" x2="417.7" y2="221.1" stroke="#c0392b" stroke-width="2" stroke-linecap="round"/>
+<line x1="340.0" y1="265.1" x2="313.9" y2="233.6" stroke="#c0392b" stroke-width="2" stroke-linecap="round"/>
+<line x1="386.8" y1="200.8" x2="380.4" y2="123.4" stroke="#c0392b" stroke-width="1.1" stroke-dasharray="4,3" stroke-linecap="round"/>
+<line x1="417.7" y1="221.1" x2="386.8" y2="200.8" stroke="#c0392b" stroke-width="1.1" stroke-dasharray="4,3" stroke-linecap="round"/>
+<line x1="386.8" y1="200.8" x2="313.9" y2="233.6" stroke="#c0392b" stroke-width="1.1" stroke-dasharray="4,3" stroke-linecap="round"/>
+<circle cx="340.0" cy="265.1" r="2.8" fill="#2563a8"/>
+<text x="348.0" y="281.1" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2563a8" font-style="italic">A′</text>
+<circle cx="417.7" cy="221.1" r="2.8" fill="#2563a8"/>
+<text x="425.7" y="235.1" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2563a8" font-style="italic">B′</text>
+<circle cx="307.7" cy="167.6" r="2.8" fill="#c0392b"/>
+<text x="14" y="532" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#444">A′ da Mz sulla traccia di β (Aβ), si stacca H, si riproietta da Mz sulla retta A′Fz (la verticale per A).</text>
+</g>
+</svg>

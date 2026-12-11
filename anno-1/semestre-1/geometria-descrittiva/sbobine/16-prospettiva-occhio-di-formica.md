@@ -14,7 +14,7 @@ tags: [geometria-descrittiva, sbobina]
 > [!info] Note collegate
 > Bozza: [[16-la-prospettiva-a-occhio-di-formica]]
 >
-> Sbobina precedente: [[15-prospettiva-esercitazione-e-ripasso-sezioni]]
+> Sbobina precedente: [[15-prospettiva-esercitazione-e-ripasso-sezioni]] · Successiva: [[17-prospettiva-quadro-inclinato-e-centrale]]
 >
 > Argomenti collegati: [[13-prospettiva-metodo-della-pianta]] (la prospettiva con la pianta) · [[02-proiezioni-e-omologia]] (le proiezioni dal centro proprio)
 
