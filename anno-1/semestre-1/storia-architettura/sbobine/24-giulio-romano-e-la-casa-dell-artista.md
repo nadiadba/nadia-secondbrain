@@ -12,7 +12,7 @@ tags: [storia-architettura, sbobina]
 > Trascrizione automatica con Whisper della registrazione di Nadia, in una sola parte (circa 1 ora e 23 minuti). Il contenuto è fedele alle parole della professoressa: sono stati corretti gli errori di trascrizione (soprattutto i nomi propri, controllati sulle slide «25_Giulio Romano.pdf») e tolte le parti fuori tema; dove la registrazione è incomprensibile il testo è stato lasciato più breve. I titoli servono per ritrovare gli argomenti a colpo d'occhio. La registrazione comincia a lezione già iniziata, nel mezzo della descrizione di Palazzo Te: dai riferimenti nel testo si capisce che prima la professoressa aveva parlato di Giulio Romano a Roma (la sua casa romana, Villa Turini al Gianicolo), del trasferimento a Mantova alla corte di Federico II Gonzaga, della scelta del luogo secondo Vasari e dei due prospetti di Palazzo Te rivolti verso la città.
 
 > [!info] Note collegate
-> Sbobina precedente: [[23-peruzzi-e-l-antico]] · Successiva: [[25-antonio-da-sangallo-il-giovane-e-palazzo-farnese]]
+> Bozza: [[24-giulio-romano-e-palazzo-te]] · Sbobina precedente: [[23-peruzzi-e-l-antico]] · Successiva: [[25-antonio-da-sangallo-il-giovane-e-palazzo-farnese]]
 >
 > Argomenti collegati: [[22-raffaello-pittore-e-architetto]] · [[23-baldassarre-peruzzi]] · [[21-bramante-giulio-ii-e-il-belvedere]] · [[20-brunelleschi-e-alberti]] · [[01-ordini-architettonici]] · [[03-roma-foro-e-fori-imperiali]] · [[17-romanico-in-italia-da-venezia-a-tuscania]] · [[10-pantheon-da-agrippa-ad-adriano]]
 

@@ -70,6 +70,7 @@ Un PDF per ogni argomento, che raccoglie più lezioni.
 - [[21-bramante-giulio-ii-e-il-belvedere|Bramante: Giulio II, il Cortile del Belvedere e i palazzi]]: la corte di Urbino, l'incisione Prevedari e San Satiro, il chiostro di Santa Maria della Pace, il Tempietto e il dorico archeologico, il Belvedere e i modelli di Palestrina e Plinio, il Laocoonte, la scala elicoidale, Palazzo Castellesi, il Palazzo dei Tribunali.
 - [[22-raffaello-pittore-e-architetto|Raffaello pittore e architetto]]: le architetture dipinte delle Stanze vaticane, la lettera a Leone X, la Cappella Chigi, i palazzetti romani e il modello di Palazzo Caprini, Villa Madama e la villa di Plinio.
 - [[23-baldassarre-peruzzi|Baldassarre Peruzzi]]: dalla Farnesina e dai disegni dell'antico (Ostia, Terracina, Ferento, Todi) ai progetti sulle rovine di Roma, il Sacco del 1527 e Palazzo Massimo alle Colonne.
+- [[24-giulio-romano-e-palazzo-te|Giulio Romano: da Roma a Palazzo Te e la casa dell'artista]]: Giulio a Roma (Battesimo di Costantino, Villa Turini Lante, Palazzo Stati Cenci Maccarani, la casa romana), Palazzo Te e la «nuova e stravagante maniera» (il triglifo che scivola, le colonne rustiche, la Sala dei Giganti), il laterizio finto di pietra, la casa di Mantova e le case degli artisti da Zuccari e Bertani a Rubens e John Soane.
 
 Per l'esercitazione e il taccuino:
 
