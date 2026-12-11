@@ -12,7 +12,7 @@ tags: [storia-architettura, sbobina]
 > Trascrizione automatica con Whisper della registrazione di Nadia, in una sola parte (circa 1 ora e 25 minuti). Il contenuto è fedele alle parole della professoressa: sono stati corretti gli errori di trascrizione (soprattutto i nomi propri e le date, controllati sulle slide «26_Antonio da Sangallo il Giovane.pdf») e tolte le parti fuori tema (il microfono, i collegamenti da casa, le chiacchiere sulla sfilata a Palazzo Farnese e su Villa Albani Torlonia); dove la registrazione è incomprensibile il testo è stato lasciato più breve. I titoli servono per ritrovare gli argomenti a colpo d'occhio. La registrazione comincia poco dopo l'inizio della lezione: mancano le prime due slide (il ritratto di Antonio da Sangallo il Giovane, la Rocca di Civita Castellana e lo zio Giuliano da Sangallo) e il testo parte dal ricordo di Villa Madama.
 
 > [!info] Note collegate
-> Sbobina precedente: [[24-giulio-romano-e-la-casa-dell-artista]] · Successiva: [[26-visita-palazzo-venezia-palazzo-farnese]]
+> Bozza: [[25-sangallo-il-giovane-e-palazzo-farnese]] · Sbobina precedente: [[24-giulio-romano-e-la-casa-dell-artista]] · Successiva: [[26-visita-palazzo-venezia-palazzo-farnese]]
 >
 > Argomenti collegati: [[22-raffaello-pittore-e-architetto]] · [[23-baldassarre-peruzzi]] · [[21-bramante-giulio-ii-e-il-belvedere]] · [[08-terme-di-caracalla]] · [[07-residenza-romana-palatino-domus-aurea]] · [[06-potere-imperiale-spettacolo-pompei]] · [[03-roma-foro-e-fori-imperiali]] · [[04-via-appia-cecilia-metella-massenzio]] · [[20-brunelleschi-e-alberti]]
 

@@ -12,7 +12,7 @@ tags: [storia-architettura, sbobina]
 > Trascrizione automatica con Whisper della registrazione di Nadia, in quattro parti. A spiegare non è la professoressa Mattei ma una tutor che accompagna il gruppo: parla della professoressa in terza persona («sul PowerPoint della professoressa Mattei, che ha condiviso con voi su Teams», «la professoressa ha detto») e alla fine dice che andrà a controllare se ci sono altre informazioni per riportarle. Il contenuto è fedele alle sue parole: sono stati corretti gli errori di trascrizione, che erano moltissimi (soprattutto i nomi propri e le date, controllati sulle slide «27_visita palazzi.pdf»), e tolte le frasi incomprensibili; dove la registrazione non si capisce il testo è stato lasciato più breve e i salti sono segnati con [...]. La prima parte (circa 4 minuti e mezzo) comincia a spiegazione di Palazzo Venezia già avviata; la seconda e la terza (circa 9 e 2 minuti) sono quasi senza parlato e non contengono nulla di trascrivibile; la quarta (circa 10 minuti) è l'ultima tappa, la facciata di Palazzo Farnese. I titoli servono per ritrovare gli argomenti a colpo d'occhio.
 
 > [!info] Note collegate
-> Sbobina precedente: [[25-antonio-da-sangallo-il-giovane-e-palazzo-farnese]]
+> Bozza: [[26-visita-ai-palazzi-romani]] · Sbobina precedente: [[25-antonio-da-sangallo-il-giovane-e-palazzo-farnese]]
 >
 > Argomenti collegati: [[20-brunelleschi-e-alberti]] · [[10-pantheon-da-agrippa-ad-adriano]] · [[05-costruzione-nel-mondo-antico]] · [[21-bramante-giulio-ii-e-il-belvedere]] · [[22-raffaello-pittore-e-architetto]] · [[23-baldassarre-peruzzi]]
 
