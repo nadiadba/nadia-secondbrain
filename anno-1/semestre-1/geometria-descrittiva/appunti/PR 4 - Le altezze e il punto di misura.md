@@ -16,7 +16,7 @@ tags: [geometria-descrittiva, appunti, teoria]
 >
 > Bozze delle lezioni: [[14-altezze-e-punto-di-misura-in-prospettiva]] · [[16-la-prospettiva-a-occhio-di-formica]]
 
-Capitolo 4 di 5 della teoria della prospettiva. Lezioni: 19, 24 e 26 novembre.
+Capitolo 4 di 8 della teoria della prospettiva. Lezioni: 19, 24 e 26 novembre.
 
 ## 4.1 Le altezze con lo schema laterale (19 novembre)
 
@@ -172,4 +172,4 @@ La figura si chiude sulle fughe, non sui punti di misura: rette parallele hanno 
 
 Il punto di misura e la lettura degli angoli in O* sono due conseguenze dello stesso ribaltamento del piano d'orizzonte ([[PR 1 - Gli elementi della prospettiva]]); il triangolo isoscele del punto di misura è parente del raggio di rotazione in [[PO 8 - Il ribaltamento]]: in entrambi i casi un compasso riporta una lunghezza vera. La traccia del piano verticale ha lo stesso significato delle tracce dei piani in [[PO 4 - Il piano]]: la retta in cui un piano taglia il piano di proiezione, dove le misure non si deformano.
 
-Il percorso delle lezioni è nella bozza [[14-altezze-e-punto-di-misura-in-prospettiva]]. Le stesse costruzioni si usano nella [[PR 5 - La prospettiva a occhio di formica]], dove però le altezze si misurano dall'orizzonte.
+Il percorso delle lezioni è nella bozza [[14-altezze-e-punto-di-misura-in-prospettiva]]. Le stesse costruzioni si usano nella [[PR 5 - La prospettiva a occhio di formica]], dove però le altezze si misurano dall'orizzonte, nella [[PR 6 - La prospettiva centrale di una stanza]], dove i punti di misura delle rette di profondità sono i punti di distanza, e nella [[PR 8 - La prospettiva a quadro inclinato]], dove il punto di misura Mz serve anche per le altezze.

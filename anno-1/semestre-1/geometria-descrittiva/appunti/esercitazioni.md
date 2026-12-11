@@ -12,11 +12,11 @@ tags: [geometria-descrittiva, appunti, esercizi]
 > [!info] Note collegate
 > Teoria: [[teoria-omologia]] · [[PO 1 - Il metodo di Monge|Proiezioni ortogonali]] · [[AX 1 - Principi e assonometria ortogonale|Assonometria]] · [[PR 1 - Gli elementi della prospettiva|Prospettiva]] · Ripasso per la prova: [[00-ripasso-prova-1]]
 >
-> Bozze delle lezioni: [[01-strumenti-materiali-e-regole]] · [[02-proiezioni-e-omologia-schema]] · [[03-proiezioni-ortogonali-punto-e-rette]] · [[04-rette-e-piani-nelle-varie-posizioni]] · [[05-appartenenza-e-rette-ausiliarie]] · [[06-piani-ausiliari-e-perpendicolarita]] · [[07-il-ribaltamento]] · [[08-il-ribaltamento-del-punto]] · [[09-ribaltamento-del-piano-generico]] · [[10-intersezione-retta-piano-e-segno-di-sezione]] · [[11-assonometria-cavaliera-e-sezioni-dei-solidi]] · [[12-errori-della-prova-1-e-quadro-verticale]] · [[13-la-prospettiva-e-il-metodo-della-pianta]] · [[14-altezze-e-punto-di-misura-in-prospettiva]] · [[15-sezioni-di-prisma-e-piramide-e-desargues]] · [[16-la-prospettiva-a-occhio-di-formica]]
+> Bozze delle lezioni: [[01-strumenti-materiali-e-regole]] · [[02-proiezioni-e-omologia-schema]] · [[03-proiezioni-ortogonali-punto-e-rette]] · [[04-rette-e-piani-nelle-varie-posizioni]] · [[05-appartenenza-e-rette-ausiliarie]] · [[06-piani-ausiliari-e-perpendicolarita]] · [[07-il-ribaltamento]] · [[08-il-ribaltamento-del-punto]] · [[09-ribaltamento-del-piano-generico]] · [[10-intersezione-retta-piano-e-segno-di-sezione]] · [[11-assonometria-cavaliera-e-sezioni-dei-solidi]] · [[12-errori-della-prova-1-e-quadro-verticale]] · [[13-la-prospettiva-e-il-metodo-della-pianta]] · [[14-altezze-e-punto-di-misura-in-prospettiva]] · [[15-sezioni-di-prisma-e-piramide-e-desargues]] · [[16-la-prospettiva-a-occhio-di-formica]] · [[17-la-prospettiva-a-quadro-orizzontale]] · [[18-prospettiva-a-quadro-inclinato-e-centrale]]
 
-Questa pagina raccoglie tutti gli esercizi e le esercitazioni del corso dal 1 ottobre al 26 novembre: quelli svolti in aula, quelli corretti a lezione, le soluzioni della docente dei fogli di esercizi e gli esercizi proposti dalle schede che a lezione non sono stati svolti.
+Questa pagina raccoglie tutti gli esercizi e le esercitazioni del corso dal 1 ottobre al 3 dicembre: quelli svolti in aula, quelli corretti a lezione, le soluzioni della docente dei fogli di esercizi e gli esercizi proposti dalle schede che a lezione non sono stati svolti.
 
-La teoria che serve per risolverli sta nelle pagine [[teoria-omologia]], [[PO 1 - Il metodo di Monge|Proiezioni ortogonali]] (PO 1-11), [[AX 1 - Principi e assonometria ortogonale|Assonometria]] (AX 1-4) e [[PR 1 - Gli elementi della prospettiva|Prospettiva]] (PR 1-5).
+La teoria che serve per risolverli sta nelle pagine [[teoria-omologia]], [[PO 1 - Il metodo di Monge|Proiezioni ortogonali]] (PO 1-11), [[AX 1 - Principi e assonometria ortogonale|Assonometria]] (AX 1-4) e [[PR 1 - Gli elementi della prospettiva|Prospettiva]] (PR 1-8).
 
 Gli esercizi sono divisi per argomento, nell'ordine del corso. Nel titolo di ogni esercizio, tra parentesi, ci sono la data e la provenienza:
 
@@ -1092,11 +1092,11 @@ Il libro ha le sezioni in cavaliera militare nelle applicazioni 3 e 4 delle proi
 
 Gli esercizi di prospettiva vengono da tre fonti:
 
-- le esercitazioni in aula del 17, 19, 24 e 26 novembre, quasi tutte guidate alla lavagna (le registrazioni sono parziali: dove i dati non si sentono, l'esercizio è descritto con una figura semplificata);
-- gli esercizi-tipo delle bozze 13, 14 e 16, con dati inventati per esercitarsi (uno di questi, i due solidi ad altezze diverse, è quello consigliato dalla docente il 26 novembre);
+- le esercitazioni in aula del 17, 19, 24 e 26 novembre e dell'1 e 3 dicembre, quasi tutte guidate alla lavagna (le registrazioni sono parziali: dove i dati non si sentono, l'esercizio è descritto con una figura semplificata);
+- gli esercizi-tipo delle bozze 13, 14, 16, 17 e 18, con dati inventati per esercitarsi (uno di questi, i due solidi ad altezze diverse, è quello consigliato dalla docente il 26 novembre);
 - due esercizi proposti, inventati, sul modello di quanto suggerito a lezione («provate a inventare gli esercizi», «provate figure senza angoli retti»).
 
-La teoria che serve è nelle pagine [[PR 1 - Gli elementi della prospettiva]], [[PR 2 - Traccia e fuga delle rette]], [[PR 3 - Il metodo della pianta]], [[PR 4 - Le altezze e il punto di misura]] e [[PR 5 - La prospettiva a occhio di formica]]. La prospettiva è l'argomento della Prova n. 3, giovedì 17 dicembre.
+La teoria che serve è nelle pagine [[PR 1 - Gli elementi della prospettiva]], [[PR 2 - Traccia e fuga delle rette]], [[PR 3 - Il metodo della pianta]], [[PR 4 - Le altezze e il punto di misura]], [[PR 5 - La prospettiva a occhio di formica]], [[PR 6 - La prospettiva centrale di una stanza]], [[PR 7 - La prospettiva a quadro orizzontale]] e [[PR 8 - La prospettiva a quadro inclinato]]. La prospettiva è l'argomento della Prova n. 3, giovedì 17 dicembre.
 
 Nella prospettiva i punti si scrivono con l'apice (A′ è la prospettiva di A), come nell'omologia; Tᵣ′ è la traccia di r, Fᵣ la fuga, Mᵣ il punto di misura, Aᵣ il punto di r riportato sulla fondamentale.
 
@@ -1296,6 +1296,127 @@ Risultato: i due solidi stanno tutti sopra l'orizzonte; il solido alto spunta di
 > 7. H1 da Fᵣ dà le cime per A′ e B′ del solido basso; H2 da Fᵣ le cime per B′ ed E′ del solido alto.
 > 8. Le altre cime con Fₙ; si ripassano gli spigoli visti e si tratteggiano quelli nascosti.
 
+### 5.6 La prospettiva centrale
+
+La teoria è in [[PR 6 - La prospettiva centrale di una stanza]]. Ms e Md sono i punti di misura delle rette perpendicolari al quadro, cioè i due punti di distanza; T è l'angolo della parete di fondo sulla fondamentale.
+
+#### 5.6.1 La stanza con la finestra a sinistra e la porta sulla parete di fondo (3 dicembre, in aula; misure a scelta)
+
+Dati: la pianta di una stanza con una finestra sulla parete sinistra (punti 1 e 2) e una porta sulla parete di fondo, a sinistra del centro (punti 3 e 4). Il quadro sta sulla parete di fondo; la parete è 5 × 3 m, in scala 1:100; l'occhio è a 1,5 m; O₀ è al centro. Le misure della finestra e lo spessore del muro si scelgono liberamente. Richiesta: la prospettiva centrale della stanza, con lo spessore del muro della finestra e della porta.
+
+Risultato: la parete di fondo è un rettangolo in vera grandezza e tutti gli spigoli della stanza vanno in O₀. Della finestra si vedono la spalla dalla parte di 1, il davanzale e l'architrave; della porta, che è a sinistra del centro, si vedono la spalla di sinistra e l'imbotte superiore.
+
+> [!example] Disegno 194 · La finestra: profondità con Ms e altezze su tα
+> ![[18-prospettiva-centrale-finestra-ms-altezze.svg|620]]
+>
+> 1. Si disegna la parete di fondo in vera grandezza (5 × 3 cm) con la porta; l'orizzonte 1,5 cm sopra la fondamentale; O₀ al centro, sull'orizzonte. Perché: il quadro coincide con la parete di fondo, quindi lì le misure sono vere.
+> 2. Con centro O₀ e raggio d si traccia il cerchio di distanza: dove taglia l'orizzonte ci sono Ms e Md. Perché: sono i punti di misura delle rette perpendicolari al quadro.
+> 3. Dagli angoli della parete di fondo si tracciano gli spigoli della stanza sulle rette per O₀, anche oltre il cerchio di distanza. Perché: sono perpendicolari al quadro, e il cerchio è un limite di metodo, non fisico.
+> 4. Da T si staccano sulla fondamentale le profondità vere a e b delle due mazzette; si proiettano da Ms sulla base della parete sinistra: sono 1 e 2. Perché: T è la traccia della retta di base, e su di essa si misura con il suo punto di misura.
+> 5. Su tα, la verticale per T, si riportano le altezze vere del davanzale e della cima; da lì si va verso O₀ fino alle verticali per 1 e 2: è la sagoma della finestra. Perché: le altezze si misurano sulla traccia del piano verticale della parete.
+
+> [!example] Disegno 195 · Lo spessore del muro nella finestra e nella porta
+> ![[18-prospettiva-centrale-spessore-muro.svg|620]]
+>
+> 1. Finestra: da T si aggiunge sulla fondamentale lo spessore del muro, verso l'esterno, e da lì il filo esterno va verso O₀. Perché: lo spessore si disegna prima in pianta, a terra.
+> 2. Dal punto 1 la parallela al quadro, orizzontale, fino al filo esterno: è la pianta della spalla. Quella dal punto 2 non serve. Perché: le rette parallele al quadro restano parallele al quadro; la spalla dalla parte di 2 è coperta.
+> 3. La spalla si porta su in verticale; dal davanzale e dalla cima si va verso O₀. Si vedono spalla, davanzale e architrave.
+> 4. Porta: da 3 si stacca sulla fondamentale lo spessore del muro (verso destra) e lo si proietta da Ms sulla retta 3-O₀; poi si sale in verticale e si va verso O₀ anche dallo spigolo in alto. Perché: il muro della porta va dietro il quadro con rette perpendicolari al quadro.
+> 5. La porta è a sinistra del centro: si vede solo la spalla di sinistra; l'occhio è più basso della cima della porta, quindi si vede anche l'imbotte superiore.
+
+#### 5.6.2 La stanza con la porta al centro, la finestra a destra e una cassa (esercizio-tipo della bozza 18; dati inventati, non della docente)
+
+Dati: una stanza larga 6 m, alta 3 m e profonda 4 m, in scala 1:100. Il quadro sta sulla parete di fondo; il punto di vista è al centro della stanza, a 7 m dal quadro, con l'occhio a 1,5 m. I muri sono spessi 0,4 m.
+
+- Porta a due ante al centro della parete di fondo: da 2,3 m a 3,7 m dalla parete sinistra, alta 2,2 m.
+- Finestra sulla parete destra: da 1 m a 2,5 m dalla parete di fondo, davanzale a 0,9 m, cima a 2,2 m.
+- Cassa appoggiata sul pavimento: da 0,8 m a 1,8 m dalla parete sinistra, da 0,6 m a 1,4 m dalla parete di fondo, alta 0,8 m.
+
+Richiesta: la prospettiva centrale della stanza.
+
+Risultato: la parete di fondo è un rettangolo di 6 × 3 cm in vera grandezza; gli spigoli della stanza vanno in O₀. Della porta, che è al centro, si vedono tutte e due le spalle e l'imbotte superiore, molto sottili (nel riquadro in basso del disegno sono ingrandite). Della finestra a destra si vedono la spalla dalla parte del quadro, il davanzale e l'architrave. Della cassa si vedono la faccia davanti, la faccia destra e la faccia di sopra.
+
+> [!example] Disegno 196 · La stanza con la porta al centro
+> ![[b18-esercizio-stanza-porta-al-centro.svg|620]]
+>
+> 1. Parete di fondo 6 × 3 cm, fondamentale sulla sua base, orizzonte 1,5 cm sopra, O₀ al centro sull'orizzonte. Perché: il quadro coincide con la parete di fondo; il punto di vista è al centro.
+> 2. Cerchio di distanza di centro O₀ e raggio 7 cm: dove taglia l'orizzonte ci sono Ms e Md.
+> 3. Dagli angoli della parete di fondo gli spigoli della stanza vanno verso O₀, verso chi guarda, per 4 m di profondità (anche oltre il cerchio). Perché: sono perpendicolari al quadro.
+> 4. Porta: 3 e 4 sulla fondamentale, la porta 1,4 × 2,2 cm. Da 3 si stacca lo spessore (0,4 cm) verso destra e lo si proietta da Ms sulla retta 3-O₀; per la spalla di destra si stacca da 4 verso sinistra e si proietta da Md (oppure si va in orizzontale, perché il fondo del vano è parallelo al quadro). Si sale in verticale e si va verso O₀ dagli spigoli in alto. Perché: la porta è al centro, quindi si vedono tutte e due le spalle e, poiché l'occhio sta più in basso della cima della porta, anche l'imbotte superiore.
+> 5. Finestra: la base della parete destra ha la traccia nell'angolo destro T′. Da T′ si staccano sulla fondamentale, verso destra, 1 cm e 2,5 cm; proiettati da Md sulla base della parete danno i punti 5 e 6. Perché: con Md le profondità si staccano dalla parte destra.
+> 6. La traccia tγ della parete destra è la verticale per T′: si riportano davanzale (0,9 cm) e cima (2,2 cm), e da lì si va verso O₀ fino alle verticali per 5 e 6. Perché: le altezze si misurano sulla traccia del piano verticale.
+> 7. Spessore: da T′ si aggiungono 0,4 cm verso destra e da lì il filo esterno va verso O₀. Da 5 la parallela al quadro, orizzontale, fino al filo esterno; la spalla si porta su e dal davanzale e dalla cima si va verso O₀. Perché: le rette parallele al quadro restano parallele al quadro; la spalla dalla parte di 6 è coperta.
+> 8. Cassa, per coordinate: sulla fondamentale si segnano 0,8 cm e 1,8 cm dall'angolo sinistro, e da lì le linee di profondità vanno sulle rette per O₀. Dal punto 1,8 si staccano verso sinistra 0,6 cm e 1,4 cm e si proiettano da Ms sulla linea di profondità: sono gli angoli destri della cassa. Gli angoli sinistri si trovano con le orizzontali. Perché: basta trovare due punti, il resto si tira con le parallele e le fughe.
+> 9. Altezza della cassa: la traccia del piano della faccia destra è la verticale per il punto 1,8 della fondamentale; su di essa si stacca 0,8 cm, si va verso O₀ e ci si ferma sulle verticali degli angoli destri; il resto si chiude con le orizzontali. Si tratteggiano gli spigoli nascosti.
+
+### 5.7 La prospettiva a quadro orizzontale
+
+La teoria è in [[PR 7 - La prospettiva a quadro orizzontale]]. Il quadro coincide con il geometrale: la pianta si disegna in scala e gli spigoli verticali vanno verso O₀. La registrazione della lezione dell'1 dicembre è molto scarsa: le misure degli esercizi in aula non si sentono.
+
+#### 5.7.1 La parete verticale AB (1 dicembre, in aula; misure non nella registrazione)
+
+Dati: la base AB di una parete verticale, disegnata sul foglio (che è il quadro), O₀ e il cerchio di distanza; un'altezza «a piacere». Richiesta: la parete in prospettiva.
+
+Risultato: la parete è il quadrilatero A B L′ N′; la base AB resta in vera grandezza, la cima N′L′ è parallela ad AB e più lunga.
+
+Si risolve con la costruzione del Disegno 186, nella teoria ([[PR 7 - La prospettiva a quadro orizzontale]], 7.4):
+
+1. si tracciano le rette O₀A e O₀B e le si prolungano oltre A e B; perché: gli spigoli verticali sono perpendicolari al quadro e vanno verso O₀;
+2. in O₀ la perpendicolare a O₀B, lunga d, dà O*; in B la perpendicolare dalla stessa parte, lunga quanto l'altezza, dà L*; perché: si ribalta sul foglio la squadretta O O₀ B con dentro lo spigolo;
+3. il raggio O*L*, prolungato, incontra la retta O₀B in L′; perché: L′ sta sulla cerniera, che nel ribaltamento non si muove;
+4. da L′ la parallela ad AB fino alla retta O₀A dà N′; perché: dalla base alla cima c'è un'omotetia di centro O₀ e asse all'infinito, quindi non serve un secondo ribaltamento.
+
+#### 5.7.2 La pianta rettangolare (1 dicembre, in aula; misure a scelta)
+
+Dati: una pianta rettangolare ABCD a scelta, O₀ fuori dalla pianta, la distanza d e l'altezza del solido a scelta. Richiesta: il solido in prospettiva a quadro orizzontale, «con lo stesso ragionamento» della parete, cominciando da una linea.
+
+Risultato: la faccia superiore E′F′G′H′ è un rettangolo come la pianta, più grande; si vedono la faccia superiore e le facce laterali rivolte verso O₀, le altre sono nascoste.
+
+> [!example] Disegno 197 · La pianta rettangolare e il solido
+> ![[17-quadro-orizzontale-pianta-rettangolare.svg|620]]
+>
+> 1. Si disegna la pianta ABCD in scala, si segna O₀ e si traccia il cerchio di distanza. Perché: la pianta sta sul quadro, quindi è in vera grandezza.
+> 2. Si ribalta la squadretta dello spigolo per B: O* sulla perpendicolare a O₀B in O₀, F* sulla perpendicolare in B alta quanto il solido; il raggio O*F* dà F′ sul prolungamento di O₀B. Perché: basta un ribaltamento per trovare la prima cima.
+> 3. Da F′ le parallele ad AB e a BC fino alle rette O₀A e O₀C danno E′ e G′; da E′ la parallela a BC fino alla retta O₀D dà H′. Perché: è un'omotetia di centro O₀, quindi i lati sono paralleli a quelli della pianta.
+> 4. Si ripassano gli spigoli visti; quelli nascosti si tratteggiano e le linee di costruzione restano leggere. Perché: dall'alto si vedono solo le facce rivolte verso O₀; la docente nota che molti hanno calcato troppo.
+
+#### 5.7.3 Il parallelepipedo a quadro orizzontale (esercizio-tipo della bozza 17; dati inventati, non della docente)
+
+Dati: un parallelepipedo a base rettangolare ABCD (AB = 4 cm, BC = 3 cm), alto h = 2 cm, sul geometrale. Il quadro coincide con il geometrale; l'occhio sta 10 cm sopra il quadro (d = 10 cm). O₀ sta 2 cm a destra e 3,5 cm sopra il vertice B; AB è orizzontale sul foglio, con A a sinistra di B, e C sopra B. Richiesta: la prospettiva del parallelepipedo e le misure della faccia superiore in prospettiva.
+
+Risultato: la faccia superiore E′F′G′H′ è un rettangolo di 5 × 3,75 cm, con i lati paralleli a quelli della pianta: è la pianta ingrandita di 1,25 volte a partire da O₀. F′ sta sulla retta O₀B, 0,5 cm a sinistra e 0,875 cm sotto B. Si vedono la faccia superiore e le facce BC e CD; le facce AB e DA sono nascoste.
+
+> [!example] Disegno 198 · Il parallelepipedo a quadro orizzontale
+> ![[b17-esercizio-parallelepipedo.svg|620]]
+>
+> 1. Pianta ABCD in scala, 4 × 3 cm; O₀ 2 cm a destra e 3,5 cm sopra B; cerchio di distanza di raggio 10 cm. Perché: la pianta sta sul quadro.
+> 2. Retta O₀B; in O₀ la perpendicolare a O₀B, verso la parte libera del foglio, lunga 10 cm: O*. Perché: è l'occhio ribaltato con la squadretta O O₀ B.
+> 3. In B la perpendicolare a O₀B, dalla stessa parte di O*, lunga 2 cm: F*. Perché: lo spigolo BF ruota con la squadretta e arriva in vera grandezza.
+> 4. Il raggio O*F*, prolungato fino alla retta O₀B oltre B, dà F′. Perché: la cerniera O₀B non si muove.
+> 5. Da F′ la parallela ad AB fino alla retta O₀A dà E′; la parallela a BC fino alla retta O₀C dà G′; da E′ la parallela a BC fino alla retta O₀D dà H′. Perché: omotetia di centro O₀ e asse all'infinito.
+> 6. Controllo: k = d / (d − h) = 10 / 8 = 1,25, quindi E′F′ = 4 × 1,25 = 5 cm e F′G′ = 3 × 1,25 = 3,75 cm. Perché: le distanze da O₀ si moltiplicano tutte per k.
+> 7. Si ripassano la faccia superiore, le facce BC e CD e gli spigoli B F′, C G′, D H′; si tratteggiano AB, DA e A E′. Perché: dall'alto si vedono solo le facce rivolte verso O₀.
+
+### 5.8 La prospettiva a quadro inclinato
+
+La teoria è in [[PR 8 - La prospettiva a quadro inclinato]]. Fx e Fy sono le fughe delle rette orizzontali, sull'orizzonte; Fz è la fuga delle verticali, sotto la fondamentale; Mz è il punto di misura delle verticali del piano β.
+
+#### 5.8.1 Il parallelepipedo a quadro inclinato dall'alto (3 dicembre, in aula; scheda «PRO_q inclinato_alto_parallelepipedo2_base»)
+
+Dati: sulla scheda, a destra, il triangolo delle fughe Fx, Fy (sull'orizzonte, in alto) e Fz (sotto la fondamentale), la fondamentale e il punto A′; a sinistra la «genesi spaziale», con la vista laterale (O, O₀, il quadro inclinato) e la pianta del parallelepipedo ABCD. L'altezza del parallelepipedo è 5 cm. Richiesta: la prospettiva del parallelepipedo con il metodo diretto. La spiegazione della pianta non è nella registrazione, che comincia con la pianta già disegnata.
+
+Risultato: gli spigoli verticali non sono verticali, ma vanno tutti in Fz; la cima dello spigolo per A si trova con Mz sulla traccia del piano β, il resto si chiude con le fughe Fx, Fy e Fz.
+
+> [!example] Disegno 199 · Le altezze con il punto di misura Mz
+> ![[18-quadro-inclinato-altezza-con-mz.svg|620]]
+>
+> 1. Si trovano O₀ (l'incontro delle altezze del triangolo Fx Fy Fz), O* e Mᵣ, (O)β e Mz, come nel Disegno 192. Perché: i punti di misura si trovano ribaltando l'occhio intorno alla fuga del piano che contiene la retta.
+> 2. La pianta: r′ va da Tᵣ′ a Fx; A′ da Mᵣ sulla fondamentale dà Aᵣ; si stacca la misura vera e si riproietta da Mᵣ: B′. Lo stesso per l'altro lato; la pianta si chiude sulle fughe. Perché: basta trovare due punti, il resto si tira con le fughe.
+> 3. La fuga del piano β della faccia AB è la retta Fx Fz; la traccia di β passa per Tᵣ′ ed è parallela alla fuga. Perché: β contiene le orizzontali parallele ad AB (fuga Fx) e le verticali (fuga Fz).
+> 4. Si proietta A′ da Mz sulla traccia di β: Aβ. Da Aβ si stacca l'altezza vera, 5 cm. Perché: sulla traccia le misure sono vere.
+> 5. Si riproietta l'estremo da Mz sulla retta A′Fz: lì c'è la cima dello spigolo per A. Perché: «verticale significa che va in Fz».
+> 6. Dalla cima si va verso Fx e verso Fy, fino alle rette che dagli altri vertici della pianta vanno in Fz, e si chiude il parallelepipedo.
+
 ## Collegamenti
 
 Gli esercizi di questa pagina mettono in pratica la teoria raccolta in [[teoria-omologia]] e [[PO 1 - Il metodo di Monge|Proiezioni ortogonali]], e seguono le lezioni nell'ordine in cui sono state fatte.
@@ -1306,4 +1427,4 @@ Tutti gli esercizi di omologia applicano le due stesse proprietà spiegate nella
 
 L'affinità torna nel [[07-il-ribaltamento|ribaltamento]], dove tra la prima proiezione di una figura e il suo ribaltamento c'è un'omologia con l'asse sulla cerniera e il centro all'infinito. Gli esercizi sulle figure piane e sulle tracce del piano, dalle [[04-rette-e-piani-nelle-varie-posizioni|rette e i piani nelle varie posizioni]] all'[[05-appartenenza-e-rette-ausiliarie|appartenenza]] e ai [[06-piani-ausiliari-e-perpendicolarita|piani ausiliari]], servono proprio a preparare il ribaltamento: per vedere una figura in vera forma bisogna prima sapere in che piano sta e dove sono le sue tracce.
 
-Gli esercizi dal 27 ottobre in poi continuano lo stesso percorso: il [[PO 9 - Il ribaltamento del punto e del piano generico|ribaltamento del piano generico]], l'[[PO 10 - Intersezione retta-piano e distanze|intersezione retta-piano]] e le [[PO 11 - Le sezioni dei solidi|sezioni dei solidi]] preparano l'[[AX 1 - Principi e assonometria ortogonale|assonometria]], dove gli stessi solidi si vedono nello spazio, e la [[PR 1 - Gli elementi della prospettiva|prospettiva]], argomento della Prova n. 3 del 17 dicembre.
+Gli esercizi dal 27 ottobre in poi continuano lo stesso percorso: il [[PO 9 - Il ribaltamento del punto e del piano generico|ribaltamento del piano generico]], l'[[PO 10 - Intersezione retta-piano e distanze|intersezione retta-piano]] e le [[PO 11 - Le sezioni dei solidi|sezioni dei solidi]] preparano l'[[AX 1 - Principi e assonometria ortogonale|assonometria]], dove gli stessi solidi si vedono nello spazio, e la [[PR 1 - Gli elementi della prospettiva|prospettiva]], argomento della Prova n. 3 del 17 dicembre: nell'esercitazione del 17, dice la docente, «ci sono tutte», dalla [[PR 6 - La prospettiva centrale di una stanza|prospettiva centrale]] al [[PR 7 - La prospettiva a quadro orizzontale|quadro orizzontale]] e al [[PR 8 - La prospettiva a quadro inclinato|quadro inclinato]].

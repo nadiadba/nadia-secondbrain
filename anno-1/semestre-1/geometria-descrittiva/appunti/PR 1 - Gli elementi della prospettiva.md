@@ -16,7 +16,7 @@ tags: [geometria-descrittiva, appunti, teoria]
 >
 > Bozze delle lezioni: [[13-la-prospettiva-e-il-metodo-della-pianta]] · [[14-altezze-e-punto-di-misura-in-prospettiva]] · [[16-la-prospettiva-a-occhio-di-formica]]
 
-Capitolo 1 di 5 della teoria della prospettiva. Lezioni: 17, 19 e 24 novembre.
+Capitolo 1 di 8 della teoria della prospettiva. Lezioni: 17, 19 e 24 novembre.
 
 Le cinque pagine raccolgono in ordine logico la teoria della prospettiva spiegata nelle lezioni dal 17 al 26 novembre. Si parte dagli elementi della prospettiva, si passa alla regola che regge tutto (la traccia e la fuga di una retta), poi al metodo della pianta, alle altezze e al punto di misura, e si arriva alla prospettiva a occhio di formica.
 

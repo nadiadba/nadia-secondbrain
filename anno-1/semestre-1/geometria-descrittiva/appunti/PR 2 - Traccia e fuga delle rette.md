@@ -16,7 +16,7 @@ tags: [geometria-descrittiva, appunti, teoria]
 >
 > Bozze delle lezioni: [[13-la-prospettiva-e-il-metodo-della-pianta]] · [[14-altezze-e-punto-di-misura-in-prospettiva]]
 
-Capitolo 2 di 5 della teoria della prospettiva. Lezioni: 17 e 19 novembre.
+Capitolo 2 di 8 della teoria della prospettiva. Lezioni: 17 e 19 novembre.
 
 ## 2.1 La traccia e la fuga di una retta (17 novembre)
 

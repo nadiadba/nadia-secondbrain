@@ -16,7 +16,7 @@ tags: [geometria-descrittiva, appunti, teoria]
 >
 > Bozze delle lezioni: [[13-la-prospettiva-e-il-metodo-della-pianta]] · [[14-altezze-e-punto-di-misura-in-prospettiva]]
 
-Capitolo 3 di 5 della teoria della prospettiva. Lezioni: 17 e 19 novembre.
+Capitolo 3 di 8 della teoria della prospettiva. Lezioni: 17 e 19 novembre.
 
 Nel metodo della pianta la prospettiva di una figura si costruisce partendo dalla sua pianta, disegnata sullo stesso foglio sopra l'orizzonte, con O ≡ O* (vedi [[PR 1 - Gli elementi della prospettiva]], 1.5).
 

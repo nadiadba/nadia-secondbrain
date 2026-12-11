@@ -10,13 +10,13 @@ tags: [geometria-descrittiva, appunti, teoria]
 # PR 5 - La prospettiva a occhio di formica
 
 > [!info] Note collegate
-> Precedente: [[PR 4 - Le altezze e il punto di misura]] · Successiva: —
+> Precedente: [[PR 4 - Le altezze e il punto di misura]] · Successiva: [[PR 6 - La prospettiva centrale di una stanza]]
 >
 > Esercizi: [[esercitazioni|Esercitazioni]] · Teoria collegata: [[teoria-omologia]]
 >
 > Bozze delle lezioni: [[16-la-prospettiva-a-occhio-di-formica]]
 
-Capitolo 5 di 5 della teoria della prospettiva. Lezione: 26 novembre.
+Capitolo 5 di 8 della teoria della prospettiva. Lezione: 26 novembre.
 
 Si usa tutto quello che si è visto nelle pagine precedenti: la fuga con la parallela per O, l'angolo vero in O*, il punto di misura e la traccia del piano verticale. Le novità sono due: orizzonte e fondamentale coincidono, quindi per la pianta serve una fondamentale ausiliaria; e le altezze si misurano dall'orizzonte.
 
@@ -111,4 +111,4 @@ Quando due solidi sono attaccati, conviene cercare la traccia del piano che cont
 
 La prospettiva a occhio di formica è un caso particolare della prospettiva di [[PR 3 - Il metodo della pianta]] e [[PR 4 - Le altezze e il punto di misura]]: cambia solo l'altezza dell'occhio, che va a zero, e con essa la distanza tra orizzonte e fondamentale. La fondamentale ausiliaria è un artificio come il ribaltamento ([[PO 8 - Il ribaltamento]]): un piano di riferimento in più, scelto per comodità, su cui le misure tornano vere.
 
-La lezione è nella bozza [[16-la-prospettiva-a-occhio-di-formica]]. È la prospettiva più adatta alle tavole d'esame, per esempio quelle su [[studio-villa-tugendhat|Villa Tugendhat]], che fanno vedere la casa dal basso, come la vede chi le sta davanti.
+La lezione è nella bozza [[16-la-prospettiva-a-occhio-di-formica]]. È la prospettiva più adatta alle tavole d'esame, per esempio quelle su [[studio-villa-tugendhat|Villa Tugendhat]], che fanno vedere la casa dal basso, come la vede chi le sta davanti. Il quadro resta verticale anche nella [[PR 6 - La prospettiva centrale di una stanza]], usata per gli interni; poi diventa orizzontale ([[PR 7 - La prospettiva a quadro orizzontale]]) e inclinato ([[PR 8 - La prospettiva a quadro inclinato]]).

@@ -37,7 +37,10 @@ Corso del primo semestre, con lezioni teoriche e molto disegno a mano.
 	- [[PR 3 - Il metodo della pianta]]
 	- [[PR 4 - Le altezze e il punto di misura]]
 	- [[PR 5 - La prospettiva a occhio di formica]]
-- [[esercitazioni|Esercitazioni]]: tutti gli esercizi fatti finora (fino al 26 novembre, anche assonometria e prospettiva), divisi per argomento, con data e provenienza
+	- [[PR 6 - La prospettiva centrale di una stanza]]
+	- [[PR 7 - La prospettiva a quadro orizzontale]]
+	- [[PR 8 - La prospettiva a quadro inclinato]]
+- [[esercitazioni|Esercitazioni]]: tutti gli esercizi fatti finora (fino al 3 dicembre, anche assonometria e prospettiva, con la prospettiva centrale, a quadro orizzontale e a quadro inclinato), divisi per argomento, con data e provenienza
 
 ## Sbobine
 
