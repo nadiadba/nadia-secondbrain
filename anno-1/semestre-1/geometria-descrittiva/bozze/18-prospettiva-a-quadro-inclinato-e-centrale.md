@@ -28,7 +28,7 @@ Si usa tutto quello che si è visto nelle lezioni precedenti (bozze [[13-la-pros
 - il punto di misura, che porta le lunghezze vere sulla retta in prospettiva;
 - la traccia del piano verticale, su cui si misurano le altezze.
 
-La spiegazione iniziale della prospettiva a quadro inclinato non è nella registrazione. Tutte e due le prospettive servono per la Prova n. 3 di giovedì 17 dicembre: la docente dice che nell'esercitazione del 17 «ci sono tutte».
+La spiegazione iniziale della prospettiva a quadro inclinato non è nella registrazione: la docente la rifà il 10 dicembre (bozza [[19-quadro-inclinato-dall-alto-tavole-ed-errori-della-prova-2|19]]). Tutte e due le prospettive servono per la Prova n. 3 di giovedì 17 dicembre: la docente dice che nell'esercitazione del 17 «ci sono tutte».
 
 ## LA PROSPETTIVA A QUADRO INCLINATO
 
@@ -53,29 +53,25 @@ Quindi, come dice la docente, nella prospettiva a quadro inclinato «verticale s
 
 Nell'esercizio della docente («Prospettiva a quadro inclinato dall'alto, metodo diretto») sul foglio sono già date le tre fughe Fx, Fy e Fz, che formano un triangolo, e il punto A′. Accanto c'è la «genesi spaziale», cioè la stessa situazione vista di lato e in pianta, con O, O₀ e Fz.
 
-### Il triangolo delle fughe, O* e i punti di misura
+### Il triangolo delle fughe, O₀, il cerchio di distanza e i punti di misura
 
-Come si costruiscono O* e il punto di misura è stato spiegato nella parte della lezione che non è registrata. Il principio però è quello della pianta (bozza [[14-altezze-e-punto-di-misura-in-prospettiva|14]]): per misurare su una retta si usa il suo punto di misura, che si trova ribaltando l'occhio sul quadro intorno alla fuga del piano che contiene la retta.
+Come si trovano O₀, il cerchio di distanza e i punti di misura non è nella registrazione del 3 dicembre. La docente lo rispiega passo per passo il 10 dicembre, rifacendo con la classe la stessa esercitazione (bozza [[19-quadro-inclinato-dall-alto-tavole-ed-errori-della-prova-2|19]]); qui si riassume la sua costruzione. Il principio è quello della bozza [[14-altezze-e-punto-di-misura-in-prospettiva|14]]: per misurare su una retta si usa il suo punto di misura, che sta sulla fuga del piano a cui la retta appartiene, a una distanza dalla fuga della retta uguale alla distanza vera tra l'occhio e quella fuga.
 
-Le tre rette che da O vanno in Fx, Fy e Fz sono le parallele per O ai tre spigoli del parallelepipedo, quindi sono perpendicolari tra loro. Ne vengono tre fatti.
+Le tre rette che da O vanno in Fx, Fy e Fz sono le parallele per O ai tre spigoli del parallelepipedo, quindi sono perpendicolari tra loro. Ne vengono i passaggi della costruzione.
 
-1. O₀ è il punto in cui si incontrano le altezze del triangolo Fx Fy Fz (l'ortocentro).
-2. O* è l'occhio ribaltato intorno all'orizzonte, cioè intorno alla fuga del geometrale. In O* si legge l'angolo vero, quindi l'angolo Fx O* Fy è retto: O* sta sulla semicirconferenza di diametro Fx Fy, sulla verticale per O₀.
-3. (O)β è l'occhio ribaltato intorno alla retta Fx Fz, che è la fuga del piano verticale β della faccia AB. Anche qui l'angolo Fx (O)β Fz è retto: (O)β sta sulla semicirconferenza di diametro Fx Fz, sulla perpendicolare da O₀ a Fx Fz.
-
-I punti di misura si trovano poi con il compasso, come sempre:
-
-- per la retta r della pianta, che ha la fuga in Fx: centro in Fx, raggio fino a O*, si riporta O* sull'orizzonte. È il punto di misura Mᵣ;
-- per le verticali del piano β, che hanno la fuga in Fz: centro in Fz, raggio fino a (O)β, si riporta (O)β sulla fuga di β. È il punto di misura Mz.
+1. O₀, il piede della perpendicolare da O al quadro, cade nell'ortocentro del triangolo Fx Fy Fz, cioè nel punto in cui si incontrano le sue altezze. Conviene tracciare per prima la verticale da Fz all'orizzonte, il cui piede si chiama H.
+2. Il triangolo O H Fz è retto in O, perché OFz è verticale e OH è orizzontale. Ribaltandolo sul quadro intorno a FzH, O va in O*: sta sulla semicirconferenza di diametro FzH e sulla perpendicolare a FzH condotta per O₀. La distanza O₀O* è la distanza principale d, il raggio del cerchio di distanza.
+3. Per la retta r della pianta, che ha la fuga in Fx, si unisce Fx con O₀ e per O₀ si conduce la perpendicolare a FxO₀ fino al cerchio di distanza; con centro in Fx si riporta quel punto sull'orizzonte. È il punto di misura Mᵣ (nella lezione del 10 dicembre si chiama Mx). Per l'altra retta della pianta si fa lo stesso con Fy.
+4. Per le verticali del piano β, che hanno la fuga in Fz, la perpendicolare a FzO₀ per O₀ è proprio la retta O₀O*: con centro in Fz e raggio FzO* si riporta O* sulla fuga di β. È il punto di misura Mz.
 
 In questo modo Mz sta sulla fuga di β, a una distanza da Fz uguale alla distanza vera tra l'occhio e Fz.
 
-> [!example] Disegno 2 · Sul foglio: dalle tre fughe a O*, (O)β, Mᵣ e Mz
-> ![[b18-quadro-inclinato-o-ribaltato-e-punti-di-misura.svg|620]]
+> [!example] Disegno 2 · Sul foglio: l'ortocentro O₀, O* e il cerchio di distanza
+> ![[19-quadro-inclinato-ortocentro-e-cerchio-di-distanza.svg|620]]
 >
-> 1. Le altezze del triangolo Fx Fy Fz si incontrano in O₀.
-> 2. Sulla verticale per O₀, dove taglia la semicirconferenza di diametro Fx Fy, c'è O*. L'arco di centro Fx da O* fino all'orizzonte dà Mᵣ.
-> 3. Sulla perpendicolare da O₀ a Fx Fz, dove taglia la semicirconferenza di diametro Fx Fz, c'è (O)β. L'arco di centro Fz da (O)β fino alla fuga di β dà Mz.
+> 1. Le altezze del triangolo Fx Fy Fz si incontrano in O₀; la verticale da Fz incontra l'orizzonte in H.
+> 2. La perpendicolare a FzH per O₀ incontra la semicirconferenza di diametro FzH in O*.
+> 3. O₀O* è il raggio del cerchio di distanza. Da qui si trovano i punti di misura, come nella bozza [[19-quadro-inclinato-dall-alto-tavole-ed-errori-della-prova-2|19]].
 
 ### La pianta si chiude sulle fughe
 
@@ -348,7 +344,7 @@ Le avvertenze della docente in questa lezione:
 
 ## Collegamenti
 
-La prospettiva a quadro inclinato generalizza quella a quadro verticale delle bozze [[13-la-prospettiva-e-il-metodo-della-pianta|13]] e [[14-altezze-e-punto-di-misura-in-prospettiva|14]]: quando il quadro si inclina, anche le verticali acquistano una fuga, Fz, e il [[14-altezze-e-punto-di-misura-in-prospettiva|punto di misura]] serve anche per le altezze. O* e (O)β nascono da due [[07-il-ribaltamento|ribaltamenti]] dell'occhio sul quadro, intorno all'orizzonte e intorno alla fuga del piano β, con la stessa logica del ribaltamento del piano d'orizzonte che dà il cerchio di distanza. La traccia del piano verticale ha lo stesso significato che ha nella [[16-la-prospettiva-a-occhio-di-formica|prospettiva a occhio di formica]] e nel metodo di Monge: sul quadro le misure non si deformano.
+La prospettiva a quadro inclinato generalizza quella a quadro verticale delle bozze [[13-la-prospettiva-e-il-metodo-della-pianta|13]] e [[14-altezze-e-punto-di-misura-in-prospettiva|14]]: quando il quadro si inclina, anche le verticali acquistano una fuga, Fz, e il [[14-altezze-e-punto-di-misura-in-prospettiva|punto di misura]] serve anche per le altezze. O* nasce dal [[07-il-ribaltamento|ribaltamento]] del triangolo O H Fz sul quadro, intorno alla retta FzH, come la squadretta della [[17-la-prospettiva-a-quadro-orizzontale|prospettiva a quadro orizzontale]]. La traccia del piano verticale ha lo stesso significato che ha nella [[16-la-prospettiva-a-occhio-di-formica|prospettiva a occhio di formica]] e nel metodo di Monge: sul quadro le misure non si deformano.
 
 La prospettiva centrale riprende invece il caso più semplice della bozza 13, quello delle rette perpendicolari al quadro con fuga in O₀ e dei punti di distanza, che qui diventano i punti di misura Ms e Md. La differenza tra prospettiva centrale e sezione prospettica richiama le sezioni dei solidi della bozza [[11-assonometria-cavaliera-e-sezioni-dei-solidi|11]]: là si taglia un solido con un piano, qui si taglia un edificio per guardarne l'interno.
 

@@ -40,7 +40,7 @@ Corso del primo semestre, con lezioni teoriche e molto disegno a mano.
 	- [[PR 6 - La prospettiva centrale di una stanza]]
 	- [[PR 7 - La prospettiva a quadro orizzontale]]
 	- [[PR 8 - La prospettiva a quadro inclinato]]
-- [[esercitazioni|Esercitazioni]]: tutti gli esercizi fatti finora (fino al 3 dicembre, anche assonometria e prospettiva, con la prospettiva centrale, a quadro orizzontale e a quadro inclinato), divisi per argomento, con data e provenienza
+- [[esercitazioni|Esercitazioni]]: tutti gli esercizi fatti finora (fino al 10 dicembre, anche assonometria e prospettiva, con la prospettiva centrale, a quadro orizzontale e a quadro inclinato, e la correzione della Prova n. 2), divisi per argomento, con data e provenienza
 
 ## Sbobine
 
