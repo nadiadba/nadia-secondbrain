@@ -16,6 +16,8 @@ Il punto 4 dell'esercizio chiede di ridistribuire gli spazi della casa Gaspar e 
 > Esercizio precedente: [[esercizio-4-nuova-disposizione]]
 >
 > Pagina interattiva per spostare stanze, studio, scala e muretti: [Nuova casa Gaspar](https://claude.ai/artifact/XKubktDJrmnVZ3FNmnqLwy)
+>
+> Plastico 1:100 (foglio di taglio e montaggio passo per passo): [[#Il plastico 1:100]]
 
 > [!note] Come leggere i numeri
 > **Netto**: misura da muro a muro, cioè lo spazio dentro la stanza. **Lordo**: misura ai fili esterni, compresi i muri.
@@ -377,6 +379,176 @@ Porte interne 0,80 × 2,10; aperture verso fuori alte 2,00 (come le vetrate 2 ×
 > - **Plastico 1:50**: la sezione A-A passa per la scala ma non taglia lo studio (lo vede dietro); se il prof vuole lo studio tagliato, la B-B lo taglia insieme alle stanze sotto.
 
 I disegni sono generati dallo script `.claude/scripts/disegni/composizione-gaspar-nadia.py`, che controlla pieno, vuoto, studio, numero di alzate e che le catene di quote facciano 18,00.
+
+## Il plastico 1:100
+
+Il plastico è tutto in **cartonlegno da 2 mm**: muri, solaio, scala e tetto. Solo la base è in **Poliplat da 5 mm**, e i parapetti in vetro sono in **acetato**. In scala 1:100 i metri diventano centimetri, quindi le misure della pianta si leggono direttamente in cm.
+
+> [!tip] Lo spessore dei muri
+> Il cartonlegno è spesso 2 mm, cioè 0,20 m in scala. I muri veri sono un po' più spessi: 0,27 il recinto, 0,30 i muri della casa. Per questo la **faccia esterna** di ogni muro (quella verso fuori, verso un patio o fuori dal recinto) sta esattamente al suo posto, e la stanza dentro diventa 1 mm più larga. I tramezzi (veri 0,12) e i muretti stanno a cavallo del loro asse. Tutte le misure qui sotto tengono già conto di questa regola.
+
+Le parole «filo sud», «filo est» e così via indicano i bordi del quadrato di 18 × 18 cm, cioè le facce esterne dei muri di cinta. L'orientamento è quello della pianta: **sud in alto, est a sinistra**.
+
+### Il foglio di cartonlegno
+
+![[gaspar-nadia-plastico-v1-1-taglio-foglio.svg|1000]]
+
+I pezzi stanno in tre file attaccate al bordo in alto del foglio 70 × 50. Nella prima ci sono i pezzi alti 6 cm, nella seconda quelli alti 3,5 cm e nella terza tutti i pezzi piccoli. Tra un pezzo e l'altro non c'è spazio: la linea che li separa è il bordo di tutti e due. In tutto usi meno di 17 cm di foglio, quindi **avanza una striscia intera di 70 × 33 cm**: tienila per rifare un pezzo che si rompe o per il plastico 1:50.
+
+Dentro ogni pezzo ci sono il codice e le misure (larghezza × altezza). I muri sono disegnati in piedi, con il pavimento in basso. Le finestre sono buchi; porte, vetrate e cancello sono tacche nel bordo in basso. Le misure di tutte le aperture sono nell'immagine qui sotto.
+
+### I pezzi con le aperture
+
+![[gaspar-nadia-plastico-v1-2-pezzi-quotati.svg|1000]]
+
+Le misure in basso si contano da sinistra, quelle di lato dal basso. Il cartonlegno è uguale sui due lati, quindi un pezzo si può girare: per questo nei passi qui sotto la posizione delle aperture è sempre data **a partire da un muro o da un filo con il nome**, non «da sinistra».
+
+### Come tagliare
+
+1. Disegna i pezzi sul foglio a matita, con la squadretta, seguendo lo schema. Comincia dall'angolo in alto a sinistra e misura ogni pezzo partendo dai bordi di quelli già disegnati.
+2. Taglia prima le tre file per tutta la larghezza del foglio, con un taglio lungo: a 6 cm, a 9,5 cm e a 16,87 cm dal bordo in alto. Poi dividi ogni fila nei suoi pezzi.
+3. Le finestre e le tacche si tagliano prima di staccare il pezzo dalla fila: così il pezzo non si rompe.
+4. Il taglierino va passato più volte, senza premere troppo, contro la squadretta di metallo. Il cartonlegno è duro: con tre o quattro passate si taglia meglio che con una sola.
+5. Scrivi a matita il codice (G02, G03...) sul retro di ogni pezzo.
+
+I pezzi più delicati sono G08 (sopra il passaggio resta una striscia alta 2 mm), G10 (tra le due porte resta una striscia larga 2 mm), G13 e G14 (accanto alla porta resta una striscia larga 1,6 mm) e il pilastro G15 (2,7 mm × 2,8 cm). Tagliali per ultimi, con la lama nuova.
+
+### Montare il plastico, passo per passo
+
+In ogni disegno i pezzi rossi sono quelli da incollare in quel passo, i grigi quelli già montati; i vetri sono azzurri. Il disegno guarda la casa da sud-ovest, cioè dall'angolo del patio con la vasca. Usa poca colla vinilica e tieni ogni muro dritto con la squadretta finché non fa presa.
+
+#### Passo 1: la base
+
+![[gaspar-nadia-plastico-v1-passo-01.png|700]]
+
+1. La base G01 è il quadrato di Poliplat da 18 × 18 cm: i muri di cinta si incollano sopra, sul bordo. Se vuoi una cornice, fai la base di 20 × 20 e disegna il quadrato di 18 cm al centro, a 1 cm dal bordo.
+2. Segna a matita le linee dei muri. Il modo più preciso: stampa al 100% la [[esercizio-5-nuova-casa-nadia-pianta-1-100.pdf|pianta 1:100]], appoggiala sulla base e buca con uno spillo gli angoli dei muri; poi unisci i buchi con la squadretta. Segna la faccia esterna di ogni muro (quella verso fuori), perché è quella che sta ferma.
+
+#### Passo 2: il recinto
+
+![[gaspar-nadia-plastico-v1-passo-02.png|700]]
+
+1. G02 (muro di cinta sud) va sul filo sud, da angolo ad angolo: 18 × 3,5 cm, senza aperture.
+2. G03 (muro di cinta nord) va sul filo nord, da angolo ad angolo. Il cancello del garage (largo 2,8, alto 2) comincia a 4,94 cm dall'angolo nord-est; la porta pedonale (larga 1, alta 2) finisce a 2,8 cm dall'angolo nord-ovest.
+3. G04 (muro di cinta est) va sul filo est, tra le facce interne di G02 e G03 (17,6 cm). È alto 3,5, ma nel tratto dello studio sale a 6 cm: il tratto alto comincia a 6,98 cm da G02 ed è lungo 5,47 cm. Qui il recinto fa da parete dello studio.
+4. G05 (muro di cinta ovest) va sul filo ovest, tra G02 e G03: 17,6 × 3,5, senza aperture.
+
+#### Passo 3: i muri del blocco basso
+
+![[gaspar-nadia-plastico-v1-passo-03.png|700]]
+
+1. G06 è il muro sud di camera 1, bagno e cucina. La sua faccia esterna sta a 5,08 cm dal filo sud; va da G04 fino a 10,28 cm dal filo est (lungo 10,08). È alto 3,5 cm come il recinto, perché sopra il solaio fa da parapetto pieno del terrazzo. Partendo da G04 trovi: la portafinestra della camera 1 (a 1,91 cm, larga 1,2), la finestra alta del bagno (a 5,05 cm, larga 1, da 1,6 a 2,2), la portafinestra della cucina (a 7,04 cm, larga 0,8) e la finestra della cucina (a 8,57 cm, larga 1, da 1 a 2,2).
+2. G07 è il muro ovest della cucina, lungo 1,9 cm e alto 3,5. Va dietro l'estremità ovest di G06, a filo con lei (faccia esterna a 10,28 cm dal filo est), e arriva fino a 7,18 cm dal filo sud: lì arriverà il muro alto del soggiorno.
+
+#### Passo 4: le pareti interne e il pilastro
+
+![[gaspar-nadia-plastico-v1-passo-04.png|700]]
+
+Tutte le pareti di questo passo sono alte 2,8 cm, tranne G08: il solaio del passo 5 ci si appoggia sopra.
+
+1. G08 è il muro sotto il bordo dello studio, alto 3 cm. La faccia verso il soggiorno sta a 5,83 cm dal filo est; va da 7,38 a 12,45 cm dal filo sud. Così a ciascuna estremità restano 2 mm liberi, per i muri G17 e G18 del passo 6. La tacca larga 0,92 è il passaggio dal disimpegno al soggiorno e va verso sud. Sopra il passaggio resta la striscia di 2 mm, che è il bordo del solaio.
+2. G09 è il muro tra camera 2 e wc e il portico. La faccia verso il portico sta a 11,07 cm dal filo sud; va da G04 a G08 (5,43 cm). Da G04: la portafinestra della camera 2 a 1,91 cm (larga 1,2); la finestrella del wc a 4,60 cm (larga 0,6, da 1,6 a 2,2).
+3. G10 separa le camere da bagno, disimpegno e wc. Sta tra 4,47 e 4,67 cm dal filo est e va da G06 a G09 (5,59 cm). Le due porte delle camere sono verso G06: la prima comincia a 2,07 cm da G06, la seconda subito dopo la striscia di 2 mm.
+4. G11 separa bagno e cucina: tra 6,84 e 7,04 cm dal filo est, da G06 fino alla linea a 7,18 cm dal filo sud (1,9 cm).
+5. G12 separa camera 1 e camera 2: tra 8,16 e 8,36 cm dal filo sud, da G04 a G10 (4,27 cm).
+6. G13 separa bagno e disimpegno: tra 7,14 e 7,34 cm dal filo sud, da G10 a G08 (0,96 cm). La porta è dalla parte di G10.
+7. G14 separa disimpegno e wc: tra 9,13 e 9,33 cm dal filo sud, da G10 a G08. Anche qui la porta è dalla parte di G10.
+8. G15 è il pilastro del portico, una listella di 0,27 × 2,8 cm. Va in piedi con la faccia esterna sulla linea a 12,65 cm dal filo sud, tra 4,12 e 4,39 cm dal filo est, in linea con il muretto M4.
+
+#### Passo 5: il solaio
+
+![[gaspar-nadia-plastico-v1-passo-05.png|700]]
+
+1. G16 è un pezzo solo a L. Il braccio corto (9,88 × 1,9) fa da pavimento del terrazzo sopra camera 1, bagno e cucina. Il braccio lungo (5,43 × 7,37 in tutto) fa da pavimento dello studio e da tetto del portico.
+2. Si appoggia sopra le pareti interne e il pilastro, a 2,8 cm da terra, e la sua faccia di sopra sta a 3 cm. Entra tra G04, G06 e G07, che sono più alti (3,5). Il bordo verso il soggiorno sta contro G08 ed è a filo con la sua testa; il bordo nord è a filo con la faccia esterna del pilastro (12,65 cm dal filo sud).
+3. Prima di incollarlo, appoggialo e controlla con la squadretta che sia orizzontale e a filo con G08. Se una parete è un po' troppo alta, carteggiala.
+
+#### Passo 6: i muri alti di soggiorno e studio
+
+![[gaspar-nadia-plastico-v1-passo-06.png|700]]
+
+I due muri lunghi hanno un gradino: dove c'è lo studio (i primi 5,43 cm da G04) partono da 3 cm e stanno appoggiati sul solaio; dove c'è il soggiorno partono da terra. Arrivano tutti a 6 cm, sotto il tetto.
+
+1. G17 è il muro sud. La faccia sud sta a 7,18 cm dal filo sud; va da G04 fino a 15,83 cm dal filo est (lungo 15,63). Partendo da G04: la portafinestra dello studio sul terrazzo, a 1,58 cm, larga 2 e alta 2,4 sopra il solaio; poi, nella parte che parte da terra, l'apertura della cucina verso il pranzo (a 7,29 cm, larga 2, alta 2,4), la vetrata fissa (a 10,58 cm, 2 × 2) e la vetrata scorrevole (a 13,08 cm, 2 × 2). Controlla che tocchi le teste di G07 e G11.
+2. G18 è il muro nord. La faccia esterna sta a 12,65 cm dal filo sud (cioè a 5,35 cm dal filo nord); va da G04 fino a 15,83 cm dal filo est. Partendo da G04: la finestra dello studio (a 1,58 cm, larga 2, da 1 a 2,5 cm sopra il solaio); poi la porta d'ingresso (a 8,58 cm, larga 1, alta 2) e le due vetrate fisse (a 10,58 e a 13,08 cm, 2 × 2). La parte dello studio sta sopra il portico, appoggiata sul bordo del solaio.
+3. G19 è il muro ovest del soggiorno, tra G17 e G18 (5,07 cm). La faccia esterna sta a 15,83 cm dal filo est (cioè a 2,17 cm dal filo ovest); la vetrata 2 × 2 sta in mezzo.
+
+#### Passo 7: la scala
+
+![[gaspar-nadia-plastico-v1-passo-07.png|700]]
+
+La scala a U del soggiorno si fa con due pianerottoli e due rampe lisce, senza gradini: a questa scala i gradini sarebbero alti meno di 2 mm. Se vuoi i gradini, al posto delle rampe G21 e G22 puoi piegare a fisarmonica una striscia di cartoncino.
+
+1. G23 è il pianerottolo d'arrivo (0,9 × 1). Si incolla contro G08, dalla parte del soggiorno, a filo con la sua testa (faccia di sopra a 3 cm). Va da 8,39 a 9,39 cm dal filo sud, cioè a 1,01 cm da G17.
+2. G20 è il pianerottolo intermedio (2 × 1,1). Si incolla nell'angolo tra G08 e G18, con la faccia di sopra a 1,59 cm da terra: segna su G08 e G18 una linea a 1,39 cm e appoggialo sopra la linea.
+3. G22 è la seconda rampa (2,42 × 0,9). Va contro G08, dal bordo di G20 al bordo di G23: sale da 1,59 a 3 cm.
+4. G21 è la prima rampa (2,64 × 0,9). Sta accanto a G22, dalla parte opposta di G08 (tra 1,1 e 2 cm da G08). Il piede tocca terra a 2,24 cm dal bordo di G20 e la testa arriva al bordo di G20, a filo con il suo piano.
+
+#### Passo 8: i parapetti in vetro
+
+![[gaspar-nadia-plastico-v1-passo-08.png|700]]
+
+I vetri si fanno con l'acetato (i fogli trasparenti per le copertine o le lucide), tagliato con le forbici o con il taglierino. Si incollano sopra lo spessore dei muri, in mezzo, con un velo di colla vinilica o di colla trasparente (la vinilica asciugando diventa trasparente).
+
+1. Terrazzo, strisce alte 0,5 cm (dal muro pieno a 3,5 fino a 4 cm): A1 sopra G06, lunga 10,28, dal filo est fino alla fine di G06; A2 sopra G07, lunga 1,9; A3 sopra G04, lunga 1,9, tra G06 e G17.
+2. Bordo dello studio, strisce alte 1 cm sopra la testa di G08: A4 (1,01) da G17 fino a G23 e A5 (3,06) da G23 fino a G18.
+3. Pianerottolo d'arrivo, alte 1 cm: A6 (0,9) sul bordo sud di G23, verso il soggiorno, e A7 (1) sul suo bordo ovest. Se vuoi, aggiungi anche le strisce lungo le rampe (nella casa vera ci sono).
+
+#### Passo 9: i muretti, la vasca e i limoni
+
+![[gaspar-nadia-plastico-v1-passo-09.png|700]]
+
+I muretti sono alti 2 cm e tutti lasciano un passaggio di 0,8 cm.
+
+1. G24 (M1) e G25 (M3) partono da G02 e sono lunghi 4,08 cm: tra la loro testa e G06 restano 0,8 cm. G24 ha l'asse a 4,26 cm dal filo est, G25 a 8,42 cm.
+2. G26 (M4) parte da G03 ed è lungo 4,35 cm, con l'asse a 4,26 cm dal filo est (in linea con il pilastro): tra la sua testa e il pilastro restano 0,8 cm.
+3. G27 (M2) parte da G18 verso nord ed è lungo 4,35 cm, con l'asse a 8,42 cm dal filo est: tra la sua testa e G03 restano 0,8 cm.
+4. La vasca VA è un rettangolo di cartoncino azzurro di 3 × 1,2 cm, incollato sulla base nel patio privato: a 2,45 cm dal filo sud e a 2,47 cm dal filo ovest.
+5. I limoni (se li vuoi): una pallina di lichene o di spugna verde larga circa 2 cm su uno stuzzicadenti, alti in tutto 2,5 cm. Uno sta a 10,28 cm dal filo est e a 3,05 cm dal filo sud, nel patio privato; gli altri due nel patio d'ingresso, a 2,65 cm dal filo nord, a 10,78 e a 15,28 cm dal filo est.
+
+#### Passo 10: il tetto
+
+![[gaspar-nadia-plastico-v1-passo-10.png|700]]
+
+1. G28 è il tetto di soggiorno e studio, 15,83 × 5,47 cm. È un coperchio che si appoggia sopra G04 (il tratto alto), G17, G18 e G19, tutti alti 6 cm: copre tutto, anche lo spessore dei muri. Il lato lungo va dal filo est alla faccia esterna di G19; il lato corto dalla faccia sud di G17 alla faccia nord di G18.
+2. Puoi anche non incollarlo: così lo togli e fai vedere lo studio, la scala e la doppia altezza del soggiorno, e le foto dall'alto si possono fare con e senza tetto.
+
+### Tabella dei pezzi
+
+| Pezzo | Cos'è | Misure (cm) | Passo |
+|---|---|---|---|
+| G01 | Base (Poliplat 5 mm) | 18 × 18 | 1 |
+| G02 | Muro di cinta sud | 18 × 3,5 | 2 |
+| G03 | Muro di cinta nord (cancello e porta) | 18 × 3,5 | 2 |
+| G04 | Muro di cinta est (sale a 6 dove c'è lo studio) | 17,6 × 6 | 2 |
+| G05 | Muro di cinta ovest | 17,6 × 3,5 | 2 |
+| G06 | Muro sud del blocco basso (2 portefinestre, 2 finestre) | 10,08 × 3,5 | 3 |
+| G07 | Muro ovest della cucina | 1,9 × 3,5 | 3 |
+| G08 | Muro sotto il bordo dello studio (passaggio) | 5,07 × 3 | 4 |
+| G09 | Muro di camera 2 e wc sul portico | 5,43 × 2,8 | 4 |
+| G10 | Parete tra camere e bagno, disimpegno e wc (2 porte) | 5,59 × 2,8 | 4 |
+| G11 | Parete tra bagno e cucina | 1,9 × 2,8 | 4 |
+| G12 | Parete tra camera 1 e camera 2 | 4,27 × 2,8 | 4 |
+| G13 | Parete tra bagno e disimpegno (porta) | 0,96 × 2,8 | 4 |
+| G14 | Parete tra disimpegno e wc (porta) | 0,96 × 2,8 | 4 |
+| G15 | Pilastro del portico | 0,27 × 2,8 | 4 |
+| G16 | Solaio a L: terrazzo, studio e portico | 9,88 × 7,37 | 5 |
+| G17 | Muro sud di soggiorno e studio | 15,63 × 6 | 6 |
+| G18 | Muro nord di soggiorno e studio | 15,63 × 6 | 6 |
+| G19 | Muro ovest del soggiorno (vetrata) | 5,07 × 6 | 6 |
+| G20 | Pianerottolo intermedio | 2 × 1,1 | 7 |
+| G21 | Prima rampa | 2,64 × 0,9 | 7 |
+| G22 | Seconda rampa | 2,42 × 0,9 | 7 |
+| G23 | Pianerottolo d'arrivo | 0,9 × 1 | 7 |
+| G24 | Muretto M1 | 4,08 × 2 | 9 |
+| G25 | Muretto M3 | 4,08 × 2 | 9 |
+| G26 | Muretto M4 | 4,35 × 2 | 9 |
+| G27 | Muretto M2 | 4,35 × 2 | 9 |
+| G28 | Tetto di soggiorno e studio | 15,83 × 5,47 | 10 |
+
+Fuori dal foglio di cartonlegno servono: la base G01 (Poliplat; va bene un avanzo del foglio di Muuratsalo), i sette vetri in acetato (A1 10,28 × 0,5; A2 e A3 1,9 × 0,5; A4 1,01 × 1; A5 3,06 × 1; A6 0,9 × 1; A7 1 × 1), la vasca in cartoncino azzurro (3 × 1,2) e, se li vuoi, i limoni.
+
+I pezzi e i disegni di questa sezione sono generati dallo script `.claude/scripts/disegni/composizione-gaspar-nadia-plastico.py`, che prende le misure dallo script della pianta.
 
 ## Collegamenti
 
