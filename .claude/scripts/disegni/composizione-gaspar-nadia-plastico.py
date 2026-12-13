@@ -30,7 +30,7 @@ A = carica("aalto", "composizione-muuratsalo.py")       # Pezzo, tacche, pezzi_q
 G = carica("gaspar", "composizione-gaspar-nadia.py")    # misure della casa
 
 OUT = G.OUT
-VER = "v4"          # v4 (13/12) = tutte le misure al millimetro, pedata 3 mm; v3 (13/12) = dettaglio ingrandito dei gradini sul foglio; v2 (13/12) = scala gradino per gradino invece delle rampe lisce
+VER = "v5"          # v5 (13/12) = porta pedonale di G03 in mezzo ai due limoni; v4 (13/12) = tutte le misure al millimetro, pedata 3 mm; v3 (13/12) = dettaglio ingrandito dei gradini sul foglio; v2 (13/12) = scala gradino per gradino invece delle rampe lisce
 PRE = "gaspar-nadia-plastico-%s-" % VER
 T = 0.2                 # cartonlegno
 T_BASE = 0.5            # Poliplat della base
@@ -153,8 +153,10 @@ def pezzi():
                    A.rett(L, L), t=T_BASE, mat="poliplat"))
     # --- 2. il recinto: sud e nord da angolo ad angolo, est e ovest tra i due
     P.append(muro("G02", "Muro di cinta sud", 2, "x", 0, L, 0, G.H_CINTA))
+    # porta pedonale larga 1,00 in mezzo tra i due limoni del patio d'ingresso (chiesto da Nadia il 13/12)
+    X_PED = (G.ALBERI[1][0] + G.ALBERI[2][0]) / 2
     P.append(muro("G03", "Muro di cinta nord (cancello e porta)", 2, "x", 0, L, L - T, G.H_CINTA,
-                  porte=[(4.94, 7.74, G.H_AP), (14.20, 15.20, G.H_AP)]))
+                  porte=[(4.94, 7.74, G.H_AP), (X_PED - 0.50, X_PED + 0.50, G.H_AP)]))
     # est: alto 3,50, ma dove c'e' lo studio (da 7,18 a 12,65) sale fino sotto il tetto
     a1, a2 = T, L - T
     u1, u2 = YMS - a1, YMN + T - a1
