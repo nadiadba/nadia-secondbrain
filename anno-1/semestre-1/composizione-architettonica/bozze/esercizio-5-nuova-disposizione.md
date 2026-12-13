@@ -391,7 +391,7 @@ Le parole «filo sud», «filo est» e così via indicano i bordi del quadrato d
 
 ### Il foglio di cartonlegno
 
-![[gaspar-nadia-plastico-v1-1-taglio-foglio.svg|1000]]
+![[gaspar-nadia-plastico-v2-1-taglio-foglio.svg|1000]]
 
 I pezzi stanno in tre file attaccate al bordo in alto del foglio 70 × 50. Nella prima ci sono i pezzi alti 6 cm, nella seconda quelli alti 3,5 cm e nella terza tutti i pezzi piccoli. Tra un pezzo e l'altro non c'è spazio: la linea che li separa è il bordo di tutti e due. In tutto usi meno di 17 cm di foglio, quindi **avanza una striscia intera di 70 × 33 cm**: tienila per rifare un pezzo che si rompe o per il plastico 1:50.
 
@@ -399,7 +399,7 @@ Dentro ogni pezzo ci sono il codice e le misure (larghezza × altezza). I muri s
 
 ### I pezzi con le aperture
 
-![[gaspar-nadia-plastico-v1-2-pezzi-quotati.svg|1000]]
+![[gaspar-nadia-plastico-v2-2-pezzi-quotati.svg|1000]]
 
 Le misure in basso si contano da sinistra, quelle di lato dal basso. Il cartonlegno è uguale sui due lati, quindi un pezzo si può girare: per questo nei passi qui sotto la posizione delle aperture è sempre data **a partire da un muro o da un filo con il nome**, non «da sinistra».
 
@@ -411,7 +411,7 @@ Le misure in basso si contano da sinistra, quelle di lato dal basso. Il cartonle
 4. Il taglierino va passato più volte, senza premere troppo, contro la squadretta di metallo. Il cartonlegno è duro: con tre o quattro passate si taglia meglio che con una sola.
 5. Scrivi a matita il codice (G02, G03...) sul retro di ogni pezzo.
 
-I pezzi più delicati sono G08 (sopra il passaggio resta una striscia alta 2 mm), G10 (tra le due porte resta una striscia larga 2 mm), G13 e G14 (accanto alla porta resta una striscia larga 1,6 mm) e il pilastro G15 (2,7 mm × 2,8 cm). Tagliali per ultimi, con la lama nuova.
+I pezzi più delicati sono G08 (sopra il passaggio resta una striscia alta 2 mm), G10 (tra le due porte resta una striscia larga 2 mm), G13 e G14 (accanto alla porta resta una striscia larga 1,6 mm) il pilastro G15 (2,7 mm × 2,8 cm) e i gradini G21 e G22. Tagliali per ultimi, con la lama nuova.
 
 ### Montare il plastico, passo per passo
 
@@ -419,14 +419,14 @@ In ogni disegno i pezzi rossi sono quelli da incollare in quel passo, i grigi qu
 
 #### Passo 1: la base
 
-![[gaspar-nadia-plastico-v1-passo-01.png|700]]
+![[gaspar-nadia-plastico-v2-passo-01.png|700]]
 
 1. La base G01 è il quadrato di Poliplat da 18 × 18 cm: i muri di cinta si incollano sopra, sul bordo. Se vuoi una cornice, fai la base di 20 × 20 e disegna il quadrato di 18 cm al centro, a 1 cm dal bordo.
 2. Segna a matita le linee dei muri. Il modo più preciso: stampa al 100% la [[esercizio-5-nuova-casa-nadia-pianta-1-100.pdf|pianta 1:100]], appoggiala sulla base e buca con uno spillo gli angoli dei muri; poi unisci i buchi con la squadretta. Segna la faccia esterna di ogni muro (quella verso fuori), perché è quella che sta ferma.
 
 #### Passo 2: il recinto
 
-![[gaspar-nadia-plastico-v1-passo-02.png|700]]
+![[gaspar-nadia-plastico-v2-passo-02.png|700]]
 
 1. G02 (muro di cinta sud) va sul filo sud, da angolo ad angolo: 18 × 3,5 cm, senza aperture.
 2. G03 (muro di cinta nord) va sul filo nord, da angolo ad angolo. Il cancello del garage (largo 2,8, alto 2) comincia a 4,94 cm dall'angolo nord-est; la porta pedonale (larga 1, alta 2) finisce a 2,8 cm dall'angolo nord-ovest.
@@ -435,14 +435,14 @@ In ogni disegno i pezzi rossi sono quelli da incollare in quel passo, i grigi qu
 
 #### Passo 3: i muri del blocco basso
 
-![[gaspar-nadia-plastico-v1-passo-03.png|700]]
+![[gaspar-nadia-plastico-v2-passo-03.png|700]]
 
 1. G06 è il muro sud di camera 1, bagno e cucina. La sua faccia esterna sta a 5,08 cm dal filo sud; va da G04 fino a 10,28 cm dal filo est (lungo 10,08). È alto 3,5 cm come il recinto, perché sopra il solaio fa da parapetto pieno del terrazzo. Partendo da G04 trovi: la portafinestra della camera 1 (a 1,91 cm, larga 1,2), la finestra alta del bagno (a 5,05 cm, larga 1, da 1,6 a 2,2), la portafinestra della cucina (a 7,04 cm, larga 0,8) e la finestra della cucina (a 8,57 cm, larga 1, da 1 a 2,2).
 2. G07 è il muro ovest della cucina, lungo 1,9 cm e alto 3,5. Va dietro l'estremità ovest di G06, a filo con lei (faccia esterna a 10,28 cm dal filo est), e arriva fino a 7,18 cm dal filo sud: lì arriverà il muro alto del soggiorno.
 
 #### Passo 4: le pareti interne e il pilastro
 
-![[gaspar-nadia-plastico-v1-passo-04.png|700]]
+![[gaspar-nadia-plastico-v2-passo-04.png|700]]
 
 Tutte le pareti di questo passo sono alte 2,8 cm, tranne G08: il solaio del passo 5 ci si appoggia sopra.
 
@@ -457,7 +457,7 @@ Tutte le pareti di questo passo sono alte 2,8 cm, tranne G08: il solaio del pass
 
 #### Passo 5: il solaio
 
-![[gaspar-nadia-plastico-v1-passo-05.png|700]]
+![[gaspar-nadia-plastico-v2-passo-05.png|700]]
 
 1. G16 è un pezzo solo a L. Il braccio corto (9,88 × 1,9) fa da pavimento del terrazzo sopra camera 1, bagno e cucina. Il braccio lungo (5,43 × 7,37 in tutto) fa da pavimento dello studio e da tetto del portico.
 2. Si appoggia sopra le pareti interne e il pilastro, a 2,8 cm da terra, e la sua faccia di sopra sta a 3 cm. Entra tra G04, G06 e G07, che sono più alti (3,5). Il bordo verso il soggiorno sta contro G08 ed è a filo con la sua testa; il bordo nord è a filo con la faccia esterna del pilastro (12,65 cm dal filo sud).
@@ -465,7 +465,7 @@ Tutte le pareti di questo passo sono alte 2,8 cm, tranne G08: il solaio del pass
 
 #### Passo 6: i muri alti di soggiorno e studio
 
-![[gaspar-nadia-plastico-v1-passo-06.png|700]]
+![[gaspar-nadia-plastico-v2-passo-06.png|700]]
 
 I due muri lunghi hanno un gradino: dove c'è lo studio (i primi 5,43 cm da G04) partono da 3 cm e stanno appoggiati sul solaio; dove c'è il soggiorno partono da terra. Arrivano tutti a 6 cm, sotto il tetto.
 
@@ -475,18 +475,30 @@ I due muri lunghi hanno un gradino: dove c'è lo studio (i primi 5,43 cm da G04)
 
 #### Passo 7: la scala
 
-![[gaspar-nadia-plastico-v1-passo-07.png|700]]
+![[gaspar-nadia-plastico-v2-passo-07.png|700]]
 
-La scala a U del soggiorno si fa con due pianerottoli e due rampe lisce, senza gradini: a questa scala i gradini sarebbero alti meno di 2 mm. Se vuoi i gradini, al posto delle rampe G21 e G22 puoi piegare a fisarmonica una striscia di cartoncino.
+La scala a U del soggiorno si fa gradino per gradino. Ogni gradino è un rettangolino di cartonlegno largo 9 mm, e la sua alzata è lo spessore del cartonlegno, 2 mm. Ogni gradino è lungo **due pedate**: la metà davanti si vede, la metà dietro sta sotto il gradino di sopra ed è la parte dove si incolla. Così i gradini stanno uno sopra l'altro, ognuno appoggiato per metà su quello sotto, e sotto la scala resta il profilo a denti, come una scala con i gradini sospesi.
 
-1. G23 è il pianerottolo d'arrivo (0,9 × 1). Si incolla contro G08, dalla parte del soggiorno, a filo con la sua testa (faccia di sopra a 3 cm). Va da 8,39 a 9,39 cm dal filo sud, cioè a 1,01 cm da G17.
-2. G20 è il pianerottolo intermedio (2 × 1,1). Si incolla nell'angolo tra G08 e G18, con la faccia di sopra a 1,59 cm da terra: segna su G08 e G18 una linea a 1,39 cm e appoggialo sopra la linea.
-3. G22 è la seconda rampa (2,42 × 0,9). Va contro G08, dal bordo di G20 al bordo di G23: sale da 1,59 a 3 cm.
-4. G21 è la prima rampa (2,64 × 0,9). Sta accanto a G22, dalla parte opposta di G08 (tra 1,1 e 2 cm da G08). Il piede tocca terra a 2,24 cm dal bordo di G20 e la testa arriva al bordo di G20, a filo con il suo piano.
+![[gaspar-nadia-plastico-v2-3-scala.svg|1000]]
+
+> [!note] Perché 15 alzate e non 17
+> La scala vera ha 17 alzate da 17,6 cm, che in scala diventano 1,76 mm: nessun materiale ha questo spessore. Con il cartonlegno ogni alzata è 2 mm, quindi le alzate sono 15. Prima rampa: 7 gradini più il pianerottolo intermedio, che arriva a 16 mm. Seconda rampa: 6 gradini più il pianerottolo d'arrivo, che arriva a 30 mm, a filo con il pavimento dello studio. Le rampe restano lunghe come nel progetto (22,4 e 19,6 mm), quindi le pedate sono un po' più lunghe di quelle vere (2,8 mm): **3,2 mm** nella prima rampa e **3,3 mm** nella seconda.
+
+| | Gradini | Alzata | Pedata | Pezzo (pedata + incollaggio) |
+|---|---|---|---|---|
+| Prima rampa (G21) | 7 | 2 mm | 3,2 mm | 9 × 6,4 mm |
+| Seconda rampa (G22) | 6 | 2 mm | 3,3 mm | 9 × 6,5 mm |
+
+1. Sul foglio G21 e G22 sono due strisce larghe 9 mm, lunghe 44,8 e 39,2 mm: tagliale a rettangolini lungo le linee tratteggiate (7 da 6,4 mm e 6 da 6,5 mm). Conviene segnare le linee con la squadretta e tagliarle tutte insieme, così i gradini vengono uguali.
+2. G23 è il pianerottolo d'arrivo (0,9 × 1 cm). Si incolla contro G08, dalla parte del soggiorno, a filo con la sua testa (lato di sopra a 3 cm da terra). Va da 8,39 a 9,39 cm dal filo sud, cioè da 1,01 a 2,01 cm dalla faccia di G17.
+3. Prima rampa (G21), tra 1,1 e 2 cm da G08. Il gradino 1 va sul pavimento, con il bordo davanti a 1,73 cm dalla faccia di G17. Il gradino 2 va sopra il 1, spostato verso nord di 3,2 mm; il 3 sopra il 2, e così via fino al 7.
+4. G20 è il pianerottolo intermedio (2 × 1,1 cm). Si appoggia sulla metà libera del gradino 7 e si incolla anche nell'angolo tra G08 e G18: il suo lato di sopra viene a 1,6 cm da terra.
+5. Seconda rampa (G22), contro G08. Il gradino 1 si incolla a G08 e al bordo di G20, con il lato di sotto a filo del lato di sopra di G20 (1,6 cm da terra). Il 2 va sopra il 1, spostato verso sud di 3,3 mm, e così via fino al 6, che finisce sotto G23. Se il 6 ci va stretto, carteggia un pelo la sua testa.
+6. Usa pochissima vinilica, data con uno stuzzicadenti, e una pinzetta: i pezzi sono piccoli. Prima di incollare il gradino successivo aspetta che quello sotto abbia fatto presa.
 
 #### Passo 8: i parapetti in vetro
 
-![[gaspar-nadia-plastico-v1-passo-08.png|700]]
+![[gaspar-nadia-plastico-v2-passo-08.png|700]]
 
 I vetri si fanno con l'acetato (i fogli trasparenti per le copertine o le lucide), tagliato con le forbici o con il taglierino. Si incollano sopra lo spessore dei muri, in mezzo, con un velo di colla vinilica o di colla trasparente (la vinilica asciugando diventa trasparente).
 
@@ -496,7 +508,7 @@ I vetri si fanno con l'acetato (i fogli trasparenti per le copertine o le lucide
 
 #### Passo 9: i muretti, la vasca e i limoni
 
-![[gaspar-nadia-plastico-v1-passo-09.png|700]]
+![[gaspar-nadia-plastico-v2-passo-09.png|700]]
 
 I muretti sono alti 2 cm e tutti lasciano un passaggio di 0,8 cm.
 
@@ -508,7 +520,7 @@ I muretti sono alti 2 cm e tutti lasciano un passaggio di 0,8 cm.
 
 #### Passo 10: il tetto
 
-![[gaspar-nadia-plastico-v1-passo-10.png|700]]
+![[gaspar-nadia-plastico-v2-passo-10.png|700]]
 
 1. G28 è il tetto di soggiorno e studio, 15,83 × 5,47 cm. È un coperchio che si appoggia sopra G04 (il tratto alto), G17, G18 e G19, tutti alti 6 cm: copre tutto, anche lo spessore dei muri. Il lato lungo va dal filo est alla faccia esterna di G19; il lato corto dalla faccia sud di G17 alla faccia nord di G18.
 2. Puoi anche non incollarlo: così lo togli e fai vedere lo studio, la scala e la doppia altezza del soggiorno, e le foto dall'alto si possono fare con e senza tetto.
@@ -537,8 +549,8 @@ I muretti sono alti 2 cm e tutti lasciano un passaggio di 0,8 cm.
 | G18 | Muro nord di soggiorno e studio | 15,63 × 6 | 6 |
 | G19 | Muro ovest del soggiorno (vetrata) | 5,07 × 6 | 6 |
 | G20 | Pianerottolo intermedio | 2 × 1,1 | 7 |
-| G21 | Prima rampa | 2,64 × 0,9 | 7 |
-| G22 | Seconda rampa | 2,42 × 0,9 | 7 |
+| G21 | Gradini della prima rampa: striscia da tagliare in 7 pezzi da 0,9 × 0,64 | 4,48 × 0,9 | 7 |
+| G22 | Gradini della seconda rampa: striscia da tagliare in 6 pezzi da 0,9 × 0,65 | 3,92 × 0,9 | 7 |
 | G23 | Pianerottolo d'arrivo | 0,9 × 1 | 7 |
 | G24 | Muretto M1 | 4,08 × 2 | 9 |
 | G25 | Muretto M3 | 4,08 × 2 | 9 |

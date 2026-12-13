@@ -30,7 +30,7 @@ A = carica("aalto", "composizione-muuratsalo.py")       # Pezzo, tacche, pezzi_q
 G = carica("gaspar", "composizione-gaspar-nadia.py")    # misure della casa
 
 OUT = G.OUT
-VER = "v1"
+VER = "v2"          # v2 (13/12) = scala gradino per gradino invece delle rampe lisce
 PRE = "gaspar-nadia-plastico-%s-" % VER
 T = 0.2                 # cartonlegno
 T_BASE = 0.5            # Poliplat della base
@@ -51,6 +51,12 @@ Z_SOL = G.H_INT                         # 2,80 sotto il solaio
 Z_SOP = G.Z_LOFT                        # 3,00 sopra il solaio (terrazzo e studio)
 Z_MURI = G.Z_SOFF                       # 6,00 i muri alti arrivano sotto il tetto
 Z_TETTO = G.Z_TETTO                     # 6,20
+# la scala: alzata = spessore del cartonlegno
+N_G1, N_G2 = 7, 6                       # gradini delle due rampe (+ pianerottolo, + arrivo = 15 alzate)
+Z1 = (N_G1 + 1) * T                     # 1,60 sopra il pianerottolo intermedio
+PED1 = (G.Y_PIAN[0] - G.Y_R1[0]) / N_G1           # 0,32 (la rampa resta lunga 2,24 come nel progetto)
+PED2 = (G.Y_PIAN[0] - G.Y_ARR[1]) / N_G2          # 0,327 (la rampa resta lunga 1,96)
+assert abs(Z1 + N_G2 * T + T - G.Z_LOFT) < 1e-9
 
 
 def asse(a, b):
@@ -177,19 +183,32 @@ def pezzi():
     sol = [(XC, YS_IN), (XCW, YS_IN), (XCW, YMS), (XM, YMS), (XM, G.Y_MN[1]), (XC, G.Y_MN[1])]
     P.append(piano("G16", "Solaio: terrazzo, studio e portico (a L)", 5, [(x, y, Z_SOL) for x, y in sol],
                    [(round(x - XC, 3), round(y - YS_IN, 3)) for x, y in sol]))
-    # --- 7. la scala: pianerottoli e rampe (lastre inclinate)
-    zp = G.Z_PIAN - T                                     # sotto il pianerottolo intermedio
+    # --- 7. la scala, gradino per gradino (scelta di Nadia, 13/12): ogni gradino e' un rettangolino di
+    # cartonlegno, quindi l'alzata e' lo spessore del cartonlegno (2 mm). Ogni gradino e' lungo due pedate:
+    # meta' si vede, meta' sta sotto il gradino sopra (e' la parte dove si incolla); l'ultimo va sotto il pianerottolo.
+    # 3,00 / 0,2 = 15 alzate invece delle 17 vere: 7 gradini + il pianerottolo intermedio, 6 gradini + l'arrivo.
     P.append(piano("G20", "Pianerottolo intermedio", 7,
-                   [(G.R2[0], G.Y_PIAN[0], zp), (G.R1[1], G.Y_PIAN[0], zp), (G.R1[1], YMN, zp), (G.R2[0], YMN, zp)],
+                   [(G.R2[0], G.Y_PIAN[0], Z1 - T), (G.R1[1], G.Y_PIAN[0], Z1 - T), (G.R1[1], YMN, Z1 - T), (G.R2[0], YMN, Z1 - T)],
                    A.rett(round(G.R1[1] - G.R2[0], 2), round(YMN - G.Y_PIAN[0], 2))))
-    l1 = math.hypot(G.Y_PIAN[0] - G.Y_R1[0], zp)
-    P.append(piano("G21", "Prima rampa", 7,
-                   [(G.R1[0], G.Y_R1[0], 0), (G.R1[1], G.Y_R1[0], 0), (G.R1[1], G.Y_PIAN[0], zp), (G.R1[0], G.Y_PIAN[0], zp)],
-                   A.rett(round(l1, 2), 0.90)))
-    l2 = math.hypot(G.Y_PIAN[0] - G.Y_ARR[1], Z_SOL - zp)
-    P.append(piano("G22", "Seconda rampa", 7,
-                   [(G.R2[0], G.Y_ARR[1], Z_SOL), (G.R2[1], G.Y_ARR[1], Z_SOL), (G.R2[1], G.Y_PIAN[0], zp), (G.R2[0], G.Y_PIAN[0], zp)],
-                   A.rett(round(l2, 2), 0.90)))
+    for k in range(N_G1):            # prima rampa: si sale verso nord, dal piede a 9,11
+        y = G.Y_R1[0] + k * PED1
+        g = piano("G21", "Gradini della prima rampa (7)", 7,
+                  [(G.R1[0], y, k * T), (G.R1[1], y, k * T), (G.R1[1], y + 2 * PED1, k * T), (G.R1[0], y + 2 * PED1, k * T)],
+                  A.rett(0.90, round(2 * PED1, 3)))
+        g.foglio = False
+        P.append(g)
+    for k in range(N_G2):            # seconda rampa: si sale verso sud, dal bordo del pianerottolo (11,35)
+        y = G.Y_PIAN[0] - (k + 2) * PED2
+        g = piano("G22", "Gradini della seconda rampa (6)", 7,
+                  [(G.R2[0], y, Z1 + k * T), (G.R2[1], y, Z1 + k * T), (G.R2[1], y + 2 * PED2, Z1 + k * T), (G.R2[0], y + 2 * PED2, Z1 + k * T)],
+                  A.rett(0.90, round(2 * PED2, 3)))
+        g.foglio = False
+        P.append(g)
+    # sul foglio i gradini si disegnano come una striscia larga 0,9 da tagliare a pezzetti
+    for cod, nome, n, ped in (("G21", "Gradini della prima rampa (7)", N_G1, PED1), ("G22", "Gradini della seconda rampa (6)", N_G2, PED2)):
+        s = piano(cod, nome, 99, [], A.rett(round(n * 2 * ped, 2), 0.90))
+        s.tagli = [round(i * 2 * ped, 3) for i in range(1, n)]
+        P.append(s)
     P.append(piano("G23", "Pianerottolo d'arrivo", 7,
                    [(G.R2[0], G.Y_ARR[0], Z_SOL), (G.R2[1], G.Y_ARR[0], Z_SOL), (G.R2[1], G.Y_ARR[1], Z_SOL), (G.R2[0], G.Y_ARR[1], Z_SOL)],
                    A.rett(0.90, 1.00)))
@@ -480,7 +499,7 @@ FILE = [["G04", "G17", "G18", "G19", "G28"],
 
 
 def disposizione(P):
-    per = {p.cod: p for p in P}
+    per = {p.cod: p for p in P if getattr(p, "foglio", True)}
     posti, y = [], 0.0
     for fila in FILE:
         x, hmax = 0.0, 0.0
@@ -522,6 +541,9 @@ def taglio_foglio(P, path):
         for u1, v1, u2, v2 in p.buchi:
             d += " M " + " L ".join("%.1f %.1f" % fn(u, v) for u, v in [(u1, v1), (u2, v1), (u2, v2), (u1, v2)]) + " Z"
         out.append(f'<path d="{d}" fill="#f6c9c9" fill-rule="evenodd" stroke="{A.ROSSO}" stroke-width="1.3"/>')
+        for u in getattr(p, "tagli", []):      # la striscia dei gradini: dove tagliarla
+            a, b = fn(u, 0), fn(u, h)
+            out.append(f'<line x1="{a[0]:.1f}" y1="{a[1]:.1f}" x2="{b[0]:.1f}" y2="{b[1]:.1f}" stroke="{A.ROSSO}" stroke-width="0.8" stroke-dasharray="3,2"/>')
     for p, X, Y, w, h in posti:
         dims = "%s × %s" % (num(w), num(h))
         cx, cy = o[0] + (X + w / 2) * s, o[1] + (Y + h / 2) * s
@@ -551,6 +573,196 @@ def taglio_foglio(P, path):
     return posti, fondo
 
 
+# =====================================================================================
+# Lo schema della scala (misure in mm, ingrandito)
+# =====================================================================================
+def schema_scala(path):
+    p1, p2 = PED1 * 10, PED2 * 10            # pedate in mm
+    a = T * 10                                # alzata = cartonlegno, 2 mm
+    W, H = 1500, 1640
+    o = []
+    ROSA, BORDO, GR, BL = "#f6c9c9", A.ROSSO, "#d6d6d6", A.BLU
+
+    def R(x, y, w, h, fill=ROSA, col=BORDO, sw=1.2, extra=""):
+        o.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{fill}" stroke="{col}" stroke-width="{sw}" {extra}/>')
+
+    def Ln(x1, y1, x2, y2, col="#333", sw=1, dash=None):
+        d = f' stroke-dasharray="{dash}"' if dash else ""
+        o.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{col}" stroke-width="{sw}"{d}/>')
+
+    def Tx(x, y, t, size=13, bold=False, col="#333", anchor="middle", rot=0):
+        o.append(A._txt(x, y, t, size, bold, col, rot, anchor))
+
+    def Q(x1, x2, y, lab, sotto=False, col=BL):          # quota orizzontale
+        Ln(x1, y, x2, y, "#888", 0.8)
+        for x in (x1, x2):
+            Ln(x - 4, y + 4, x + 4, y - 4, "#333", 1.2)
+        Tx((x1 + x2) / 2, y + (16 if sotto else -5), lab, 12, False, col)
+
+    def QV(y1, y2, x, lab, col=BL):                      # quota verticale, testo a sinistra
+        Ln(x, y1, x, y2, "#888", 0.8)
+        for y in (y1, y2):
+            Ln(x - 4, y + 4, x + 4, y - 4, "#333", 1.2)
+        Tx(x - 7, (y1 + y2) / 2, lab, 12, False, col, rot=-90)
+
+    righe = ('<defs><pattern id="righe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+             '<line x1="0" y1="0" x2="0" y2="6" stroke="#c99" stroke-width="2"/></pattern>'
+             '<pattern id="muro" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+             '<line x1="0" y1="0" x2="0" y2="6" stroke="#999" stroke-width="1.5"/></pattern></defs>')
+    Tx(16, 32, "La scala del soggiorno, gradino per gradino (misure in mm, disegni ingranditi)", 21, True, anchor="start")
+    Tx(16, 56, "Ogni gradino è un rettangolino di cartonlegno: l'alzata è lo spessore del cartonlegno (2 mm). "
+               "Ogni gradino è lungo due pedate: metà si vede, metà sta sotto il gradino di sopra ed è la parte dove si incolla.", 13, False, "#555", "start")
+
+    # --- 1. il pezzo di un gradino
+    k = 22
+    Tx(16, 100, "1. Il pezzo di un gradino (visto dall'alto)", 16, True, anchor="start")
+    x0 = 60
+    for nome, p_, n, cod in (("prima rampa", p1, N_G1, "G21"), ("seconda rampa", p2, N_G2, "G22")):
+        y0 = 130
+        R(x0, y0, 9 * k, p_ * k, "#fbe3e3")
+        R(x0, y0 + p_ * k, 9 * k, p_ * k, "url(#righe)")
+        Tx(x0 + 4.5 * k, y0 + p_ * k / 2 + 5, "si vede (pedata)", 12)
+        Tx(x0 + 4.5 * k, y0 + 1.5 * p_ * k + 5, "si incolla qui sotto il gradino di sopra", 11, False, "#7a0000")
+        Q(x0, x0 + 9 * k, y0 + 2 * p_ * k + 22, "9", True)
+        Ln(x0 + 9 * k + 18, y0, x0 + 9 * k + 18, y0 + 2 * p_ * k, "#888", 0.8)
+        for yy, lab in ((y0 + p_ * k / 2, num(p_, 1)), (y0 + 1.5 * p_ * k, num(p_, 1))):
+            Tx(x0 + 9 * k + 24, yy + 4, lab, 12, False, BL, "start")
+        for yy in (y0, y0 + p_ * k, y0 + 2 * p_ * k):
+            Ln(x0 + 9 * k + 14, yy + 4, x0 + 9 * k + 22, yy - 4, "#333", 1.2)
+        Tx(x0 + 4.5 * k, y0 + 2 * p_ * k + 62, f"{cod}: {nome}, {n} pezzi da 9 × {num(2 * p_, 1)} mm", 13, True, "#7a0000")
+        Tx(x0 + 4.5 * k, y0 + 2 * p_ * k + 80, f"pedata {num(p_, 1)} + incollaggio {num(p_, 1)}, spessi 2 mm (alzata)", 12, False, "#555")
+        x0 += 330
+    # testo a destra
+    tx = 720
+    for i, t in enumerate(["La scala vera ha 17 alzate da 17,6 cm (in scala 1,76 mm).",
+                           "Il cartonlegno è spesso 2 mm, quindi nel plastico ogni alzata è 2 mm",
+                           "e le alzate sono 15: 7 gradini + il pianerottolo intermedio (16 mm),",
+                           "poi 6 gradini + il pianerottolo d'arrivo (30 mm, a filo dello studio).",
+                           "Le rampe restano lunghe come nel progetto (22,4 e 19,6 mm),",
+                           "per questo la pedata è 3,2 mm nella prima e 3,3 nella seconda.",
+                           "I gradini si tagliano da due strisce larghe 9 mm (G21 e G22 sul foglio)."]):
+        Tx(tx, 150 + i * 21, t, 13, False, "#333", "start")
+
+    # --- 2. la prima rampa di fianco
+    k = 13
+    Tx(16, 380, "2. La prima rampa vista di fianco (da est): si sale verso nord", 16, True, anchor="start")
+    bx, by = 90, 800                     # piede della rampa, pavimento
+    Ln(bx - 60, by, bx + 36 * k, by, "#333", 1.5)
+    Tx(bx - 55, by + 18, "pavimento", 11, False, "#555", "start")
+    for i in range(N_G1):
+        R(bx + i * p1 * k, by - (i + 1) * a * k, 2 * p1 * k, a * k)
+        Tx(bx + (i + 0.5) * p1 * k, by - (i + 1) * a * k - 6, str(i + 1), 11, True, "#7a0000")
+    lx = bx + N_G1 * p1 * k
+    R(lx, by - (N_G1 + 1) * a * k, 11 * k, a * k, "#e7e7e7", "#555")
+    Tx(lx + 5.5 * k, by - (N_G1 + 1) * a * k - 6, "G20 pianerottolo", 12, True, "#333")
+    R(lx + 11 * k, by - 19 * k, 2 * k, 19 * k, "url(#muro)", "#555")
+    Tx(lx + 12 * k, by - 19 * k - 8, "G18", 12, True, "#333")
+    Q(bx, bx + p1 * k, by + 22, num(p1, 1), True)
+    Q(bx, lx, by + 48, "7 pedate = %s" % num(N_G1 * p1, 1), True)
+    Q(lx, lx + 11 * k, by + 48, "11", True)
+    QV(by, by - a * k, bx - 20, "2")
+    QV(by, by - (N_G1 + 1) * a * k, bx - 40, "16")
+    Tx(bx + 10, by - 290, "ogni gradino si appoggia per metà", 12, False, "#555", "start")
+    Tx(bx + 10, by - 274, "su quello sotto; il 7° va sotto il pianerottolo", 12, False, "#555", "start")
+
+    # --- 3. la seconda rampa di fianco
+    Tx(720, 380, "3. La seconda rampa vista di fianco (da ovest): si sale verso sud", 16, True, anchor="start")
+    bx, by = 740, 800
+    z0 = by - (N_G1 + 1) * a * k          # quota 16 mm
+    Ln(bx - 20, by, bx + 40 * k, by, "#333", 1.5)
+    R(bx, z0, 11 * k, a * k, "#e7e7e7", "#555")
+    Tx(bx + 5.5 * k, z0 + a * k + 16, "G20", 12, True, "#333")
+    s0 = bx + 11 * k
+    for i in range(N_G2):
+        R(s0 + i * p2 * k, z0 - (i + 1) * a * k, 2 * p2 * k, a * k)
+        Tx(s0 + (i + 0.5) * p2 * k, z0 - (i + 1) * a * k - 6, str(i + 1), 11, True, "#7a0000")
+    ax = s0 + N_G2 * p2 * k
+    R(ax, z0 - (N_G2 + 1) * a * k, 10 * k, a * k, "#e7e7e7", "#555")
+    Tx(ax + 5 * k, z0 - (N_G2 + 1) * a * k - 8, "G23 arrivo (incollato a G08)", 12, True, "#333")
+    Q(s0, s0 + p2 * k, by + 22, num(p2, 1), True)
+    Q(s0, ax, by + 48, "6 pedate = %s" % num(N_G2 * p2, 1), True)
+    Q(ax, ax + 10 * k, by + 48, "10", True)
+    Q(bx, s0, by + 48, "11", True)
+    QV(by, z0, bx - 16, "16")
+    QV(by, z0 - (N_G2 + 1) * a * k, bx - 36, "30")
+    Tx(s0 + 10, z0 + 60, "anche qui ogni gradino si appoggia per metà su quello sotto;", 12, False, "#555", "start")
+    Tx(s0 + 10, z0 + 76, "il 1° tocca il bordo di G20, il 6° va sotto G23;", 12, False, "#555", "start")
+    Tx(s0 + 10, z0 + 92, "tutti si incollano anche di fianco a G08", 12, False, "#555", "start")
+
+    # --- 4. la pianta della scala
+    k = 9.5
+    Tx(16, 930, "4. La scala in pianta (sud in alto, est a sinistra), con le distanze dai muri", 16, True, anchor="start")
+    ox, oy = 330 - XM * 10 * k, 980 - (YMS + T) * 10 * k + 10 * k
+    X = lambda xm: ox + xm * 10 * k           # xm in cm del plastico
+    Y = lambda ym: oy + ym * 10 * k
+    R(X(XM), Y(YMS), (XM + T - XM) * 10 * k, (YMN - YMS + T) * 10 * k, "url(#muro)", "#555")
+    Tx(X(XM) - 8, Y(10.0), "G08", 12, True, "#333", "end")
+    R(X(XM), Y(YMS), (G.R1[1] + 0.6 - XM) * 10 * k, T * 10 * k, "url(#muro)", "#555")
+    Tx(X(G.R1[1] + 0.7), Y(YMS) + 14, "G17", 12, True, "#333", "start")
+    R(X(XM), Y(YMN), (G.R1[1] + 0.6 - XM) * 10 * k, T * 10 * k, "url(#muro)", "#555")
+    Tx(X(G.R1[1] + 0.7), Y(YMN) + 14, "G18", 12, True, "#333", "start")
+    R(X(G.R2[0]), Y(G.Y_ARR[0]), 9 * k, 10 * k, "#e7e7e7", "#555")
+    Tx(X(G.R2[0]) + 4.5 * k, Y(G.Y_ARR[0]) + 5 * k + 4, "G23", 12, True, "#333")
+    R(X(G.R2[0]), Y(G.Y_PIAN[0]), 20 * k, 11 * k, "#e7e7e7", "#555")
+    Tx(X(G.R2[0]) + 10 * k, Y(G.Y_PIAN[0]) + 5.5 * k + 4, "G20", 12, True, "#333")
+    for i in range(N_G1):                     # pedate viste della prima rampa
+        y1 = G.Y_R1[0] + i * PED1
+        R(X(G.R1[0]), Y(y1), 9 * k, PED1 * 10 * k)
+        Tx(X(G.R1[0]) + 4.5 * k, Y(y1) + PED1 * 5 * k + 4, str(i + 1), 10, True, "#7a0000")
+    for i in range(N_G2):
+        y2 = G.Y_PIAN[0] - (i + 1) * PED2
+        R(X(G.R2[0]), Y(y2), 9 * k, PED2 * 10 * k)
+        Tx(X(G.R2[0]) + 4.5 * k, Y(y2) + PED2 * 5 * k + 4, str(i + 1), 10, True, "#7a0000")
+    # quote
+    Q(X(XM + T), X(G.R2[1]), Y(YMS) - 30, "9")
+    Q(X(G.R2[1]), X(G.R1[0]), Y(YMS) - 30, "2")
+    Q(X(G.R1[0]), X(G.R1[1]), Y(YMS) - 30, "9")
+    Ln(X(XM + T), Y(YMS) - 26, X(XM + T), Y(YMS), "#bbb", 0.6, "2,2")
+    for xx in (G.R2[1], G.R1[0], G.R1[1]):
+        Ln(X(xx), Y(YMS) - 26, X(xx), Y(G.Y_ARR[0]), "#bbb", 0.6, "2,2")
+    def catena(xq, pts, labs, destra=True):
+        for (u, v), lab in zip(zip(pts, pts[1:]), labs):
+            Ln(xq, Y(u), xq, Y(v), "#888", 0.8)
+            for yy in (Y(u), Y(v)):
+                Ln(xq - 4, yy + 4, xq + 4, yy - 4, "#333", 1.2)
+            if destra:
+                Tx(xq + 8, (Y(u) + Y(v)) / 2 + 4, lab, 12, False, BL, "start")
+            else:
+                Tx(xq - 8, (Y(u) + Y(v)) / 2 + 4, lab, 12, False, BL, "end")
+        for u in pts:
+            Ln(min(xq, X(G.R1[1])), Y(u), max(xq, X(XM)), Y(u), "#ddd", 0.6, "2,2")
+    mm = lambda v: num(v * 10, 1)
+    catena(X(G.R1[1]) + 40, [YMS + T, G.Y_R1[0], G.Y_PIAN[0], YMN],
+           [mm(G.Y_R1[0] - YMS - T), "22,4 prima rampa", "11 G20"])
+    catena(X(XM) - 40, [YMS + T, G.Y_ARR[0], G.Y_ARR[1], G.Y_PIAN[0], YMN],
+           [mm(G.Y_ARR[0] - YMS - T), "10 G23", "19,6 seconda rampa", "11 G20"], destra=False)
+    # frecce: si sale
+    Tx(X(G.R1[0]) + 4.5 * k, Y(G.Y_R1[0]) - 6, "piede", 11, False, "#555")
+    Tx(X(G.R2[0]) + 4.5 * k, Y(G.Y_ARR[0]) - 6, "studio +3,00", 11, False, "#555")
+
+    # --- 5. come montarla
+    tx, ty = 800, 970
+    Tx(tx, ty, "5. Come montarla", 16, True, anchor="start")
+    passi = ["1. Taglia le strisce G21 e G22 (larghe 9 mm) a rettangolini: 7 da 6,4 mm e 6 da 6,5 mm.",
+             "2. Incolla G23 contro G08, a filo con la sua testa: il lato di sopra a 30 mm da terra,",
+             "    da 10,1 a 20,1 mm dalla faccia di G17.",
+             "3. Prima rampa: il gradino 1 va sul pavimento, a %s mm da G17 e tra 11 e 20 mm da G08." % mm(G.Y_R1[0] - YMS - T),
+             "    Il 2 va sopra il 1, spostato verso nord di 3,2 mm; e così via fino al 7.",
+             "4. G20 si appoggia sulla metà libera del gradino 7 e si incolla anche a G08 e G18:",
+             "    il suo lato di sopra viene a 16 mm da terra.",
+             "5. Seconda rampa, contro G08: il gradino 1 si incolla a G08 e al bordo di G20,",
+             "    con il lato di sotto a 16 mm da terra (a filo del lato di sopra di G20).",
+             "    Il 2 va sopra il 1, spostato verso sud di 3,3 mm; e così via fino al 6,",
+             "    che finisce sotto G23. Se ci va stretto, carteggia un pelo la sua testa.",
+             "6. Pochissima vinilica, data con uno stuzzicadenti, e una pinzetta: i pezzi sono piccoli."]
+    for i, t in enumerate(passi):
+        Tx(tx, ty + 28 + i * 21, t, 13, False, "#333", "start")
+    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
+           '<rect width="100%" height="100%" fill="#ffffff"/>', righe] + o + ["</svg>"]
+    with open(path, "w") as fh:
+        fh.write("\n".join(svg))
+
+
 TITOLI = {1: "Passo 1: la base", 2: "Passo 2: il recinto", 3: "Passo 3: i muri del blocco basso",
           4: "Passo 4: le pareti interne e il pilastro", 5: "Passo 5: il solaio (terrazzo, studio, portico)",
           6: "Passo 6: i muri alti di soggiorno e studio", 7: "Passo 7: la scala",
@@ -574,6 +786,7 @@ def main():
     posti, fondo = taglio_foglio(P, OUT + PRE + "1-taglio-foglio.svg")
     cod = ["G03", "G04", "G06", "G08", "G09", "G10", "G13", "G14", "G17", "G18", "G19"]
     pezzi_quotati(P, OUT + PRE + "2-pezzi-quotati.svg", codici=cod)
+    schema_scala(OUT + PRE + "3-scala.svg")
     for k, t in TITOLI.items():
         vista3d_png(P, k, t, OUT + PRE + "passo-%02d.png" % k)
     print("fondo delle file: %.2f cm" % fondo)
