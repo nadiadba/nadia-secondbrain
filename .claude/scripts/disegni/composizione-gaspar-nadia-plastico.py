@@ -30,7 +30,7 @@ A = carica("aalto", "composizione-muuratsalo.py")       # Pezzo, tacche, pezzi_q
 G = carica("gaspar", "composizione-gaspar-nadia.py")    # misure della casa
 
 OUT = G.OUT
-VER = "v2"          # v2 (13/12) = scala gradino per gradino invece delle rampe lisce
+VER = "v3"          # v3 (13/12) = dettaglio ingrandito dei gradini sul foglio; v2 (13/12) = scala gradino per gradino invece delle rampe lisce
 PRE = "gaspar-nadia-plastico-%s-" % VER
 T = 0.2                 # cartonlegno
 T_BASE = 0.5            # Poliplat della base
@@ -562,9 +562,26 @@ def taglio_foglio(P, path):
             out.append(A._txt(cx + 3, cy, p.cod + " " + dims.replace(" ", ""), 7.5, True, rot=-90))
         else:
             out.append(A._txt(cx, cy + 3, p.cod + " " + dims.replace(" ", ""), 7.5, True))
-    out.append(A._txt(o[0] + 35 * s, o[1] + 33 * s, "avanza tutta la parte verde: in basso una striscia intera di 70 × %s cm" % num(50 - fondo, 1),
+    # dettaglio ingrandito delle strisce dei gradini
+    strisce = [(p, X, Y, w, h) for p, X, Y, w, h in posti if getattr(p, "tagli", None)]
+    if strisce:
+        z = 4 * s                                   # ingrandimento 4 volte
+        ix, iy = o[0] + 30 * s, o[1] + 20 * s
+        out.append(f'<rect x="{ix - 20:.0f}" y="{iy - 50:.0f}" width="{4.48 * z + 260:.0f}" height="{2 * 0.9 * z + 150:.0f}" fill="#ffffff" stroke="#999" stroke-width="1" stroke-dasharray="4,3"/>')
+        out.append(A._txt(ix, iy - 26, "Dettaglio ingrandito 4 volte: le strisce dei gradini (a destra della terza fila). Misure in mm.", 14, True, "#333", anchor="start"))
+        for r, (p, X, Y, w, h) in enumerate(strisce):
+            yy = iy + r * (0.9 * z + 50)
+            n = len(p.tagli) + 1
+            lp = w / n
+            for i in range(n):
+                out.append(f'<rect x="{ix + i * lp * z:.1f}" y="{yy:.1f}" width="{lp * z:.1f}" height="{0.9 * z:.1f}" fill="#f6c9c9" stroke="{A.ROSSO}" stroke-width="1.3"/>')
+                out.append(A._txt(ix + (i + 0.5) * lp * z, yy + 0.45 * z - 2, str(i + 1), 13, True))
+                out.append(A._txt(ix + (i + 0.5) * lp * z, yy + 0.45 * z + 14, num(lp * 10, 1), 11, False, A.BLU))
+            out.append(A._txt(ix + w * z + 12, yy + 0.45 * z - 4, "%s: %d gradini" % (p.cod, n), 13, True, "#7a0000", anchor="start"))
+            out.append(A._txt(ix + w * z + 12, yy + 0.45 * z + 14, "striscia %s × 9 mm" % num(w * 10, 1), 12, False, "#333", anchor="start"))
+    out.append(A._txt(o[0] + 35 * s, o[1] + 37 * s, "avanza tutta la parte verde: in basso una striscia intera di 70 × %s cm" % num(50 - fondo, 1),
                       18, False, "#4c7a3d"))
-    out.append(A._txt(o[0] + 35 * s, o[1] + 33 * s + 24, "(tienila per il plastico 1:50 o per rifare un pezzo che si rompe)", 14, False, "#4c7a3d"))
+    out.append(A._txt(o[0] + 35 * s, o[1] + 37 * s + 24, "(tienila per il plastico 1:50 o per rifare un pezzo che si rompe)", 14, False, "#4c7a3d"))
     out.append(f'<text x="16" y="{o[1] + 50 * s + 30}" {FONT} font-size="14" fill="#555">Tra i pezzi non c\'è spazio: due pezzi vicini hanno la linea di taglio in comune. '
                f'I pezzi della stessa fila stanno attaccati al bordo in alto della fila, così le file si staccano con un taglio lungo.</text>')
     out.append("</svg>")
