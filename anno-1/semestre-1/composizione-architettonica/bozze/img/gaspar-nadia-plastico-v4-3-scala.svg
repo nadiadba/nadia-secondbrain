@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1640" width="1500" height="1640">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><pattern id="righe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#c99" stroke-width="2"/></pattern><pattern id="muro" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#999" stroke-width="1.5"/></pattern></defs>
+<text x="16.0" y="32.0" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">La scala del soggiorno, gradino per gradino (misure in mm, disegni ingranditi)</text>
+<text x="16.0" y="56.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">Ogni gradino è un rettangolino di cartonlegno: l'alzata è lo spessore del cartonlegno (2 mm). Ogni gradino è lungo due pedate: metà si vede, metà sta sotto il gradino di sopra ed è la parte dove si incolla.</text>
+<text x="16.0" y="100.0" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">1. Il pezzo di un gradino (visto dall'alto)</text>
+<rect x="60.0" y="130.0" width="198.0" height="66.0" fill="#fbe3e3" stroke="#c62828" stroke-width="1.2" />
+<rect x="60.0" y="196.0" width="198.0" height="66.0" fill="url(#righe)" stroke="#c62828" stroke-width="1.2" />
+<text x="159.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">si vede (pedata)</text>
+<text x="159.0" y="234.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">si incolla qui sotto il gradino di sopra</text>
+<line x1="60.0" y1="284.0" x2="258.0" y2="284.0" stroke="#888" stroke-width="0.8"/>
+<line x1="56.0" y1="288.0" x2="64.0" y2="280.0" stroke="#333" stroke-width="1.2"/>
+<line x1="254.0" y1="288.0" x2="262.0" y2="280.0" stroke="#333" stroke-width="1.2"/>
+<text x="159.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">9</text>
+<line x1="276.0" y1="130.0" x2="276.0" y2="262.0" stroke="#888" stroke-width="0.8"/>
+<text x="282.0" y="167.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">3</text>
+<text x="282.0" y="233.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">3</text>
+<line x1="272.0" y1="134.0" x2="280.0" y2="126.0" stroke="#333" stroke-width="1.2"/>
+<line x1="272.0" y1="200.0" x2="280.0" y2="192.0" stroke="#333" stroke-width="1.2"/>
+<line x1="272.0" y1="266.0" x2="280.0" y2="258.0" stroke="#333" stroke-width="1.2"/>
+<text x="159.0" y="324.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">G21: prima rampa, 7 pezzi da 9 × 6 mm</text>
+<text x="159.0" y="342.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">pedata 3 + incollaggio 3, spessi 2 mm (alzata)</text>
+<rect x="390.0" y="130.0" width="198.0" height="66.0" fill="#fbe3e3" stroke="#c62828" stroke-width="1.2" />
+<rect x="390.0" y="196.0" width="198.0" height="66.0" fill="url(#righe)" stroke="#c62828" stroke-width="1.2" />
+<text x="489.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">si vede (pedata)</text>
+<text x="489.0" y="234.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">si incolla qui sotto il gradino di sopra</text>
+<line x1="390.0" y1="284.0" x2="588.0" y2="284.0" stroke="#888" stroke-width="0.8"/>
+<line x1="386.0" y1="288.0" x2="394.0" y2="280.0" stroke="#333" stroke-width="1.2"/>
+<line x1="584.0" y1="288.0" x2="592.0" y2="280.0" stroke="#333" stroke-width="1.2"/>
+<text x="489.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">9</text>
+<line x1="606.0" y1="130.0" x2="606.0" y2="262.0" stroke="#888" stroke-width="0.8"/>
+<text x="612.0" y="167.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">3</text>
+<text x="612.0" y="233.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">3</text>
+<line x1="602.0" y1="134.0" x2="610.0" y2="126.0" stroke="#333" stroke-width="1.2"/>
+<line x1="602.0" y1="200.0" x2="610.0" y2="192.0" stroke="#333" stroke-width="1.2"/>
+<line x1="602.0" y1="266.0" x2="610.0" y2="258.0" stroke="#333" stroke-width="1.2"/>
+<text x="489.0" y="324.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">G22: seconda rampa, 6 pezzi da 9 × 6 mm</text>
+<text x="489.0" y="342.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">pedata 3 + incollaggio 3, spessi 2 mm (alzata)</text>
+<text x="720.0" y="150.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">La scala vera ha 17 alzate da 17,6 cm (in scala 1,76 mm).</text>
+<text x="720.0" y="171.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">Il cartonlegno è spesso 2 mm, quindi nel plastico ogni alzata è 2 mm</text>
+<text x="720.0" y="192.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">e le alzate sono 15: 7 gradini + il pianerottolo intermedio (16 mm),</text>
+<text x="720.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">poi 6 gradini + il pianerottolo d'arrivo (30 mm, a filo dello studio).</text>
+<text x="720.0" y="234.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">La pedata è 3 mm in tutte e due le rampe (la vera è 28 cm, in scala 2,8 mm):</text>
+<text x="720.0" y="255.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">la prima rampa viene lunga 21 mm, la seconda 18 mm.</text>
+<text x="720.0" y="276.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">I gradini si tagliano da due strisce larghe 9 mm (G21 e G22 sul foglio).</text>
+<text x="16.0" y="380.0" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">2. La prima rampa vista di fianco (da est): si sale verso nord</text>
+<line x1="30.0" y1="800.0" x2="558.0" y2="800.0" stroke="#333" stroke-width="1.5"/>
+<text x="35.0" y="818.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#555" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">pavimento</text>
+<rect x="90.0" y="774.0" width="78.0" height="26.0" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="109.5" y="768.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">1</text>
+<rect x="129.0" y="748.0" width="78.0" height="26.0" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="148.5" y="742.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">2</text>
+<rect x="168.0" y="722.0" width="78.0" height="26.0" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="187.5" y="716.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">3</text>
+<rect x="207.0" y="696.0" width="78.0" height="26.0" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="226.5" y="690.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">4</text>
+<rect x="246.0" y="670.0" width="78.0" height="26.0" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="265.5" y="664.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">5</text>
+<rect x="285.0" y="644.0" width="78.0" height="26.0" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="304.5" y="638.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">6</text>
+<rect x="324.0" y="618.0" width="78.0" height="26.0" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="343.5" y="612.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">7</text>
+<rect x="363.0" y="592.0" width="143.0" height="26.0" fill="#e7e7e7" stroke="#555" stroke-width="1.2" />
+<text x="434.5" y="586.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">G20 pianerottolo</text>
+<rect x="506.0" y="553.0" width="26.0" height="247.0" fill="url(#muro)" stroke="#555" stroke-width="1.2" />
+<text x="519.0" y="545.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">G18</text>
+<line x1="90.0" y1="822.0" x2="129.0" y2="822.0" stroke="#888" stroke-width="0.8"/>
+<line x1="86.0" y1="826.0" x2="94.0" y2="818.0" stroke="#333" stroke-width="1.2"/>
+<line x1="125.0" y1="826.0" x2="133.0" y2="818.0" stroke="#333" stroke-width="1.2"/>
+<text x="109.5" y="838.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">3</text>
+<line x1="90.0" y1="848.0" x2="363.0" y2="848.0" stroke="#888" stroke-width="0.8"/>
+<line x1="86.0" y1="852.0" x2="94.0" y2="844.0" stroke="#333" stroke-width="1.2"/>
+<line x1="359.0" y1="852.0" x2="367.0" y2="844.0" stroke="#333" stroke-width="1.2"/>
+<text x="226.5" y="864.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">7 pedate = 21</text>
+<line x1="363.0" y1="848.0" x2="506.0" y2="848.0" stroke="#888" stroke-width="0.8"/>
+<line x1="359.0" y1="852.0" x2="367.0" y2="844.0" stroke="#333" stroke-width="1.2"/>
+<line x1="502.0" y1="852.0" x2="510.0" y2="844.0" stroke="#333" stroke-width="1.2"/>
+<text x="434.5" y="864.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">11</text>
+<line x1="70.0" y1="800.0" x2="70.0" y2="774.0" stroke="#888" stroke-width="0.8"/>
+<line x1="66.0" y1="804.0" x2="74.0" y2="796.0" stroke="#333" stroke-width="1.2"/>
+<line x1="66.0" y1="778.0" x2="74.0" y2="770.0" stroke="#333" stroke-width="1.2"/>
+<text x="63.0" y="787.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke" transform="rotate(-90 63.0 787.0)">2</text>
+<line x1="50.0" y1="800.0" x2="50.0" y2="592.0" stroke="#888" stroke-width="0.8"/>
+<line x1="46.0" y1="804.0" x2="54.0" y2="796.0" stroke="#333" stroke-width="1.2"/>
+<line x1="46.0" y1="596.0" x2="54.0" y2="588.0" stroke="#333" stroke-width="1.2"/>
+<text x="43.0" y="696.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke" transform="rotate(-90 43.0 696.0)">16</text>
+<text x="100.0" y="510.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#555" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">ogni gradino si appoggia per metà</text>
+<text x="100.0" y="526.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#555" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">su quello sotto; il 7° va sotto il pianerottolo</text>
+<text x="720.0" y="380.0" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">3. La seconda rampa vista di fianco (da ovest): si sale verso sud</text>
+<line x1="720.0" y1="800.0" x2="1260.0" y2="800.0" stroke="#333" stroke-width="1.5"/>
+<rect x="740.0" y="592.0" width="143.0" height="26.0" fill="#e7e7e7" stroke="#555" stroke-width="1.2" />
+<text x="811.5" y="634.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">G20</text>
+<rect x="883.0" y="566.0" width="78.0" height="26.0" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="902.5" y="560.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">1</text>
+<rect x="922.0" y="540.0" width="78.0" height="26.0" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="941.5" y="534.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">2</text>
+<rect x="961.0" y="514.0" width="78.0" height="26.0" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="980.5" y="508.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">3</text>
+<rect x="1000.0" y="488.0" width="78.0" height="26.0" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="1019.5" y="482.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">4</text>
+<rect x="1039.0" y="462.0" width="78.0" height="26.0" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="1058.5" y="456.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">5</text>
+<rect x="1078.0" y="436.0" width="78.0" height="26.0" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="1097.5" y="430.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">6</text>
+<rect x="1117.0" y="410.0" width="130.0" height="26.0" fill="#e7e7e7" stroke="#555" stroke-width="1.2" />
+<text x="1182.0" y="402.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">G23 arrivo (incollato a G08)</text>
+<line x1="883.0" y1="822.0" x2="922.0" y2="822.0" stroke="#888" stroke-width="0.8"/>
+<line x1="879.0" y1="826.0" x2="887.0" y2="818.0" stroke="#333" stroke-width="1.2"/>
+<line x1="918.0" y1="826.0" x2="926.0" y2="818.0" stroke="#333" stroke-width="1.2"/>
+<text x="902.5" y="838.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">3</text>
+<line x1="883.0" y1="848.0" x2="1117.0" y2="848.0" stroke="#888" stroke-width="0.8"/>
+<line x1="879.0" y1="852.0" x2="887.0" y2="844.0" stroke="#333" stroke-width="1.2"/>
+<line x1="1113.0" y1="852.0" x2="1121.0" y2="844.0" stroke="#333" stroke-width="1.2"/>
+<text x="1000.0" y="864.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">6 pedate = 18</text>
+<line x1="1117.0" y1="848.0" x2="1247.0" y2="848.0" stroke="#888" stroke-width="0.8"/>
+<line x1="1113.0" y1="852.0" x2="1121.0" y2="844.0" stroke="#333" stroke-width="1.2"/>
+<line x1="1243.0" y1="852.0" x2="1251.0" y2="844.0" stroke="#333" stroke-width="1.2"/>
+<text x="1182.0" y="864.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">10</text>
+<line x1="740.0" y1="848.0" x2="883.0" y2="848.0" stroke="#888" stroke-width="0.8"/>
+<line x1="736.0" y1="852.0" x2="744.0" y2="844.0" stroke="#333" stroke-width="1.2"/>
+<line x1="879.0" y1="852.0" x2="887.0" y2="844.0" stroke="#333" stroke-width="1.2"/>
+<text x="811.5" y="864.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">11</text>
+<line x1="724.0" y1="800.0" x2="724.0" y2="592.0" stroke="#888" stroke-width="0.8"/>
+<line x1="720.0" y1="804.0" x2="728.0" y2="796.0" stroke="#333" stroke-width="1.2"/>
+<line x1="720.0" y1="596.0" x2="728.0" y2="588.0" stroke="#333" stroke-width="1.2"/>
+<text x="717.0" y="696.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke" transform="rotate(-90 717.0 696.0)">16</text>
+<line x1="704.0" y1="800.0" x2="704.0" y2="410.0" stroke="#888" stroke-width="0.8"/>
+<line x1="700.0" y1="804.0" x2="708.0" y2="796.0" stroke="#333" stroke-width="1.2"/>
+<line x1="700.0" y1="414.0" x2="708.0" y2="406.0" stroke="#333" stroke-width="1.2"/>
+<text x="697.0" y="605.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke" transform="rotate(-90 697.0 605.0)">30</text>
+<text x="893.0" y="652.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#555" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">anche qui ogni gradino si appoggia per metà su quello sotto;</text>
+<text x="893.0" y="668.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#555" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">il 1° tocca il bordo di G20, il 6° va sotto G23;</text>
+<text x="893.0" y="684.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#555" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">tutti si incollano anche di fianco a G08</text>
+<text x="16.0" y="930.0" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">4. La scala in pianta (sud in alto, est a sinistra), con le distanze dai muri</text>
+<rect x="330.0" y="1056.0" width="19.0" height="522.5" fill="url(#muro)" stroke="#555" stroke-width="1.2" />
+<text x="322.0" y="1322.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333" text-anchor="end" stroke="#fff" stroke-width="2.5" paint-order="stroke">G08</text>
+<rect x="330.0" y="1056.0" width="266.0" height="19.0" fill="url(#muro)" stroke="#555" stroke-width="1.2" />
+<text x="605.5" y="1070.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">G17</text>
+<rect x="330.0" y="1559.5" width="266.0" height="19.0" fill="url(#muro)" stroke="#555" stroke-width="1.2" />
+<text x="605.5" y="1573.5" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">G18</text>
+<rect x="349.0" y="1189.0" width="85.5" height="95.0" fill="#e7e7e7" stroke="#555" stroke-width="1.2" />
+<text x="391.8" y="1240.5" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">G23</text>
+<rect x="349.0" y="1455.0" width="190.0" height="104.5" fill="#e7e7e7" stroke="#555" stroke-width="1.2" />
+<text x="444.0" y="1511.2" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">G20</text>
+<rect x="453.5" y="1255.5" width="85.5" height="28.5" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="496.2" y="1273.8" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">1</text>
+<rect x="453.5" y="1284.0" width="85.5" height="28.5" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="496.2" y="1302.2" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">2</text>
+<rect x="453.5" y="1312.5" width="85.5" height="28.5" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="496.2" y="1330.8" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">3</text>
+<rect x="453.5" y="1341.0" width="85.5" height="28.5" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="496.2" y="1359.2" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">4</text>
+<rect x="453.5" y="1369.5" width="85.5" height="28.5" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="496.2" y="1387.8" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">5</text>
+<rect x="453.5" y="1398.0" width="85.5" height="28.5" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="496.2" y="1416.2" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">6</text>
+<rect x="453.5" y="1426.5" width="85.5" height="28.5" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="496.2" y="1444.8" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">7</text>
+<rect x="349.0" y="1426.5" width="85.5" height="28.5" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="391.8" y="1444.8" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">1</text>
+<rect x="349.0" y="1398.0" width="85.5" height="28.5" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="391.8" y="1416.2" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">2</text>
+<rect x="349.0" y="1369.5" width="85.5" height="28.5" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="391.8" y="1387.8" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">3</text>
+<rect x="349.0" y="1341.0" width="85.5" height="28.5" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="391.8" y="1359.2" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">4</text>
+<rect x="349.0" y="1312.5" width="85.5" height="28.5" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="391.8" y="1330.8" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">5</text>
+<rect x="349.0" y="1284.0" width="85.5" height="28.5" fill="#f6c9c9" stroke="#c62828" stroke-width="1.2" />
+<text x="391.8" y="1302.2" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#7a0000" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">6</text>
+<line x1="349.0" y1="1026.0" x2="434.5" y2="1026.0" stroke="#888" stroke-width="0.8"/>
+<line x1="345.0" y1="1030.0" x2="353.0" y2="1022.0" stroke="#333" stroke-width="1.2"/>
+<line x1="430.5" y1="1030.0" x2="438.5" y2="1022.0" stroke="#333" stroke-width="1.2"/>
+<text x="391.8" y="1021.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">9</text>
+<line x1="434.5" y1="1026.0" x2="453.5" y2="1026.0" stroke="#888" stroke-width="0.8"/>
+<line x1="430.5" y1="1030.0" x2="438.5" y2="1022.0" stroke="#333" stroke-width="1.2"/>
+<line x1="449.5" y1="1030.0" x2="457.5" y2="1022.0" stroke="#333" stroke-width="1.2"/>
+<text x="444.0" y="1021.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">2</text>
+<line x1="453.5" y1="1026.0" x2="539.0" y2="1026.0" stroke="#888" stroke-width="0.8"/>
+<line x1="449.5" y1="1030.0" x2="457.5" y2="1022.0" stroke="#333" stroke-width="1.2"/>
+<line x1="535.0" y1="1030.0" x2="543.0" y2="1022.0" stroke="#333" stroke-width="1.2"/>
+<text x="496.2" y="1021.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">9</text>
+<line x1="349.0" y1="1030.0" x2="349.0" y2="1056.0" stroke="#bbb" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="434.5" y1="1030.0" x2="434.5" y2="1189.0" stroke="#bbb" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="453.5" y1="1030.0" x2="453.5" y2="1189.0" stroke="#bbb" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="539.0" y1="1030.0" x2="539.0" y2="1189.0" stroke="#bbb" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="579.0" y1="1075.0" x2="579.0" y2="1255.5" stroke="#888" stroke-width="0.8"/>
+<line x1="575.0" y1="1079.0" x2="583.0" y2="1071.0" stroke="#333" stroke-width="1.2"/>
+<line x1="575.0" y1="1259.5" x2="583.0" y2="1251.5" stroke="#333" stroke-width="1.2"/>
+<text x="587.0" y="1169.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">19</text>
+<line x1="579.0" y1="1255.5" x2="579.0" y2="1455.0" stroke="#888" stroke-width="0.8"/>
+<line x1="575.0" y1="1259.5" x2="583.0" y2="1251.5" stroke="#333" stroke-width="1.2"/>
+<line x1="575.0" y1="1459.0" x2="583.0" y2="1451.0" stroke="#333" stroke-width="1.2"/>
+<text x="587.0" y="1359.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">21 prima rampa</text>
+<line x1="579.0" y1="1455.0" x2="579.0" y2="1559.5" stroke="#888" stroke-width="0.8"/>
+<line x1="575.0" y1="1459.0" x2="583.0" y2="1451.0" stroke="#333" stroke-width="1.2"/>
+<line x1="575.0" y1="1563.5" x2="583.0" y2="1555.5" stroke="#333" stroke-width="1.2"/>
+<text x="587.0" y="1511.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">11 G20</text>
+<line x1="539.0" y1="1075.0" x2="579.0" y2="1075.0" stroke="#ddd" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="539.0" y1="1255.5" x2="579.0" y2="1255.5" stroke="#ddd" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="539.0" y1="1455.0" x2="579.0" y2="1455.0" stroke="#ddd" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="539.0" y1="1559.5" x2="579.0" y2="1559.5" stroke="#ddd" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="290.0" y1="1075.0" x2="290.0" y2="1189.0" stroke="#888" stroke-width="0.8"/>
+<line x1="286.0" y1="1079.0" x2="294.0" y2="1071.0" stroke="#333" stroke-width="1.2"/>
+<line x1="286.0" y1="1193.0" x2="294.0" y2="1185.0" stroke="#333" stroke-width="1.2"/>
+<text x="282.0" y="1136.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="end" stroke="#fff" stroke-width="2.5" paint-order="stroke">12</text>
+<line x1="290.0" y1="1189.0" x2="290.0" y2="1284.0" stroke="#888" stroke-width="0.8"/>
+<line x1="286.0" y1="1193.0" x2="294.0" y2="1185.0" stroke="#333" stroke-width="1.2"/>
+<line x1="286.0" y1="1288.0" x2="294.0" y2="1280.0" stroke="#333" stroke-width="1.2"/>
+<text x="282.0" y="1240.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="end" stroke="#fff" stroke-width="2.5" paint-order="stroke">10 G23</text>
+<line x1="290.0" y1="1284.0" x2="290.0" y2="1455.0" stroke="#888" stroke-width="0.8"/>
+<line x1="286.0" y1="1288.0" x2="294.0" y2="1280.0" stroke="#333" stroke-width="1.2"/>
+<line x1="286.0" y1="1459.0" x2="294.0" y2="1451.0" stroke="#333" stroke-width="1.2"/>
+<text x="282.0" y="1373.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="end" stroke="#fff" stroke-width="2.5" paint-order="stroke">18 seconda rampa</text>
+<line x1="290.0" y1="1455.0" x2="290.0" y2="1559.5" stroke="#888" stroke-width="0.8"/>
+<line x1="286.0" y1="1459.0" x2="294.0" y2="1451.0" stroke="#333" stroke-width="1.2"/>
+<line x1="286.0" y1="1563.5" x2="294.0" y2="1555.5" stroke="#333" stroke-width="1.2"/>
+<text x="282.0" y="1511.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f5fae" text-anchor="end" stroke="#fff" stroke-width="2.5" paint-order="stroke">11 G20</text>
+<line x1="290.0" y1="1075.0" x2="330.0" y2="1075.0" stroke="#ddd" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="290.0" y1="1189.0" x2="330.0" y2="1189.0" stroke="#ddd" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="290.0" y1="1284.0" x2="330.0" y2="1284.0" stroke="#ddd" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="290.0" y1="1455.0" x2="330.0" y2="1455.0" stroke="#ddd" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="290.0" y1="1559.5" x2="330.0" y2="1559.5" stroke="#ddd" stroke-width="0.6" stroke-dasharray="2,2"/>
+<text x="496.2" y="1249.5" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#555" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">piede</text>
+<text x="391.8" y="1183.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#555" text-anchor="middle" stroke="#fff" stroke-width="2.5" paint-order="stroke">studio +3,00</text>
+<text x="800.0" y="970.0" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">5. Come montarla</text>
+<text x="800.0" y="998.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">1. Taglia le strisce G21 e G22 (larghe 9 mm) a rettangolini da 6 mm: 7 per la prima rampa, 6 per la seconda.</text>
+<text x="800.0" y="1019.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">2. Incolla G23 contro G08, a filo con la sua testa: il lato di sopra a 30 mm da terra,</text>
+<text x="800.0" y="1040.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">    da 12 a 22 mm dalla faccia di G17.</text>
+<text x="800.0" y="1061.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">3. Prima rampa: il gradino 1 va sul pavimento, a 19 mm da G17 e tra 11 e 20 mm da G08.</text>
+<text x="800.0" y="1082.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">    Il 2 va sopra il 1, spostato verso nord di 3 mm; e così via fino al 7.</text>
+<text x="800.0" y="1103.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">4. G20 si appoggia sulla metà libera del gradino 7 e si incolla anche a G08 e G18:</text>
+<text x="800.0" y="1124.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">    il suo lato di sopra viene a 16 mm da terra.</text>
+<text x="800.0" y="1145.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">5. Seconda rampa, contro G08: il gradino 1 si incolla a G08 e al bordo di G20,</text>
+<text x="800.0" y="1166.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">    con il lato di sotto a 16 mm da terra (a filo del lato di sopra di G20).</text>
+<text x="800.0" y="1187.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">    Il 2 va sopra il 1, spostato verso sud di 3 mm; e così via fino al 6,</text>
+<text x="800.0" y="1208.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">    che finisce sotto G23. Se ci va stretto, carteggia un pelo la sua testa.</text>
+<text x="800.0" y="1229.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="start" stroke="#fff" stroke-width="2.5" paint-order="stroke">6. Pochissima vinilica, data con uno stuzzicadenti, e una pinzetta: i pezzi sono piccoli.</text>
+</svg>

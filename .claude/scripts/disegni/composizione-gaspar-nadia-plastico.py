@@ -30,7 +30,7 @@ A = carica("aalto", "composizione-muuratsalo.py")       # Pezzo, tacche, pezzi_q
 G = carica("gaspar", "composizione-gaspar-nadia.py")    # misure della casa
 
 OUT = G.OUT
-VER = "v3"          # v3 (13/12) = dettaglio ingrandito dei gradini sul foglio; v2 (13/12) = scala gradino per gradino invece delle rampe lisce
+VER = "v4"          # v4 (13/12) = tutte le misure al millimetro, pedata 3 mm; v3 (13/12) = dettaglio ingrandito dei gradini sul foglio; v2 (13/12) = scala gradino per gradino invece delle rampe lisce
 PRE = "gaspar-nadia-plastico-%s-" % VER
 T = 0.2                 # cartonlegno
 T_BASE = 0.5            # Poliplat della base
@@ -39,14 +39,19 @@ FONT = A.FONT
 num = A.num
 
 # linee del plastico (faccia verso fuori ferma, spessore 0,2)
+def al_mm(v):
+    """Arrotonda al millimetro (0,1 cm), per eccesso dal mezzo millimetro: Nadia taglia al millimetro (13/12)."""
+    return math.floor(v * 10 + 0.5 + 1e-6) / 10
+
+
 XC = T                                  # faccia interna del recinto est
-YS_IN = G.Y_SUD[0] + T                  # 5,28 faccia interna del muro sud del blocco basso
-XCW = G.X_CW[1] - T                     # 10,08 faccia interna del muro della cucina
-YMS = G.Y_MS[0]                         # 7,18 faccia sud del muro sud di soggiorno e studio
-YMN = G.Y_MN[1] - T                     # 12,45 faccia interna del muro nord
-XE = G.X_EST[1] - T                     # 15,63 faccia interna del muro ovest del soggiorno
-XM = G.X_SOG[0] - T                     # 5,63 muro sotto il bordo dello studio (faccia sul soggiorno a 5,83)
-YMP = G.Y_MP[1] - T                     # 10,87 muro camera 2 / wc sul portico (faccia sul portico a 11,07)
+YS_IN = al_mm(G.Y_SUD[0]) + T                  # 5,3 faccia interna del muro sud del blocco basso
+XCW = al_mm(G.X_CW[1]) - T                     # 10,1 faccia interna del muro della cucina
+YMS = al_mm(G.Y_MS[0])                         # 7,2 faccia sud del muro sud di soggiorno e studio
+YMN = al_mm(G.Y_MN[1]) - T                     # 12,5 faccia interna del muro nord
+XE = al_mm(G.X_EST[1]) - T                     # 15,6 faccia interna del muro ovest del soggiorno
+XM = al_mm(G.X_SOG[0]) - T                     # 5,63 muro sotto il bordo dello studio (faccia sul soggiorno a 5,83)
+YMP = al_mm(G.Y_MP[1]) - T                     # 10,87 muro camera 2 / wc sul portico (faccia sul portico a 11,07)
 Z_SOL = G.H_INT                         # 2,80 sotto il solaio
 Z_SOP = G.Z_LOFT                        # 3,00 sopra il solaio (terrazzo e studio)
 Z_MURI = G.Z_SOFF                       # 6,00 i muri alti arrivano sotto il tetto
@@ -54,15 +59,19 @@ Z_TETTO = G.Z_TETTO                     # 6,20
 # la scala: alzata = spessore del cartonlegno
 N_G1, N_G2 = 7, 6                       # gradini delle due rampe (+ pianerottolo, + arrivo = 15 alzate)
 Z1 = (N_G1 + 1) * T                     # 1,60 sopra il pianerottolo intermedio
-PED1 = (G.Y_PIAN[0] - G.Y_R1[0]) / N_G1           # 0,32 (la rampa resta lunga 2,24 come nel progetto)
-PED2 = (G.Y_PIAN[0] - G.Y_ARR[1]) / N_G2          # 0,327 (la rampa resta lunga 1,96)
+PED1 = PED2 = 0.3                       # pedata 3 mm (la vera e' 28 cm): un numero intero di millimetri
+Y_PIAN0 = al_mm(G.Y_PIAN[0])            # 11,4 bordo del pianerottolo intermedio
+Y_R1_0 = Y_PIAN0 - N_G1 * PED1          # 9,3 piede della prima rampa
+Y_ARR = (Y_PIAN0 - N_G2 * PED2 - 1.0, Y_PIAN0 - N_G2 * PED2)   # 8,6 - 9,6 pianerottolo d'arrivo
+R1 = (al_mm(G.R1[0]), al_mm(G.R1[1]))   # 6,9 - 7,8
+R2 = (al_mm(G.R2[0]), al_mm(G.R2[1]))   # 5,8 - 6,7
 assert abs(Z1 + N_G2 * T + T - G.Z_LOFT) < 1e-9
 
 
 def asse(a, b):
     """Tramezzo o muretto a cavallo dell'asse tra a e b: restituisce (inizio, fine) spesso T."""
     c = (a + b) / 2
-    return c - T / 2, c + T / 2
+    return al_mm(c - T / 2), al_mm(c - T / 2) + T
 
 
 def pezzo(cod, nome, passo, kind, x0, y0, forma, buchi=(), porte=(), nota="", t=T, z0=0.0, mat="cartonlegno"):
@@ -77,6 +86,10 @@ def muro(cod, nome, passo, kind, a1, a2, c0, h, porte=(), finestre=(), alto=None
     """Muro da a1 a a2 (x se kind 'x', y se kind 'y'), faccia a c0, alto h.
     porte (a, b, h) partono dal pavimento e diventano tacche; finestre (a, b, z1, z2) sono buchi.
     alto: bordo superiore da u = L a u = 0, se non e' dritto."""
+    if mat == "cartonlegno":           # tutto al millimetro
+        a1, a2, c0 = al_mm(a1), al_mm(a2), al_mm(c0)
+        porte = [(al_mm(a), al_mm(b), hh) for a, b, hh in porte]
+        finestre = [(al_mm(a), al_mm(b), z1, z2) for a, b, z1, z2 in finestre]
     L = a2 - a1
     porte = sorted((a - a1, b - a1, hh) for a, b, hh in porte)
     fondo = []
@@ -102,7 +115,10 @@ def muro_alto_con_studio(cod, nome, c0, porte=(), aperture_studio=(), finestre=(
     """Muro sud o nord di soggiorno e studio: da XC a 15,83, alto fino a 6,00. Dove c'e' lo studio
     (da XC a XM) il muro parte da +3,00, sopra il solaio; dove c'e' il soggiorno parte da terra.
     aperture_studio (a, b, z2): portafinestra che parte dal pavimento dello studio (tacca)."""
-    a1, a2 = XC, G.X_EST[1]
+    a1, a2 = XC, XE + T
+    porte = [(al_mm(a), al_mm(b), hh) for a, b, hh in porte]
+    aperture_studio = [(al_mm(a), al_mm(b), z2) for a, b, z2 in aperture_studio]
+    finestre = [(al_mm(a), al_mm(b), z1, z2) for a, b, z1, z2 in finestre]
     L, uS = a2 - a1, XM - a1
     f = [(uS, 0)]
     pt = []
@@ -122,6 +138,7 @@ def muro_alto_con_studio(cod, nome, c0, porte=(), aperture_studio=(), finestre=(
 
 def piano(cod, nome, passo, pts3, forma, t=T, mat="cartonlegno", nota=""):
     """Lastra: pts3 = vertici 3D della faccia di sotto; forma = il pezzo piatto (u, v)."""
+    pts3 = [(al_mm(x), al_mm(y), z) for x, y, z in pts3]
     p = A.Pezzo(cod, nome, "piano", passo, d3=pts3, forma=[tuple(q) for q in forma], nota=nota)
     p.porte, p.t, p.z0, p.mat = [], t, 0.0, mat
     p.poliplat = mat == "cartonlegno"
@@ -140,7 +157,7 @@ def pezzi():
                   porte=[(4.94, 7.74, G.H_AP), (14.20, 15.20, G.H_AP)]))
     # est: alto 3,50, ma dove c'e' lo studio (da 7,18 a 12,65) sale fino sotto il tetto
     a1, a2 = T, L - T
-    u1, u2 = YMS - a1, G.Y_MN[1] - a1
+    u1, u2 = YMS - a1, YMN + T - a1
     P.append(muro("G04", "Muro di cinta est (sale dove c'è lo studio)", 2, "y", a1, a2, 0, G.H_CINTA,
                   alto=[(a2 - a1, G.H_CINTA), (u2, G.H_CINTA), (u2, Z_MURI), (u1, Z_MURI), (u1, G.H_CINTA), (0, G.H_CINTA)]))
     P.append(muro("G05", "Muro di cinta ovest", 2, "y", T, L - T, L - T, G.H_CINTA))
@@ -174,13 +191,13 @@ def pezzi():
     P.append(muro("G12", "Parete camera 1 / camera 2", 4, "x", XC, t1[0], t3[0], Z_SOL))
     t4 = asse(*G.Y_T4)
     P.append(muro("G13", "Parete bagno / disimpegno (porta)", 4, "x", t1[1], XM, t4[0], Z_SOL,
-                  porte=[(t1[1], t1[1] + 0.80, G.H_PORTA)]))
+                  porte=[(t1[1], t1[1] + 0.70, G.H_PORTA)]))
     t5 = asse(*G.Y_T5)
     P.append(muro("G14", "Parete disimpegno / wc (porta)", 4, "x", t1[1], XM, t5[0], Z_SOL,
-                  porte=[(t1[1], t1[1] + 0.80, G.H_PORTA)]))
+                  porte=[(t1[1], t1[1] + 0.70, G.H_PORTA)]))
     P.append(muro("G15", "Pilastro del portico", 4, "x", G.PIL[0], G.PIL[2], YMN, Z_SOL))
     # --- 5. il solaio a +2,80: pavimento del terrazzo e dello studio, tetto del portico (un pezzo a L)
-    sol = [(XC, YS_IN), (XCW, YS_IN), (XCW, YMS), (XM, YMS), (XM, G.Y_MN[1]), (XC, G.Y_MN[1])]
+    sol = [(XC, YS_IN), (XCW, YS_IN), (XCW, YMS), (XM, YMS), (XM, YMN + T), (XC, YMN + T)]
     P.append(piano("G16", "Solaio: terrazzo, studio e portico (a L)", 5, [(x, y, Z_SOL) for x, y in sol],
                    [(round(x - XC, 3), round(y - YS_IN, 3)) for x, y in sol]))
     # --- 7. la scala, gradino per gradino (scelta di Nadia, 13/12): ogni gradino e' un rettangolino di
@@ -188,19 +205,19 @@ def pezzi():
     # meta' si vede, meta' sta sotto il gradino sopra (e' la parte dove si incolla); l'ultimo va sotto il pianerottolo.
     # 3,00 / 0,2 = 15 alzate invece delle 17 vere: 7 gradini + il pianerottolo intermedio, 6 gradini + l'arrivo.
     P.append(piano("G20", "Pianerottolo intermedio", 7,
-                   [(G.R2[0], G.Y_PIAN[0], Z1 - T), (G.R1[1], G.Y_PIAN[0], Z1 - T), (G.R1[1], YMN, Z1 - T), (G.R2[0], YMN, Z1 - T)],
-                   A.rett(round(G.R1[1] - G.R2[0], 2), round(YMN - G.Y_PIAN[0], 2))))
+                   [(R2[0], Y_PIAN0, Z1 - T), (R1[1], Y_PIAN0, Z1 - T), (R1[1], YMN, Z1 - T), (R2[0], YMN, Z1 - T)],
+                   A.rett(round(R1[1] - R2[0], 2), round(YMN - Y_PIAN0, 2))))
     for k in range(N_G1):            # prima rampa: si sale verso nord, dal piede a 9,11
-        y = G.Y_R1[0] + k * PED1
+        y = Y_R1_0 + k * PED1
         g = piano("G21", "Gradini della prima rampa (7)", 7,
-                  [(G.R1[0], y, k * T), (G.R1[1], y, k * T), (G.R1[1], y + 2 * PED1, k * T), (G.R1[0], y + 2 * PED1, k * T)],
+                  [(R1[0], y, k * T), (R1[1], y, k * T), (R1[1], y + 2 * PED1, k * T), (R1[0], y + 2 * PED1, k * T)],
                   A.rett(0.90, round(2 * PED1, 3)))
         g.foglio = False
         P.append(g)
     for k in range(N_G2):            # seconda rampa: si sale verso sud, dal bordo del pianerottolo (11,35)
-        y = G.Y_PIAN[0] - (k + 2) * PED2
+        y = Y_PIAN0 - (k + 2) * PED2
         g = piano("G22", "Gradini della seconda rampa (6)", 7,
-                  [(G.R2[0], y, Z1 + k * T), (G.R2[1], y, Z1 + k * T), (G.R2[1], y + 2 * PED2, Z1 + k * T), (G.R2[0], y + 2 * PED2, Z1 + k * T)],
+                  [(R2[0], y, Z1 + k * T), (R2[1], y, Z1 + k * T), (R2[1], y + 2 * PED2, Z1 + k * T), (R2[0], y + 2 * PED2, Z1 + k * T)],
                   A.rett(0.90, round(2 * PED2, 3)))
         g.foglio = False
         P.append(g)
@@ -210,40 +227,40 @@ def pezzi():
         s.tagli = [round(i * 2 * ped, 3) for i in range(1, n)]
         P.append(s)
     P.append(piano("G23", "Pianerottolo d'arrivo", 7,
-                   [(G.R2[0], G.Y_ARR[0], Z_SOL), (G.R2[1], G.Y_ARR[0], Z_SOL), (G.R2[1], G.Y_ARR[1], Z_SOL), (G.R2[0], G.Y_ARR[1], Z_SOL)],
+                   [(R2[0], Y_ARR[0], Z_SOL), (R2[1], Y_ARR[0], Z_SOL), (R2[1], Y_ARR[1], Z_SOL), (R2[0], Y_ARR[1], Z_SOL)],
                    A.rett(0.90, 1.00)))
     # --- 8. i parapetti in vetro (acetato), alti 0,5 sopra i muri del terrazzo e 1,0 sul bordo dello studio
     hv = G.H_PAR_TERR - G.H_BASSO
     ys = G.Y_SUD[0] + T / 2 - T_VETRO / 2
-    P.append(muro("A1", "Vetro sud del terrazzo", 8, "x", 0, G.X_CW[1], ys, hv, z0=G.H_BASSO, t=T_VETRO, mat="acetato"))
+    P.append(muro("A1", "Vetro sud del terrazzo", 8, "x", 0, XCW + T, ys, hv, z0=G.H_BASSO, t=T_VETRO, mat="acetato"))
     P.append(muro("A2", "Vetro ovest del terrazzo (sopra la cucina)", 8, "y", YS_IN, YMS, XCW + T / 2 - T_VETRO / 2, hv,
                   z0=G.H_BASSO, t=T_VETRO, mat="acetato"))
     P.append(muro("A3", "Vetro est del terrazzo (sopra il recinto)", 8, "y", YS_IN, YMS, T / 2 - T_VETRO / 2, hv,
                   z0=G.H_BASSO, t=T_VETRO, mat="acetato"))
     xv = XM + T / 2 - T_VETRO / 2
-    P.append(muro("A4", "Vetro del bordo dello studio, verso sud", 8, "y", YMS + T, G.Y_ARR[0], xv, G.H_PARAP,
+    P.append(muro("A4", "Vetro del bordo dello studio, verso sud", 8, "y", YMS + T, Y_ARR[0], xv, G.H_PARAP,
                   z0=Z_SOP, t=T_VETRO, mat="acetato"))
-    P.append(muro("A5", "Vetro del bordo dello studio, verso nord", 8, "y", G.Y_ARR[1], YMN, xv, G.H_PARAP,
+    P.append(muro("A5", "Vetro del bordo dello studio, verso nord", 8, "y", Y_ARR[1], YMN, xv, G.H_PARAP,
                   z0=Z_SOP, t=T_VETRO, mat="acetato"))
-    P.append(muro("A6", "Vetro del pianerottolo d'arrivo, lato sud", 8, "x", XM + T, G.R2[1], G.Y_ARR[0] - T_VETRO, G.H_PARAP,
+    P.append(muro("A6", "Vetro del pianerottolo d'arrivo, lato sud", 8, "x", XM + T, R2[1], Y_ARR[0] - T_VETRO, G.H_PARAP,
                   z0=Z_SOP, t=T_VETRO, mat="acetato"))
-    P.append(muro("A7", "Vetro del pianerottolo d'arrivo, lato ovest", 8, "y", G.Y_ARR[0], G.Y_ARR[1], G.R2[1], G.H_PARAP,
+    P.append(muro("A7", "Vetro del pianerottolo d'arrivo, lato ovest", 8, "y", Y_ARR[0], Y_ARR[1], R2[1], G.H_PARAP,
                   z0=Z_SOP, t=T_VETRO, mat="acetato"))
     # --- 9. i muretti e la vasca
     for cod, k in (("G24", "M1"), ("G25", "M3"), ("G26", "M4"), ("G27", "M2")):
         x1, y1, x2, y2 = G.MURETTI[k]
         a = asse(x1, x2)
-        y1 = T if abs(y1 - G.TP) < 1e-9 else y1          # i muretti attaccati al recinto arrivano alla sua faccia interna
-        y2 = L - T if abs(y2 - (L - G.TP)) < 1e-9 else y2
+        y1 = T if abs(y1 - G.TP) < 1e-9 else al_mm(y1)          # i muretti attaccati al recinto arrivano alla sua faccia interna
         if abs(y2 - (L - G.TP - G.PASS)) < 1e-9:          # M2: il passaggio di 0,80 resta 0,80 dalla faccia interna del recinto
             y2 = L - T - G.PASS
+        y2 = L - T if abs(y2 - (L - G.TP)) < 1e-9 else al_mm(y2)
         P.append(muro(cod, "Muretto %s" % k, 9, "y", y1, y2, a[0], G.H_MURETTO))
     vx1, vy1, vx2, vy2 = G.VASCA
     P.append(piano("VA", "Vasca (cartoncino azzurro)", 9, [(vx1, vy1, 0), (vx2, vy1, 0), (vx2, vy2, 0), (vx1, vy2, 0)],
                    A.rett(vx2 - vx1, vy2 - vy1), t=0.03, mat="cartoncino"))
     # --- 10. il tetto: coperchio sopra recinto est, muri sud, nord e ovest
-    tt = [(0, YMS), (G.X_EST[1], YMS), (G.X_EST[1], G.Y_MN[1]), (0, G.Y_MN[1])]
-    P.append(piano("G28", "Tetto di soggiorno e studio", 10, [(x, y, Z_MURI) for x, y in tt], A.rett(G.X_EST[1], G.Y_MN[1] - YMS)))
+    tt = [(0, YMS), (XE + T, YMS), (XE + T, YMN + T), (0, YMN + T)]
+    P.append(piano("G28", "Tetto di soggiorno e studio", 10, [(x, y, Z_MURI) for x, y in tt], A.rett(XE + T, YMN + T - YMS)))
     return P
 
 
@@ -655,8 +672,8 @@ def schema_scala(path):
                            "Il cartonlegno è spesso 2 mm, quindi nel plastico ogni alzata è 2 mm",
                            "e le alzate sono 15: 7 gradini + il pianerottolo intermedio (16 mm),",
                            "poi 6 gradini + il pianerottolo d'arrivo (30 mm, a filo dello studio).",
-                           "Le rampe restano lunghe come nel progetto (22,4 e 19,6 mm),",
-                           "per questo la pedata è 3,2 mm nella prima e 3,3 nella seconda.",
+                           "La pedata è 3 mm in tutte e due le rampe (la vera è 28 cm, in scala 2,8 mm):",
+                           "la prima rampa viene lunga 21 mm, la seconda 18 mm.",
                            "I gradini si tagliano da due strisce larghe 9 mm (G21 e G22 sul foglio)."]):
         Tx(tx, 150 + i * 21, t, 13, False, "#333", "start")
 
@@ -714,29 +731,29 @@ def schema_scala(path):
     Y = lambda ym: oy + ym * 10 * k
     R(X(XM), Y(YMS), (XM + T - XM) * 10 * k, (YMN - YMS + T) * 10 * k, "url(#muro)", "#555")
     Tx(X(XM) - 8, Y(10.0), "G08", 12, True, "#333", "end")
-    R(X(XM), Y(YMS), (G.R1[1] + 0.6 - XM) * 10 * k, T * 10 * k, "url(#muro)", "#555")
-    Tx(X(G.R1[1] + 0.7), Y(YMS) + 14, "G17", 12, True, "#333", "start")
-    R(X(XM), Y(YMN), (G.R1[1] + 0.6 - XM) * 10 * k, T * 10 * k, "url(#muro)", "#555")
-    Tx(X(G.R1[1] + 0.7), Y(YMN) + 14, "G18", 12, True, "#333", "start")
-    R(X(G.R2[0]), Y(G.Y_ARR[0]), 9 * k, 10 * k, "#e7e7e7", "#555")
-    Tx(X(G.R2[0]) + 4.5 * k, Y(G.Y_ARR[0]) + 5 * k + 4, "G23", 12, True, "#333")
-    R(X(G.R2[0]), Y(G.Y_PIAN[0]), 20 * k, 11 * k, "#e7e7e7", "#555")
-    Tx(X(G.R2[0]) + 10 * k, Y(G.Y_PIAN[0]) + 5.5 * k + 4, "G20", 12, True, "#333")
+    R(X(XM), Y(YMS), (R1[1] + 0.6 - XM) * 10 * k, T * 10 * k, "url(#muro)", "#555")
+    Tx(X(R1[1] + 0.7), Y(YMS) + 14, "G17", 12, True, "#333", "start")
+    R(X(XM), Y(YMN), (R1[1] + 0.6 - XM) * 10 * k, T * 10 * k, "url(#muro)", "#555")
+    Tx(X(R1[1] + 0.7), Y(YMN) + 14, "G18", 12, True, "#333", "start")
+    R(X(R2[0]), Y(Y_ARR[0]), 9 * k, 10 * k, "#e7e7e7", "#555")
+    Tx(X(R2[0]) + 4.5 * k, Y(Y_ARR[0]) + 5 * k + 4, "G23", 12, True, "#333")
+    R(X(R2[0]), Y(Y_PIAN0), 20 * k, 11 * k, "#e7e7e7", "#555")
+    Tx(X(R2[0]) + 10 * k, Y(Y_PIAN0) + 5.5 * k + 4, "G20", 12, True, "#333")
     for i in range(N_G1):                     # pedate viste della prima rampa
-        y1 = G.Y_R1[0] + i * PED1
-        R(X(G.R1[0]), Y(y1), 9 * k, PED1 * 10 * k)
-        Tx(X(G.R1[0]) + 4.5 * k, Y(y1) + PED1 * 5 * k + 4, str(i + 1), 10, True, "#7a0000")
+        y1 = Y_R1_0 + i * PED1
+        R(X(R1[0]), Y(y1), 9 * k, PED1 * 10 * k)
+        Tx(X(R1[0]) + 4.5 * k, Y(y1) + PED1 * 5 * k + 4, str(i + 1), 10, True, "#7a0000")
     for i in range(N_G2):
-        y2 = G.Y_PIAN[0] - (i + 1) * PED2
-        R(X(G.R2[0]), Y(y2), 9 * k, PED2 * 10 * k)
-        Tx(X(G.R2[0]) + 4.5 * k, Y(y2) + PED2 * 5 * k + 4, str(i + 1), 10, True, "#7a0000")
+        y2 = Y_PIAN0 - (i + 1) * PED2
+        R(X(R2[0]), Y(y2), 9 * k, PED2 * 10 * k)
+        Tx(X(R2[0]) + 4.5 * k, Y(y2) + PED2 * 5 * k + 4, str(i + 1), 10, True, "#7a0000")
     # quote
-    Q(X(XM + T), X(G.R2[1]), Y(YMS) - 30, "9")
-    Q(X(G.R2[1]), X(G.R1[0]), Y(YMS) - 30, "2")
-    Q(X(G.R1[0]), X(G.R1[1]), Y(YMS) - 30, "9")
+    Q(X(XM + T), X(R2[1]), Y(YMS) - 30, "9")
+    Q(X(R2[1]), X(R1[0]), Y(YMS) - 30, "2")
+    Q(X(R1[0]), X(R1[1]), Y(YMS) - 30, "9")
     Ln(X(XM + T), Y(YMS) - 26, X(XM + T), Y(YMS), "#bbb", 0.6, "2,2")
-    for xx in (G.R2[1], G.R1[0], G.R1[1]):
-        Ln(X(xx), Y(YMS) - 26, X(xx), Y(G.Y_ARR[0]), "#bbb", 0.6, "2,2")
+    for xx in (R2[1], R1[0], R1[1]):
+        Ln(X(xx), Y(YMS) - 26, X(xx), Y(Y_ARR[0]), "#bbb", 0.6, "2,2")
     def catena(xq, pts, labs, destra=True):
         for (u, v), lab in zip(zip(pts, pts[1:]), labs):
             Ln(xq, Y(u), xq, Y(v), "#888", 0.8)
@@ -747,29 +764,29 @@ def schema_scala(path):
             else:
                 Tx(xq - 8, (Y(u) + Y(v)) / 2 + 4, lab, 12, False, BL, "end")
         for u in pts:
-            Ln(min(xq, X(G.R1[1])), Y(u), max(xq, X(XM)), Y(u), "#ddd", 0.6, "2,2")
+            Ln(min(xq, X(R1[1])), Y(u), max(xq, X(XM)), Y(u), "#ddd", 0.6, "2,2")
     mm = lambda v: num(v * 10, 1)
-    catena(X(G.R1[1]) + 40, [YMS + T, G.Y_R1[0], G.Y_PIAN[0], YMN],
-           [mm(G.Y_R1[0] - YMS - T), "22,4 prima rampa", "11 G20"])
-    catena(X(XM) - 40, [YMS + T, G.Y_ARR[0], G.Y_ARR[1], G.Y_PIAN[0], YMN],
-           [mm(G.Y_ARR[0] - YMS - T), "10 G23", "19,6 seconda rampa", "11 G20"], destra=False)
+    catena(X(R1[1]) + 40, [YMS + T, Y_R1_0, Y_PIAN0, YMN],
+           [mm(Y_R1_0 - YMS - T), "%s prima rampa" % mm(Y_PIAN0 - Y_R1_0), "%s G20" % mm(YMN - Y_PIAN0)])
+    catena(X(XM) - 40, [YMS + T, Y_ARR[0], Y_ARR[1], Y_PIAN0, YMN],
+           [mm(Y_ARR[0] - YMS - T), "%s G23" % mm(Y_ARR[1] - Y_ARR[0]), "%s seconda rampa" % mm(Y_PIAN0 - Y_ARR[1]), "%s G20" % mm(YMN - Y_PIAN0)], destra=False)
     # frecce: si sale
-    Tx(X(G.R1[0]) + 4.5 * k, Y(G.Y_R1[0]) - 6, "piede", 11, False, "#555")
-    Tx(X(G.R2[0]) + 4.5 * k, Y(G.Y_ARR[0]) - 6, "studio +3,00", 11, False, "#555")
+    Tx(X(R1[0]) + 4.5 * k, Y(Y_R1_0) - 6, "piede", 11, False, "#555")
+    Tx(X(R2[0]) + 4.5 * k, Y(Y_ARR[0]) - 6, "studio +3,00", 11, False, "#555")
 
     # --- 5. come montarla
     tx, ty = 800, 970
     Tx(tx, ty, "5. Come montarla", 16, True, anchor="start")
-    passi = ["1. Taglia le strisce G21 e G22 (larghe 9 mm) a rettangolini: 7 da 6,4 mm e 6 da 6,5 mm.",
+    passi = ["1. Taglia le strisce G21 e G22 (larghe 9 mm) a rettangolini da 6 mm: 7 per la prima rampa, 6 per la seconda.",
              "2. Incolla G23 contro G08, a filo con la sua testa: il lato di sopra a 30 mm da terra,",
-             "    da 10,1 a 20,1 mm dalla faccia di G17.",
-             "3. Prima rampa: il gradino 1 va sul pavimento, a %s mm da G17 e tra 11 e 20 mm da G08." % mm(G.Y_R1[0] - YMS - T),
-             "    Il 2 va sopra il 1, spostato verso nord di 3,2 mm; e così via fino al 7.",
+             "    da %s a %s mm dalla faccia di G17." % (mm(Y_ARR[0] - YMS - T), mm(Y_ARR[1] - YMS - T)),
+             "3. Prima rampa: il gradino 1 va sul pavimento, a %s mm da G17 e tra 11 e 20 mm da G08." % mm(Y_R1_0 - YMS - T),
+             "    Il 2 va sopra il 1, spostato verso nord di 3 mm; e così via fino al 7.",
              "4. G20 si appoggia sulla metà libera del gradino 7 e si incolla anche a G08 e G18:",
              "    il suo lato di sopra viene a 16 mm da terra.",
              "5. Seconda rampa, contro G08: il gradino 1 si incolla a G08 e al bordo di G20,",
              "    con il lato di sotto a 16 mm da terra (a filo del lato di sopra di G20).",
-             "    Il 2 va sopra il 1, spostato verso sud di 3,3 mm; e così via fino al 6,",
+             "    Il 2 va sopra il 1, spostato verso sud di 3 mm; e così via fino al 6,",
              "    che finisce sotto G23. Se ci va stretto, carteggia un pelo la sua testa.",
              "6. Pochissima vinilica, data con uno stuzzicadenti, e una pinzetta: i pezzi sono piccoli."]
     for i, t in enumerate(passi):
@@ -791,6 +808,14 @@ def controlli(P):
         w, h = p.bbox()
         for u1, v1, u2, v2 in p.buchi:
             assert 0 <= u1 < u2 <= w and 0 <= v1 < v2 <= h, (p.cod, u1, v1, u2, v2)
+    # tutte le misure dei pezzi di cartonlegno al millimetro (Nadia non riesce a tagliare piu' preciso)
+    tondo = lambda v: abs(v * 10 - round(v * 10)) < 1e-6
+    for p in P:
+        if p.mat != "cartonlegno" or p.passo > 10:
+            continue
+        vv = [c for q in p.piatto() for c in q] + [c for b in p.buchi for c in b] + [c for b in p.porte for c in b]
+        vv += [p.x0, p.y0] if p.kind != "piano" else [c for q in p.d3 for c in q[:2]]
+        assert all(tondo(v) for v in vv), (p.cod, [v for v in vv if not tondo(v)])
     per = {p.cod: p for p in P}
     # il solaio sta sotto il pavimento dello studio e il tetto sopra i muri alti
     assert abs(Z_SOL + T - G.Z_LOFT) < 1e-9 and abs(Z_MURI + T - G.Z_TETTO) < 1e-9
