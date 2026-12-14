@@ -17,7 +17,7 @@ Il punto 4 dell'esercizio chiede di ridistribuire gli spazi della casa Gaspar e 
 >
 > Pagina interattiva per spostare stanze, studio, scala e muretti: [Nuova casa Gaspar](https://claude.ai/artifact/XKubktDJrmnVZ3FNmnqLwy)
 >
-> Plastico 1:100 (foglio di taglio e montaggio passo per passo): [[#Il plastico 1:100]]
+> Plastico 1:100 (foglio di taglio e montaggio passo per passo): [[#Il plastico 1:100]] · Plastico 1:50 della sezione: [[#Il plastico 1:50 della sezione]]
 
 > [!note] Come leggere i numeri
 > **Netto**: misura da muro a muro, cioè lo spazio dentro la stanza. **Lordo**: misura ai fili esterni, compresi i muri.
@@ -561,6 +561,26 @@ I muretti sono alti 2 cm e tutti lasciano un passaggio di 0,8 cm.
 Fuori dal foglio di cartonlegno servono: la base G01 (Poliplat; va bene un avanzo del foglio di Muuratsalo), i sette vetri in acetato (A1 10,3 × 0,5; A2 e A3 1,9 × 0,5; A4 1,2 × 1; A5 2,9 × 1; A6 0,9 × 1; A7 1 × 1), la vasca in cartoncino azzurro (3 × 1,2) e, se li vuoi, i limoni.
 
 I pezzi e i disegni di questa sezione sono generati dallo script `.claude/scripts/disegni/composizione-gaspar-nadia-plastico.py`, che prende le misure dallo script della pianta.
+
+## Il plastico 1:50 della sezione
+
+Il secondo plastico è una sola «fetta» della casa, in scala 1:50 (1 m = 2 cm, quindi tutto è il doppio del plastico 1:100). Si taglia la casa lungo la linea di una sezione e si tiene la parte che sta dietro: guardando il plastico dal lato del taglio si vede la sezione (le parti tagliate, in nero nelle immagini) e dietro tutto il resto. Il prof vuole che racconti il rapporto tra lo studio e la casa sotto. Il materiale è il **Poliplat da 5 mm**: in 1:50 vale 0,25 m, quasi lo spessore vero dei muri.
+
+### Quale fetta scegliere
+
+Nelle immagini il plastico è visto dal lato del taglio. A destra c'è la pianta: la linea rossa è il taglio, le frecce dicono da che parte si guarda e la parte colorata è quella che diventa plastico.
+
+![[gaspar-nadia-sezione-v1-opzione-1.png|1000]]
+
+**Opzione 1: sezione B-B, solo la casa.** Il taglio attraversa tutto il quadrato da est a ovest (36 cm) e passa nello studio, nella camera 2, nel wc, nella scala e nel soggiorno. Si tiene la casa fino alla facciata sud, quindi il plastico è profondo circa 10 cm e alto circa 12,5 cm. Si vede bene lo studio appoggiato sopra le camere e aperto sul soggiorno alto, con la scala in mezzo.
+
+![[gaspar-nadia-sezione-v1-opzione-2.png|1000]]
+
+**Opzione 2: sezione A-A.** Il taglio passa lungo la scala, da nord a sud (36 cm), e si tiene la parte verso lo studio (12,6 cm di profondità). Si vedono la scala, lo studio con il terrazzo, il portico e i patii, ma del soggiorno a doppia altezza resta solo una striscia.
+
+![[gaspar-nadia-sezione-v1-opzione-3.png|1000]]
+
+**Opzione 3: sezione B-B con il patio sud.** È l'opzione 1 con in più tutta la metà sud del quadrato fino al recinto: patii, muretti, limone e vasca. La base diventa 36 × 20 cm: molto più grande e lunga da fare, e da davanti i patii restano nascosti dietro il muro alto del soggiorno.
 
 ## Collegamenti
 
