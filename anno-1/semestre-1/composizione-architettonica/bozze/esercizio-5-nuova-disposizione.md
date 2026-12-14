@@ -262,27 +262,27 @@ Questa è la casa che hai scelto tu, ridisegnata con tutte le misure. La casa st
 
 ### Pianta del piano terra
 
-![[gaspar-nadia-v5-1-pianta-piano-terra.svg|1000]]
+![[gaspar-nadia-v6-1-pianta-piano-terra.svg|1000]]
 
 ### Pianta del livello +3,00 (lo studio)
 
-![[gaspar-nadia-v5-2-pianta-studio.svg|1000]]
+![[gaspar-nadia-v6-2-pianta-studio.svg|1000]]
 
 ### Sezione A-A
 
-![[gaspar-nadia-v5-3-sezione-AA.svg|1000]]
+![[gaspar-nadia-v6-3-sezione-AA.svg|1000]]
 
 La sezione A-A taglia la seconda rampa, i due pianerottoli, il bagno e il cancello del garage, e guarda verso lo studio. Si vede come dal soggiorno si sale allo studio: pianerottolo a metà a +1,59, arrivo a +3,00, e il loft affacciato sulla doppia altezza dietro il parapetto in vetro.
 
 ### Sezione B-B
 
-![[gaspar-nadia-v5-4-sezione-BB.svg|1000]]
+![[gaspar-nadia-v6-4-sezione-BB.svg|1000]]
 
-La sezione B-B taglia lo studio e le stanze sotto (camera 2 e wc), le due rampe e il soggiorno. È quella che mostra meglio lo studio «appoggiato» sulla casa bassa e aperto sul soggiorno alto.
+La sezione B-B passa a 10,50 m dal recinto sud, come il plastico 1:50: taglia lo studio e le stanze sotto (camera 2 e wc), le due rampe e il soggiorno. È quella che mostra meglio lo studio «appoggiato» sulla casa bassa e aperto sul soggiorno alto.
 
 ### Vista 3D
 
-![[gaspar-nadia-v5-5-vista-3d.svg|1000]]
+![[gaspar-nadia-v6-5-vista-3d.svg|1000]]
 
 ### Come sono stati ricavati i muri
 
@@ -376,7 +376,7 @@ Porte interne 0,80 × 2,10; aperture verso fuori alte 2,00 (come le vetrate 2 ×
 > - **Scala**: il pianerottolo a metà è a +1,59 (non +1,50) e quello d'arrivo è tra 8,39 e 9,39, perché la seconda rampa ha 7 pedate (1,96 m) e non 8.
 > - **Wc e disimpegno** sono stretti (0,93; il wc fa 1,38 m², sotto il minimo di 1,5): per allargarli bisognerebbe stringere le camere.
 > - **Garage**: comunica con la casa solo passando dal portico (portafinestra della camera 2).
-> - **Plastico 1:50**: hai scelto la sezione B-B spostata a 10,50 dal recinto sud (vedi «Il plastico 1:50 della sezione»); nella tavola la sezione B-B è ancora a 10,00.
+> - **Plastico 1:50**: è la sezione B-B, a 10,50 dal recinto sud, la stessa della tavola (vedi «Il plastico 1:50 della sezione»).
 
 I disegni sono generati dallo script `.claude/scripts/disegni/composizione-gaspar-nadia.py`, che controlla pieno, vuoto, studio, numero di alzate e che le catene di quote facciano 18,00.
 
@@ -566,7 +566,7 @@ I pezzi e i disegni di questa sezione sono generati dallo script `.claude/script
 
 Il secondo plastico è una «fetta» della casa in scala 1:50: si taglia la casa lungo una sezione e si tiene la parte dietro. Guardandolo dal lato del taglio si vedono le parti tagliate e, dietro, tutto il resto. Il prof vuole che racconti il rapporto tra lo studio e la casa sotto.
 
-Hai scelto la metà sud del quadrato, tagliata lungo la sezione B-B spostata un po' a nord: a **10,50 m dal recinto sud** invece che a 10,00. Il taglio attraversa studio, camera 2, wc, le due rampe della scala e il soggiorno. Dietro restano il blocco basso con il terrazzo, i patii a sud con i due muretti e la vasca. Il plastico misura **36 × 21 cm** ed è alto 12,5 cm.
+Hai scelto la metà sud del quadrato, tagliata lungo la sezione B-B, a **10,50 m dal recinto sud**: è la stessa sezione B-B della tavola (il 15 dicembre l'hai spostata un po' a nord, da 10,00 a 10,50, sia nella pianta sia nella sezione). Il taglio attraversa studio, camera 2, wc, le due rampe della scala e il soggiorno. Dietro restano il blocco basso con il terrazzo, i patii a sud con i due muretti e la vasca. Il plastico misura **36 × 21 cm** ed è alto 12,5 cm.
 
 ![[gaspar-nadia-sezione-v2-0-insieme.png|1000]]
 

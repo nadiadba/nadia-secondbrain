@@ -260,15 +260,15 @@
 <line x1="464.40" y1="1116.72" x2="442.80" y2="1116.72" stroke="#c62828" stroke-width="1.620" />
 <polygon points="437.40,1116.72 445.50,1112.40 445.50,1121.04" fill="#c62828" stroke="none" stroke-width="0.000" stroke-linejoin="round" />
 <text x="475.20" y="1122.12" font-family="Helvetica, Arial, sans-serif" font-size="15.12" fill="#c62828" text-anchor="start" font-weight="bold">A</text>
-<line x1="91.80" y1="664.20" x2="116.10" y2="664.20" stroke="#c62828" stroke-width="2.430" />
-<line x1="1104.30" y1="664.20" x2="1128.60" y2="664.20" stroke="#c62828" stroke-width="2.430" />
-<line x1="116.10" y1="664.20" x2="1104.30" y2="664.20" stroke="#c62828" stroke-width="0.540" stroke-dasharray="27.00 6.48 3.24 6.48" />
-<line x1="103.68" y1="664.20" x2="103.68" y2="642.60" stroke="#c62828" stroke-width="1.620" />
-<polygon points="103.68,637.20 99.36,645.30 108.00,645.30" fill="#c62828" stroke="none" stroke-width="0.000" stroke-linejoin="round" />
-<text x="103.68" y="686.88" font-family="Helvetica, Arial, sans-serif" font-size="15.12" fill="#c62828" text-anchor="middle" font-weight="bold">B</text>
-<line x1="1116.72" y1="664.20" x2="1116.72" y2="642.60" stroke="#c62828" stroke-width="1.620" />
-<polygon points="1116.72,637.20 1112.40,645.30 1121.04,645.30" fill="#c62828" stroke="none" stroke-width="0.000" stroke-linejoin="round" />
-<text x="1116.72" y="686.88" font-family="Helvetica, Arial, sans-serif" font-size="15.12" fill="#c62828" text-anchor="middle" font-weight="bold">B</text>
+<line x1="91.80" y1="691.20" x2="116.10" y2="691.20" stroke="#c62828" stroke-width="2.430" />
+<line x1="1104.30" y1="691.20" x2="1128.60" y2="691.20" stroke="#c62828" stroke-width="2.430" />
+<line x1="116.10" y1="691.20" x2="1104.30" y2="691.20" stroke="#c62828" stroke-width="0.540" stroke-dasharray="27.00 6.48 3.24 6.48" />
+<line x1="103.68" y1="691.20" x2="103.68" y2="669.60" stroke="#c62828" stroke-width="1.620" />
+<polygon points="103.68,664.20 99.36,672.30 108.00,672.30" fill="#c62828" stroke="none" stroke-width="0.000" stroke-linejoin="round" />
+<text x="103.68" y="713.88" font-family="Helvetica, Arial, sans-serif" font-size="15.12" fill="#c62828" text-anchor="middle" font-weight="bold">B</text>
+<line x1="1116.72" y1="691.20" x2="1116.72" y2="669.60" stroke="#c62828" stroke-width="1.620" />
+<polygon points="1116.72,664.20 1112.40,672.30 1121.04,672.30" fill="#c62828" stroke="none" stroke-width="0.000" stroke-linejoin="round" />
+<text x="1116.72" y="713.88" font-family="Helvetica, Arial, sans-serif" font-size="15.12" fill="#c62828" text-anchor="middle" font-weight="bold">B</text>
 <text x="750.60" y="650.59" font-family="Helvetica, Arial, sans-serif" font-size="12.96" fill="#1f1f1f" text-anchor="middle" font-weight="bold" stroke="white" stroke-width="3.63" paint-order="stroke">SOGGIORNO E PRANZO</text>
 <text x="750.60" y="665.28" font-family="Helvetica, Arial, sans-serif" font-size="11.66" fill="#1f1f1f" text-anchor="middle" font-weight="normal" stroke="white" stroke-width="3.27" paint-order="stroke">9,70 × 4,87 = 47,24 m²</text>
 <text x="750.60" y="677.81" font-family="Helvetica, Arial, sans-serif" font-size="11.66" fill="#1f1f1f" text-anchor="middle" font-weight="normal" stroke="white" stroke-width="3.27" paint-order="stroke">doppia altezza, soffitto +6,00</text>

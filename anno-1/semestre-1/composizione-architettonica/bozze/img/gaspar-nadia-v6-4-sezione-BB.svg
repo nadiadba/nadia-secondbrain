@@ -22,11 +22,13 @@
 <text x="809.00" y="350.00" font-family="Helvetica, Arial, sans-serif" font-size="7.50" fill="#1f1f1f" text-anchor="middle" font-weight="normal">vetrata scorrevole</text>
 <rect x="386.50" y="250.00" width="45.00" height="10.00" fill="#bdbdbd" stroke="#1f1f1f" stroke-width="0.500" />
 <rect x="386.50" y="200.00" width="45.00" height="50.00" fill="#d4e8f6" stroke="#4a90c2" stroke-width="0.600" fill-opacity="0.7"/>
+<rect x="386.50" y="276.47" width="45.00" height="3.00" fill="white" stroke="#1f1f1f" stroke-width="0.500" />
 <rect x="386.50" y="267.65" width="45.00" height="3.00" fill="white" stroke="#1f1f1f" stroke-width="0.500" />
 <rect x="386.50" y="258.82" width="45.00" height="3.00" fill="white" stroke="#1f1f1f" stroke-width="0.500" />
 <rect x="441.50" y="391.18" width="45.00" height="3.00" fill="white" stroke="#1f1f1f" stroke-width="0.500" />
 <rect x="441.50" y="382.35" width="45.00" height="3.00" fill="white" stroke="#1f1f1f" stroke-width="0.500" />
 <rect x="441.50" y="373.53" width="45.00" height="3.00" fill="white" stroke="#1f1f1f" stroke-width="0.500" />
+<rect x="441.50" y="364.71" width="45.00" height="3.00" fill="white" stroke="#1f1f1f" stroke-width="0.500" />
 <rect x="95.00" y="90.00" width="13.50" height="310.00" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="0.150" />
 <rect x="95.00" y="90.00" width="791.50" height="10.00" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="0.150" />
 <rect x="108.50" y="250.00" width="278.00" height="10.00" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="0.150" />
@@ -38,11 +40,11 @@
 <rect x="108.50" y="280.00" width="31.00" height="120.00" fill="#cfcfcf" stroke="#1f1f1f" stroke-width="0.500" />
 <text x="124.50" y="340.00" font-family="Helvetica, Arial, sans-serif" font-size="6.50" fill="#1f1f1f" text-anchor="middle" font-weight="normal" transform="rotate(-90.0 124.50 340.00)">armadio</text>
 <rect x="386.00" y="200.00" width="1.50" height="50.00" fill="#4a90c2" stroke="none" stroke-width="0.000" />
-<rect x="386.50" y="276.47" width="45.00" height="3.00" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="0.150" />
-<rect x="430.00" y="226.47" width="1.50" height="50.00" fill="#4a90c2" stroke="none" stroke-width="0.000" />
-<rect x="441.50" y="364.71" width="45.00" height="3.00" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="0.150" />
-<rect x="461.50" y="367.71" width="5.00" height="12.00" fill="#555" stroke="#555" stroke-width="0.150" />
-<rect x="486.50" y="314.71" width="1.50" height="50.00" fill="#4a90c2" stroke="none" stroke-width="0.000" />
+<rect x="386.50" y="285.29" width="45.00" height="3.00" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="0.150" />
+<rect x="430.00" y="235.29" width="1.50" height="50.00" fill="#4a90c2" stroke="none" stroke-width="0.000" />
+<rect x="441.50" y="355.88" width="45.00" height="3.00" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="0.150" />
+<rect x="461.50" y="358.88" width="5.00" height="12.00" fill="#555" stroke="#555" stroke-width="0.150" />
+<rect x="486.50" y="305.88" width="1.50" height="50.00" fill="#4a90c2" stroke="none" stroke-width="0.000" />
 <text x="230.50" y="325.00" font-family="Helvetica, Arial, sans-serif" font-size="10.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">CAMERA 2</text>
 <text x="349.75" y="277.50" font-family="Helvetica, Arial, sans-serif" font-size="7.50" fill="#1f1f1f" text-anchor="middle" font-weight="bold">WC</text>
 <text x="240.00" y="117.50" font-family="Helvetica, Arial, sans-serif" font-size="10.00" fill="#1f1f1f" text-anchor="middle" font-weight="bold">STUDIO (loft) +3,00</text>
@@ -199,6 +201,6 @@
 <text x="95.00" y="497.50" font-family="Helvetica, Arial, sans-serif" font-size="10.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">EST</text>
 <text x="995.00" y="497.50" font-family="Helvetica, Arial, sans-serif" font-size="10.00" fill="#1f1f1f" text-anchor="end" font-weight="bold">OVEST</text>
 <text x="15.00" y="62.50" font-family="Helvetica, Arial, sans-serif" font-size="15.00" fill="#1f1f1f" text-anchor="start" font-weight="bold">SEZIONE B-B (longitudinale, est-ovest)</text>
-<text x="15.00" y="522.50" font-family="Helvetica, Arial, sans-serif" font-size="10.00" fill="#1f1f1f" text-anchor="start" font-weight="normal">Taglio a y = 10,00 dal filo in alto del recinto (camera 2, wc, studio, le due rampe, soggiorno, vetrata ovest); si guarda verso sud.</text>
+<text x="15.00" y="522.50" font-family="Helvetica, Arial, sans-serif" font-size="10.00" fill="#1f1f1f" text-anchor="start" font-weight="normal">Taglio a y = 10,50 dal filo in alto del recinto (camera 2, wc, studio, le due rampe, soggiorno, vetrata ovest); si guarda verso sud.</text>
 <text x="15.00" y="540.50" font-family="Helvetica, Arial, sans-serif" font-size="10.00" fill="#1f1f1f" text-anchor="start" font-weight="normal">Nero = tagliato · grigio = visto · azzurro = vetro. Il muro di cinta a est (a sinistra) qui è anche il muro dello studio: sale fino a +6,20.</text>
 </svg>

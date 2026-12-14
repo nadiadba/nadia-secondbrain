@@ -21,9 +21,10 @@ import os
 
 BASE = "/Users/nadia/Documents/GitHub/nadia-secondbrain/anno-1/semestre-1/composizione-architettonica/bozze/"
 OUT = BASE + "img/"
-SCR = "/private/tmp/claude-501/-Users-nadia-Documents-GitHub-nadia-secondbrain/f069a493-3b2f-415b-97ce-144b7709d29f/scratchpad/nadia/"
+SCR = os.environ.get("SCRATCH", "/tmp") + "/"
 # Obsidian non ricarica un SVG rifatto con lo stesso nome: a ogni modifica alzare VER e aggiornare la nota
-VER = "v5"
+VER = "v6"
+# v6 (15/12) = sezione B-B spostata a y = 10,50, come il plastico 1:50 (richiesta di Nadia)
 # v5 (4/12) = il tetto del blocco basso diventa un terrazzo a +3,00 con accesso dallo studio
 # v4 (3/12) = limone del patio privato spostato sul filo esterno della cucina (chioma staccata da M3)
 # v3 (3/12) = aggiunti i tre limoni (uno nel patio privato, due nel patio d'ingresso)
@@ -93,6 +94,7 @@ Z_PIAN = N1 * ALZ                         # pianerottolo intermedio: +1,59
 R1 = (6.93, 7.83)                         # prima rampa (si sale verso il basso della pianta)
 R2 = (5.83, 6.73)                         # seconda rampa (si sale verso l'alto, lungo il loft)
 Y_PIAN = (11.35, 12.35)                   # pianerottolo intermedio, contro il muro nord
+Y_BB = 10.50                              # traccia della sezione B-B (come il plastico 1:50)
 Y_R1 = (Y_PIAN[0] - (N1 - 1) * PED, Y_PIAN[0])          # 9,11 - 11,35
 Y_R2 = (Y_PIAN[0] - (N_ALZ - N1 - 1) * PED, Y_PIAN[0])  # 9,39 - 11,35
 Y_ARR = (Y_R2[0] - 1.00, Y_R2[0])                       # pianerottolo d'arrivo 8,39 - 9,39
@@ -520,13 +522,14 @@ def disegna_pianta(f, stampa=False):
             f.line(6.30, yy, 5.90, yy, col=ROSSO, w=0.03)
             f.poly([(5.80, yy), (5.95, yy - 0.08), (5.95, yy + 0.08)], fill=ROSSO)
             f.text(6.50, yy + 0.1, "A", 0.28, col=ROSSO, weight="bold", anchor="start")
-        f.line(-0.6, 10.0, -0.15, 10.0, col=ROSSO, w=0.045)
-        f.line(L + 0.15, 10.0, L + (0.45 if stampa else 0.6), 10.0, col=ROSSO, w=0.045)
-        f.line(-0.15, 10.0, L + 0.15, 10.0, col=ROSSO, w=0.01, dash=dd)
+        yb = Y_BB
+        f.line(-0.6, yb, -0.15, yb, col=ROSSO, w=0.045)
+        f.line(L + 0.15, yb, L + (0.45 if stampa else 0.6), yb, col=ROSSO, w=0.045)
+        f.line(-0.15, yb, L + 0.15, yb, col=ROSSO, w=0.01, dash=dd)
         for xx in (-0.38, L + (0.3 if stampa else 0.38)):
-            f.line(xx, 10.0, xx, 9.6, col=ROSSO, w=0.03)
-            f.poly([(xx, 9.5), (xx - 0.08, 9.65), (xx + 0.08, 9.65)], fill=ROSSO)
-            f.text(xx, 10.42, "B", 0.28, col=ROSSO, weight="bold")
+            f.line(xx, yb, xx, yb - 0.4, col=ROSSO, w=0.03)
+            f.poly([(xx, yb - 0.5), (xx - 0.08, yb - 0.35), (xx + 0.08, yb - 0.35)], fill=ROSSO)
+            f.text(xx, yb + 0.42, "B", 0.28, col=ROSSO, weight="bold")
 
     # ---- nomi degli ambienti
     def stanza(x, y, nome, dim, area, s=0.2, col=NERO):
@@ -975,7 +978,7 @@ def fig_sezione_A():
 
 
 def fig_sezione_B():
-    """Sezione B-B a y = 10,00 (camera 2, wc, loft, le due rampe, soggiorno, vetrata ovest);
+    """Sezione B-B a y = Y_BB = 10,50 (camera 2, wc, loft, le due rampe, soggiorno, vetrata ovest);
     si guarda verso SUD (in alto in pianta): sul foglio x come in pianta."""
     zmax = 7.0
     S, f, Z = sezione_base(L, zmax, left=1.9)
@@ -1009,11 +1012,11 @@ def fig_sezione_B():
     # pianerottolo d'arrivo (visto) e parapetto
     f.rect(R2[0], Z(Z_LOFT), R2[1], Z(H_INT), fill="#bdbdbd", col=NERO, sw=0.01)
     f.rect(R2[0], Z(Z_LOFT + H_PARAP), R2[1], Z(Z_LOFT), fill="#d4e8f6", col=VETRO, sw=0.012, extra='fill-opacity="0.7"')
-    # gradini visti oltre il taglio: seconda rampa (pedate 6 e 7), prima rampa (pedate 1-3)
-    for i in (6, 7):
+    # gradini visti oltre il taglio: seconda rampa (pedate 5-7), prima rampa (pedate 1-4)
+    for i in (5, 6, 7):
         zt = Z_PIAN + i * ALZ
         f.rect(R2[0], Z(zt), R2[1], Z(zt - 0.06), fill="white", col=NERO, sw=0.01)
-    for i in (1, 2, 3):
+    for i in (1, 2, 3, 4):
         zt = i * ALZ
         f.rect(R1[0], Z(zt), R1[1], Z(zt - 0.06), fill="white", col=NERO, sw=0.01)
     # ---- TAGLIATI
@@ -1030,11 +1033,11 @@ def fig_sezione_B():
     f.rect(X_ARM[0], Z(2.40), X_ARM[1] - 0.02, Z(0), fill="#cfcfcf", col=NERO, sw=0.01)
     f.text(0.59, Z(1.2), "armadio", 0.13, rot=-90)
     f.rect(5.82, Z(Z_LOFT + H_PARAP), 5.85, Z(Z_LOFT), fill=VETRO)    # parapetto del loft
-    # gradino tagliato della seconda rampa (pedata 5) e della prima (pedata 4) con la trave d'acciaio
-    z5 = Z_PIAN + 5 * ALZ
+    # gradino tagliato della seconda rampa (pedata 4) e della prima (pedata 5) con la trave d'acciaio
+    z5 = Z_PIAN + 4 * ALZ
     taglio(R2[0], R2[1], z5 - 0.06, z5)
     f.rect(R2[1] - 0.03, Z(z5 + H_PARAP), R2[1], Z(z5), fill=VETRO)
-    z4 = 4 * ALZ
+    z4 = 5 * ALZ
     taglio(R1[0], R1[1], z4 - 0.06, z4)
     taglio(X_TRAVE[0], X_TRAVE[1], z4 - 0.30, z4 - 0.06, col="#555")
     f.rect(R1[1], Z(z4 + H_PARAP), R1[1] + 0.03, Z(z4), fill=VETRO)
@@ -1080,7 +1083,7 @@ def fig_sezione_B():
     f.text(L, Z(0) + 1.95, "OVEST", 0.2, weight="bold", anchor="end")
     f.text(-1.6, Z(zmax - 0.25), "SEZIONE B-B (longitudinale, est-ovest)", 0.3, anchor="start", weight="bold")
     yl = f.Y(Z(0) + 2.45)
-    S.text(f.X(-1.6), yl, "Taglio a y = 10,00 dal filo in alto del recinto (camera 2, wc, studio, le due rampe, soggiorno, vetrata ovest); si guarda verso sud.",
+    S.text(f.X(-1.6), yl, "Taglio a y = 10,50 dal filo in alto del recinto (camera 2, wc, studio, le due rampe, soggiorno, vetrata ovest); si guarda verso sud.",
            0.2 * k, anchor="start")
     S.text(f.X(-1.6), yl + 0.36 * k, "Nero = tagliato · grigio = visto · azzurro = vetro. Il muro di cinta a est (a sinistra) qui è anche il muro dello studio: sale fino a +6,20.",
            0.2 * k, anchor="start")
