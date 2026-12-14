@@ -76,7 +76,7 @@ Un PDF per ogni argomento, che raccoglie più lezioni.
 
 Per l'esercitazione e il taccuino:
 
-- [[scheda-atlante-fior-di-pesco.pdf|Scheda dell'Atlante dei materiali: fior di pesco (PDF)]]: la scheda sul tuo marmo, sul modello della prof, con fonti e bibliografia (da rivedere prima della revisione del 10 dicembre)
+- [[scheda-atlante-fior-di-pesco.pdf|Scheda dell'Atlante dei materiali: fior di pesco (PDF)]]: la scheda sul tuo marmo, accorciata il 14 dicembre a 4 pagine come il modello della prof (descrizione e origine, reperti, impiego, bibliografia)
 - [[opere-del-corso-per-il-taccuino.pdf|Opere del corso per il taccuino dei disegni (PDF)]]: 82 opere divise per periodo, con i dati da scrivere sotto il disegno e cosa conviene disegnare (★ = da cui cominciare)
 
 ## Da fare
