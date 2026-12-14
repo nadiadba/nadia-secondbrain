@@ -568,7 +568,7 @@ Il secondo plastico è una «fetta» della casa in scala 1:50: si taglia la casa
 
 Hai scelto la metà sud del quadrato, tagliata lungo la sezione B-B spostata un po' a nord: a **10,50 m dal recinto sud** invece che a 10,00. Il taglio attraversa studio, camera 2, wc, le due rampe della scala e il soggiorno. Dietro restano il blocco basso con il terrazzo, i patii a sud con i due muretti e la vasca. Il plastico misura **36 × 21 cm** ed è alto 12,5 cm.
 
-![[gaspar-nadia-sezione-v1-0-insieme.png|1000]]
+![[gaspar-nadia-sezione-v2-0-insieme.png|1000]]
 
 > [!tip] Scala 1:50 e Poliplat da 5 mm
 > In scala 1:50 un metro vero diventa **2 cm**, quindi tutte le misure sono il doppio del plastico 1:100. Il Poliplat da 5 mm vale 0,25 m: quasi lo spessore vero dei muri (0,27 il recinto, 0,30 la casa). Come nel plastico 1:100, la **faccia esterna** di ogni muro sta al suo posto e i tramezzi stanno a cavallo del loro asse. Tutte le misure sono **arrotondate al millimetro**. Tre cose cambiano un poco rispetto ai disegni:
@@ -587,20 +587,20 @@ Le parole «filo sud», «filo est» e «filo ovest» indicano i bordi della bas
 
 ### Il foglio di Poliplat
 
-![[gaspar-nadia-sezione-v1-1-taglio-foglio.svg|1000]]
+![[gaspar-nadia-sezione-v2-1-taglio-foglio.svg|1000]]
 
-I pezzi stanno in quattro file attaccate al bordo in alto del foglio. Nella prima ci sono la base e i pezzi piccoli, nella seconda il muro alto del soggiorno, il solaio e i muretti, nella terza e nella quarta i muri lunghi e il tetto. Tra un pezzo e l'altro non c'è spazio: la linea che li separa è il bordo di tutti e due. In tutto usi 47 cm di foglio. Sotto il foglio ci sono le due strisce dei gradini, S16 e S17, disegnate ingrandite con ogni gradino numerato.
+È la disposizione che hai scelto tu nella [pagina web del foglio di taglio](https://claude.ai/artifact/WnwZNwQfGrr2riYXzx3eik) (14 dicembre). Alcuni pezzi sono girati: S14 e S21 stanno in piedi lungo il lato destro del foglio, e S04, S06, S08, S09, S10 e S15 sono capovolti. Disegnali sul foglio esattamente come nello schema, con le aperture dove sono disegnate. Dove due pezzi si toccano, la linea che li separa è il bordo di tutti e due. Sotto il foglio ci sono le due strisce dei gradini, S16 e S17, disegnate ingrandite con ogni gradino numerato.
 
 ### I pezzi con le aperture
 
-![[gaspar-nadia-sezione-v1-2-pezzi-quotati.svg|1000]]
+![[gaspar-nadia-sezione-v2-2-pezzi-quotati.svg|1000]]
 
 I pezzi sono disegnati in piedi, con il pavimento in basso. Le misure in basso si contano da sinistra, quelle di lato dal basso. Nei passi qui sotto la posizione delle aperture è data sempre a partire da un muro con il nome, perché il Poliplat si può girare.
 
 ### Come tagliare il Poliplat
 
 1. Disegna i pezzi a matita seguendo lo schema, partendo dall'angolo in alto a sinistra. Misura ogni pezzo dai bordi di quelli già disegnati.
-2. Fai prima i tagli lunghi per tutta la larghezza del foglio, a 21, 33, 40 e 47 cm dal bordo in alto. Poi dividi ogni striscia nei suoi pezzi.
+2. Taglia prima i pezzi grandi che stanno sui bordi del foglio (S01 con S02, S13, S21, S14), poi quelli in mezzo e per ultimi i piccoli.
 3. Taglia finestre e tacche prima di staccare il pezzo dalla striscia.
 4. Il Poliplat è un panino: due fogli di carta con la schiuma in mezzo. Tieni la lama dritta (verticale) contro la squadretta e passa tre o quattro volte senza premere: la prima passata taglia la carta di sopra, le altre la schiuma, l'ultima la carta di sotto. Se premi troppo, la schiuma si schiaccia e il bordo non viene dritto.
 5. Scrivi il codice (S02, S03...) a matita sul retro di ogni pezzo.
@@ -609,7 +609,7 @@ I pezzi più delicati sono S07 (sopra il passaggio resta una striscia di 5 mm), 
 
 ### La scala
 
-![[gaspar-nadia-sezione-v1-3-scala.svg|1000]]
+![[gaspar-nadia-sezione-v2-3-scala.svg|1000]]
 
 Nel plastico l'alzata è lo spessore del Poliplat, 5 mm, cioè 0,25 m veri. Per arrivare allo studio (6 cm) servono quindi 12 alzate invece delle 17 vere. La pedata è 8 mm (0,40 vere): così la scala ha la stessa pendenza di quella vera (17,6 su 28). Ci sono 5 gradini fino al pianerottolo intermedio e 5 dal pianerottolo allo studio, ma il taglio a 10,50 passa in mezzo alla scala. Nel plastico restano quindi:
 
@@ -625,14 +625,14 @@ In ogni disegno i pezzi rossi sono quelli da incollare in quel passo, i grigi qu
 
 #### Passo 1: la base
 
-![[gaspar-nadia-sezione-v1-passo-01.png|700]]
+![[gaspar-nadia-sezione-v2-passo-01.png|700]]
 
 1. La base S01 è un rettangolo di 36 × 21 cm. Uno dei lati lunghi è il bordo tagliato (nord); quello opposto è il filo sud.
 2. Segna a matita le linee dei muri con le misure dei passi qui sotto. Segna sempre la faccia del muro che sta ferma, quella indicata nel testo.
 
 #### Passo 2: il recinto
 
-![[gaspar-nadia-sezione-v1-passo-02.png|700]]
+![[gaspar-nadia-sezione-v2-passo-02.png|700]]
 
 1. S02 (muro di cinta sud, 36 × 7) va sul filo sud, da angolo ad angolo.
 2. S03 (muro di cinta est) va sul filo est, da S02 al bordo tagliato (20,5 cm). È alto 7 cm, ma negli ultimi 6,6 cm verso il bordo tagliato sale a 12: lì fa da parete dello studio.
@@ -640,14 +640,14 @@ In ogni disegno i pezzi rossi sono quelli da incollare in quel passo, i grigi qu
 
 #### Passo 3: i muri del blocco basso
 
-![[gaspar-nadia-sezione-v1-passo-03.png|700]]
+![[gaspar-nadia-sezione-v2-passo-03.png|700]]
 
 1. S05 è il muro sud di camera 1, bagno e cucina. La sua faccia esterna sta a 10,2 cm dal filo sud. Va da S03 fino a 20,6 cm dal filo est (è lungo 20,1) ed è alto 7 cm, come il recinto, perché sopra il solaio fa da parapetto del terrazzo. Partendo da S03 trovi: la portafinestra della camera 1 (a 3,7 cm, larga 2,4, alta 4), la finestra alta del bagno (a 10 cm, larga 2, da 3,2 a 4,4), la portafinestra della cucina (a 14 cm, larga 1,6, alta 4) e la finestra della cucina (a 17 cm, larga 2, da 2 a 4,4).
 2. S06 è il muro ovest della cucina (3,7 × 7). Va dietro l'estremità di S05, a filo con lei (faccia esterna a 20,6 cm dal filo est), e arriva fino a 14,4 cm dal filo sud: lì arriverà il muro alto del soggiorno.
 
 #### Passo 4: le pareti sotto il solaio
 
-![[gaspar-nadia-sezione-v1-passo-04.png|700]]
+![[gaspar-nadia-sezione-v2-passo-04.png|700]]
 
 Sono tutte alte 5,5 cm, tranne S07 che è alta 6: arrivano sotto il solaio.
 
@@ -660,21 +660,21 @@ Sono tutte alte 5,5 cm, tranne S07 che è alta 6: arrivano sotto il solaio.
 
 #### Passo 5: il solaio
 
-![[gaspar-nadia-sezione-v1-passo-05.png|700]]
+![[gaspar-nadia-sezione-v2-passo-05.png|700]]
 
 1. Il solaio S13 è un pezzo a L. La parte larga (19,6 × 3,7) va sopra camera 1, bagno e cucina, da S03 a S06 e contro S05. Il braccio (largo 10,7) va sopra camera 2, disimpegno e wc fino al bordo tagliato, tra S03 e S07.
 2. Si appoggia sulle pareti del passo 4, alte 5,5: la sua faccia di sopra arriva a 6 cm, a filo con la cima di S07. Il lato sud del braccio e la parte larga diventano il pavimento del terrazzo e dello studio.
 
 #### Passo 6: i muri alti di soggiorno e studio
 
-![[gaspar-nadia-sezione-v1-passo-06.png|700]]
+![[gaspar-nadia-sezione-v2-passo-06.png|700]]
 
 1. S14 è il muro sud di soggiorno e studio, alto 12 cm. La faccia sud sta a 14,4 cm dal filo sud, contro le estremità di S06 e S09 e il bordo del solaio. Va da S03 fino a 31,7 cm dal filo est (lungo 31,2). I primi 10,7 cm dalla parte di S03 sono la parete dello studio: lì il pezzo parte da 6 cm e si appoggia sul solaio. La portafinestra dello studio verso il terrazzo comincia a 3,1 cm da S03, è larga 4 e va da 6 a 10,8 cm. Il resto parte da terra, con il varco della cucina (a 14,5 cm da S03, largo 4, alto 4,8) e le due vetrate sul patio privato (a 21,1 e a 26,1 cm da S03, larghe 4, alte 4).
 2. S15 è il muro ovest del soggiorno (6,1 × 12). Va dietro l'estremità di S14, a filo con lei (faccia esterna a 31,7 cm dal filo est), fino al bordo tagliato. La vetrata ovest è tagliata dalla sezione: la tacca (alta 4) comincia a 2,9 cm da S14 e arriva al bordo tagliato.
 
 #### Passo 7: la scala
 
-![[gaspar-nadia-sezione-v1-passo-07.png|700]]
+![[gaspar-nadia-sezione-v2-passo-07.png|700]]
 
 Segui lo schema «La scala»: tutte le misure dei gradini sono lì. I gradini sono larghi 1,8 cm.
 
@@ -684,7 +684,7 @@ Segui lo schema «La scala»: tutte le misure dei gradini sono lì. I gradini so
 
 #### Passo 8: i vetri
 
-![[gaspar-nadia-sezione-v1-passo-08.png|700]]
+![[gaspar-nadia-sezione-v2-passo-08.png|700]]
 
 I vetri sono strisce di acetato incollate sul bordo in alto dei muri, al centro dello spessore. Usa pochissima colla, oppure biadesivo sottile.
 
@@ -693,14 +693,14 @@ I vetri sono strisce di acetato incollate sul bordo in alto dei muri, al centro 
 
 #### Passo 9: i muretti e la vasca
 
-![[gaspar-nadia-sezione-v1-passo-09.png|700]]
+![[gaspar-nadia-sezione-v2-passo-09.png|700]]
 
 1. I muretti S19 (M1) e S20 (M3) sono alti 4 cm e lunghi 8,1. Partono da S02 e si fermano a 1,6 cm da S05: è il passaggio di 0,80. La faccia est di S19 sta a 8,3 cm dal filo est, quella di S20 a 16,6 cm.
 2. La vasca VA è un rettangolo di cartoncino azzurro di 6 × 2,4 cm, incollato sulla base nel patio privato: da 4,9 a 7,3 cm dal filo sud e da 4,9 a 10,9 cm dal filo ovest.
 
 #### Passo 10: il tetto
 
-![[gaspar-nadia-sezione-v1-passo-10.png|700]]
+![[gaspar-nadia-sezione-v2-passo-10.png|700]]
 
 1. Il tetto S21 (31,7 × 6,6) si appoggia sulla parte alta di S03, su S14 e su S15. Va dal filo est fino alla fine di S14 e da S14 fino al bordo tagliato.
 2. Se vuoi far vedere meglio lo studio e il soggiorno anche dall'alto, puoi appoggiarlo senza incollarlo.

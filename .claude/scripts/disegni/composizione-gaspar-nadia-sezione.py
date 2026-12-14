@@ -25,7 +25,7 @@ PL = carica("plastico", "composizione-gaspar-nadia-plastico.py")
 G = PL.G
 A = PL.A
 OUT = G.OUT
-VER = "v1"
+VER = "v2"          # v2 (14/12) = foglio di taglio come l'ha disposto Nadia nella pagina web
 PRE = "gaspar-nadia-sezione-%s-" % VER
 FONT = PL.FONT
 num = G.num
@@ -327,27 +327,76 @@ E_TUTTO = [("studio +3,00", (5.0, 20.0, 8.0)), ("camera 2", (4.0, 20.0, 2.0)), (
 # =====================================================================================
 # Il foglio di Poliplat 70 x 50: posizione di ogni pezzo (angolo in alto a sinistra, cm)
 # =====================================================================================
-POSTI = {"S01": (0, 0), "S03": (36, 0), "S15": (56.5, 0), "S06": (62.6, 0), "S09": (66.3, 0),
-         "S11": (66.3, 5.5), "S12": (68.1, 5.5),
-         "S08": (36, 12), "S10": (46.3, 12), "S07": (54.7, 12),
-         "S16": (60.8, 12), "S17": (60.8, 13.8), "S18": (60.8, 15.6),
-         "S14": (0, 21), "S13": (31.2, 21), "S19": (50.8, 21), "S20": (58.9, 21),
-         "S02": (0, 33), "S04": (36, 33),
-         "S05": (0, 40), "S21": (20.1, 40)}
+# disposizione scelta da Nadia nella pagina web del foglio (14/12): (x, y, quarti di giro in senso orario)
+POSTI = {"S01": (0, 0, 0), "S02": (0, 21, 0), "S03": (49.5, 38, 0), "S04": (3.7, 43, 2), "S05": (24.2, 43, 0),
+         "S06": (0, 43, 2), "S07": (36, 22.3, 0), "S08": (3.7, 37.5, 2), "S09": (0, 37.5, 2), "S10": (14, 37.5, 2),
+         "S11": (40.3, 35.1, 0), "S12": (47, 35, 0), "S13": (36, 0, 0), "S14": (51.4, 11.8, 1), "S15": (36, 10.3, 2),
+         "S16": (31.4, 30.3, 0), "S17": (24.2, 33.2, 0), "S18": (35.2, 35.1, 0), "S19": (22.4, 39, 0), "S20": (30.5, 39, 0),
+         "S21": (63.4, 6.3, 3)}
+
+
+def geo_foglio(p, rot):
+    """Il pezzo come si disegna sul foglio (y verso il basso; i muri in piedi, le lastre come in pianta), ruotato."""
+    w, h = p.bbox()
+    fl = (lambda u, v: (u, v)) if p.kind == "piano" else (lambda u, v: (u, h - v))
+    poly = [fl(u, v) for u, v in p.piatto()]
+    holes = [[fl(u, v) for u, v in [(a, b), (c, b), (c, d), (a, d)]] for a, b, c, d in p.buchi]
+    tagli = [[fl(u, 0), fl(u, h)] for u in getattr(p, "tagli", [])]
+    for _ in range(rot):
+        f = lambda q, h=h: (h - q[1], q[0])
+        poly, holes, tagli = [f(q) for q in poly], [[f(q) for q in hh] for hh in holes], [[f(q) for q in l] for l in tagli]
+        w, h = h, w
+    return w, h, poly, holes, tagli
+
+
+def dentro(x, y, poly):
+    c = False
+    j = len(poly) - 1
+    for i in range(len(poly)):
+        (xi, yi), (xj, yj) = poly[i], poly[j]
+        if (yi > y) != (yj > y) and x < (xj - xi) * (y - yi) / (yj - yi) + xi:
+            c = not c
+        j = i
+    return c
+
+
+def centro_etichetta(w, h, poly, holes):
+    """Il punto del pezzo piu' lontano dai bordi (dove la scritta ci sta meglio)."""
+    best, bp = -1, (w / 2, h / 2)
+    n = 24
+    for i in range(1, n):
+        for j in range(1, n):
+            x, y = w * i / n, h * j / n
+            if not dentro(x, y, poly) or any(dentro(x, y, hh) for hh in holes):
+                continue
+            d = min(abs(x - 0) / 2.5, abs(w - x) / 2.5, abs(y), abs(h - y))     # la scritta e' larga: in x conta meno
+            for k, (x1, y1) in enumerate(poly):
+                x2, y2 = poly[k - 1]
+                for e in [((x1, y1), (x2, y2))] + [((hh[m][0], hh[m][1]), hh[m - 1]) for hh in holes for m in range(len(hh))]:
+                    (a1, b1), (a2, b2) = e
+                    L2 = (a2 - a1) ** 2 + (b2 - b1) ** 2 or 1e-9
+                    t = max(0, min(1, ((x - a1) * (a2 - a1) + (y - b1) * (b2 - b1)) / L2))
+                    d = min(d, (((x - a1 - t * (a2 - a1)) / 2.5) ** 2 + (y - b1 - t * (b2 - b1)) ** 2) ** 0.5)
+            if d > best:
+                best, bp = d, (x, y)
+    return bp
 
 
 def disposizione(P):
     per = {p.cod: p for p in P if getattr(p, "foglio", True) and p.mat == "poliplat"}
     assert set(per) == set(POSTI), (set(per) ^ set(POSTI))
     posti = []
-    for cod, (x, y) in POSTI.items():
-        w, h = per[cod].bbox()
-        posti.append((per[cod], x, y, w, h))
-        assert x + w <= 70 + 1e-9 and y + h <= 50 + 1e-9, cod
-    for i, (p, x, y, w, h) in enumerate(posti):        # nessun pezzo sopra un altro
-        for q, x2, y2, w2, h2 in posti[i + 1:]:
-            assert x + w <= x2 + 1e-9 or x2 + w2 <= x + 1e-9 or y + h <= y2 + 1e-9 or y2 + h2 <= y + 1e-9, (p.cod, q.cod)
-    return posti, max(y + h for p, x, y, w, h in posti)
+    occ = {}
+    for cod, (x, y, rot) in POSTI.items():
+        w, h, poly, holes, tagli = geo_foglio(per[cod], rot)
+        posti.append((per[cod], x, y, w, h, (poly, holes, tagli)))
+        assert x >= -1e-9 and y >= -1e-9 and x + w <= 70 + 1e-9 and y + h <= 50 + 1e-9, cod
+        for i in range(int(round(x * 10)), int(round((x + w) * 10))):       # nessun pezzo sopra un altro (al mm)
+            for j in range(int(round(y * 10)), int(round((y + h) * 10))):
+                if dentro((i + 0.5) / 10 - x, (j + 0.5) / 10 - y, poly):
+                    assert (i, j) not in occ, (cod, occ.get((i, j)))
+                    occ[(i, j)] = cod
+    return posti, max(y + h for p, x, y, w, h, g in posti)
 
 
 def taglio_foglio(P, path):
@@ -365,28 +414,19 @@ def taglio_foglio(P, path):
         out.append(A._txt(o[0] + x * s, o[1] - 10, str(x), 12, False, "#666"))
     for y in range(0, 51, 5):
         out.append(A._txt(o[0] - 8, o[1] + y * s + 4, str(y), 12, False, "#666", anchor="end"))
-    for p, X, Y, w, h in posti:
-        fn = lambda u, v: (o[0] + (X + u) * s, o[1] + (Y + h - v) * s)
-        if p.kind == "piano":      # le lastre si disegnano come in pianta (sud in alto)
-            fn = lambda u, v: (o[0] + (X + u) * s, o[1] + (Y + v) * s)
-        d = "M " + " L ".join("%.1f %.1f" % fn(u, v) for u, v in p.piatto()) + " Z"
-        for u1, v1, u2, v2 in p.buchi:
-            d += " M " + " L ".join("%.1f %.1f" % fn(u, v) for u, v in [(u1, v1), (u2, v1), (u2, v2), (u1, v2)]) + " Z"
+    for p, X, Y, w, h, (poly, holes, tagli) in posti:
+        fn = lambda q: (o[0] + (X + q[0]) * s, o[1] + (Y + q[1]) * s)
+        d = "M " + " L ".join("%.1f %.1f" % fn(q) for q in poly) + " Z"
+        for hh in holes:
+            d += " M " + " L ".join("%.1f %.1f" % fn(q) for q in hh) + " Z"
         out.append(f'<path d="{d}" fill="#f6c9c9" fill-rule="evenodd" stroke="{A.ROSSO}" stroke-width="1.3"/>')
-        for u in getattr(p, "tagli", []):
-            a, b = fn(u, 0), fn(u, h)
+        for l in tagli:
+            a, b = fn(l[0]), fn(l[1])
             out.append(f'<line x1="{a[0]:.1f}" y1="{a[1]:.1f}" x2="{b[0]:.1f}" y2="{b[1]:.1f}" stroke="{A.ROSSO}" stroke-width="0.8" stroke-dasharray="3,2"/>')
-    for p, X, Y, w, h in posti:
+    for p, X, Y, w, h, (poly, holes, tagli) in posti:
         dims = "%s × %s" % (num(w, 1), num(h, 1))
-        cx, cy = o[0] + (X + w / 2) * s, o[1] + (Y + h / 2) * s
-        if p.cod == "S13":
-            cx, cy = o[0] + (X + 5.3) * s, o[1] + (Y + 6.5) * s
-        if p.cod == "S14":
-            cx = o[0] + (X + 20) * s
-        if p.cod == "S03":
-            cx, cy = o[0] + (X + 7) * s, o[1] + (Y + 8.5) * s
-        if p.cod == "S05":
-            cx = o[0] + (X + 8.2) * s
+        ex, ey = centro_etichetta(w, h, poly, holes)
+        cx, cy = o[0] + (X + ex) * s, o[1] + (Y + ey) * s
         lw, lh = w * s, h * s
         if lw >= len(dims) * 6.2 and lh >= 30:
             out.append(A._txt(cx, cy - 3, p.cod, 13, True))
@@ -399,7 +439,7 @@ def taglio_foglio(P, path):
         else:
             out.append(A._txt(cx, cy + 3, p.cod + " " + dims.replace(" ", ""), 9, True))
     # dettaglio ingrandito dei gradini
-    strisce = [(p, X, Y, w, h) for p, X, Y, w, h in posti if getattr(p, "tagli", None)]
+    strisce = [(p, X, Y, w, h) for p, X, Y, w, h, g in posti if getattr(p, "tagli", None)]
     z = 4 * s
     ix, iy = o[0] + 20, o[1] + 50 * s + 120
     out.append(f'<rect x="{ix - 20:.0f}" y="{iy - 46:.0f}" width="{70 * s:.0f}" height="{1.8 * z + 110:.0f}" fill="#ffffff" stroke="#999" stroke-width="1" stroke-dasharray="4,3"/>')
@@ -418,7 +458,7 @@ def taglio_foglio(P, path):
         out.append(A._txt(ix + w * z + 12, yy + h / 2 * z + 14, "striscia %s × %s mm" % (num(w * 10, 0), num(h * 10, 0)), 12, False, "#333", anchor="start"))
         ix = ix0
     out.append(f'<text x="16" y="{o[1] + 50 * s + 30}" {FONT} font-size="14" fill="#555">Tra i pezzi non c\'è spazio: due pezzi vicini hanno la linea di taglio in comune. '
-               f'Prima si fanno i tagli lunghi per tutto il foglio a 21, 33, 40 e 47 cm dal bordo in alto, poi si dividono le strisce.</text>')
+               f'Disposizione scelta da Nadia: i pezzi girati si disegnano come nello schema; prima i pezzi grandi, poi i piccoli.</text>')
     out.append("</svg>")
     with open(path, "w") as fh:
         fh.write("\n".join(out))
