@@ -422,13 +422,12 @@ def vista3d_png(tutti, passo, titolo, path, scala=40, ss=2):
 A_MOD = A
 
 
-def pezzi_quotati(P, path, codici=None, colore=("#f6c9c9", None)):
+def pezzi_quotati(P, path, codici=None, colore=("#f6c9c9", None), s=34.0):
     AA = A_MOD
     """I pezzi con finestre, porte o bordo inclinato, ognuno con le sue quote, come in pianta."""
     codici = codici or ["M02", "M10", "M04", "M09", "M03", "M06", "M07", "M25", "M26", "M11", "M32", "M36"]
     colore = (colore[0], colore[1] or AA.ROSSO)
     sel = [p for c in codici for p in P if p.cod == c]
-    s = 34.0
     col_w = 640
     out_parti = []
     x0, y0, riga_h, colonna = 0, 70, 0, 0
